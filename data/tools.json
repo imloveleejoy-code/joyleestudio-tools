@@ -7,6 +7,13 @@
     "updated_at": "2026-12-21",
     "target_total": 100,
     "target_date": "2027-01-31",
+    "verification": {
+      "verified_at": "2026-12-21",
+      "verified_at_hst": "2026-12-21 21:54 HST",
+      "mcp_registry": { "total": 5, "active": 5, "version": "1.0.0", "published_at": "2026-12-22T06:21:08Z" },
+      "glama": { "total": 5, "healthy": 5, "ownership": "verified", "uptime": "100.0%", "profile_completion": 100, "tdqs_scored": 5, "tdqs_grade": "A" },
+      "schema": { "version": "1.1", "annotations": true, "output_schema": true }
+    },
     "categories": [
       { "id": "qa-dev", "label": { "en": "QA & Dev", "ko": "QA & 개발" } },
       { "id": "creator", "label": { "en": "Creator", "ko": "크리에이터" } },
@@ -38,6 +45,28 @@
       "mcpize_url": "https://mcpize.com/mcp/completionreceiptqa",
       "mcp_endpoint": "https://completion-receipt-mcp.onrender.com/mcp",
       "health_url": "https://completion-receipt-mcp.onrender.com/health",
+      "verification": {
+        "schema": "1.1",
+        "annotations": true,
+        "output_schema": true,
+        "mcp_registry": {
+          "id": "io.github.imloveleejoy-code/completion-receipt-qa",
+          "version": "1.0.0",
+          "status": "active",
+          "is_latest": true,
+          "published_at": "2026-12-22T06:21:08.20296Z",
+          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Fcompletion-receipt-qa/versions/1.0.0"
+        },
+        "glama": {
+          "id": "io.github.imloveleejoy-code/completion-receipt-qa",
+          "status": "healthy",
+          "ownership": "verified",
+          "uptime": "100.0%",
+          "tdqs": { "grade": "A", "score": 3.9, "scale": 5.0 },
+          "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/completion-receipt-qa",
+          "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/completion-receipt-qa/badges/score.svg"
+        }
+      },
       "docs_url": null,
       "icon": "assets/brand/icon-completion-receipt-256.webp",
       "icon_96": "assets/brand/icon-completion-receipt-96.webp",
@@ -127,6 +156,28 @@
       "mcpize_url": "https://mcpize.com/mcp/robloxglbqamcp",
       "mcp_endpoint": "https://roblox-glb-qa-mcp.onrender.com/mcp",
       "health_url": "https://roblox-glb-qa-mcp.onrender.com/health",
+      "verification": {
+        "schema": "1.1",
+        "annotations": true,
+        "output_schema": true,
+        "mcp_registry": {
+          "id": "io.github.imloveleejoy-code/roblox-glb-spec-qa",
+          "version": "1.0.0",
+          "status": "active",
+          "is_latest": true,
+          "published_at": "2026-12-22T06:21:08.386323Z",
+          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Froblox-glb-spec-qa/versions/1.0.0"
+        },
+        "glama": {
+          "id": "io.github.imloveleejoy-code/roblox-glb-spec-qa",
+          "status": "healthy",
+          "ownership": "verified",
+          "uptime": "100.0%",
+          "tdqs": { "grade": "A", "score": 4.3, "scale": 5.0 },
+          "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/roblox-glb-spec-qa",
+          "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/roblox-glb-spec-qa/badges/score.svg"
+        }
+      },
       "docs_url": null,
       "icon": "assets/brand/icon-roblox-glb-qa-256.webp",
       "icon_96": "assets/brand/icon-roblox-glb-qa-96.webp",
@@ -235,6 +286,28 @@
       "mcpize_url": "https://mcpize.com/mcp/webseoa11y",
       "mcp_endpoint": "https://web-seo-a11y-mcp.onrender.com/mcp",
       "health_url": "https://web-seo-a11y-mcp.onrender.com/health",
+      "verification": {
+        "schema": "1.1",
+        "annotations": true,
+        "output_schema": true,
+        "mcp_registry": {
+          "id": "io.github.imloveleejoy-code/web-seo-a11y",
+          "version": "1.0.0",
+          "status": "active",
+          "is_latest": true,
+          "published_at": "2026-12-22T06:21:08.590607Z",
+          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Fweb-seo-a11y/versions/1.0.0"
+        },
+        "glama": {
+          "id": "io.github.imloveleejoy-code/web-seo-a11y",
+          "status": "healthy",
+          "ownership": "verified",
+          "uptime": "100.0%",
+          "tdqs": { "grade": "A", "score": 4.4, "scale": 5.0 },
+          "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/web-seo-a11y",
+          "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/web-seo-a11y/badges/score.svg"
+        }
+      },
       "docs_url": null,
       "icon": "assets/brand/icon-web-seo-wcag-256.webp",
       "icon_96": "assets/brand/icon-web-seo-wcag-96.webp",
@@ -326,6 +399,28 @@
       "mcpize_scheduled_at": "2026-12-22T15:40:00-10:00",
       "mcp_endpoint": "https://youtube-transcript-hook-mcp.onrender.com/mcp",
       "health_url": "https://youtube-transcript-hook-mcp.onrender.com/health",
+      "verification": {
+        "schema": "1.1",
+        "annotations": true,
+        "output_schema": true,
+        "mcp_registry": {
+          "id": "io.github.imloveleejoy-code/youtube-transcript-hook",
+          "version": "1.0.0",
+          "status": "active",
+          "is_latest": true,
+          "published_at": "2026-12-22T06:21:08.78838Z",
+          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Fyoutube-transcript-hook/versions/1.0.0"
+        },
+        "glama": {
+          "id": "io.github.imloveleejoy-code/youtube-transcript-hook",
+          "status": "healthy",
+          "ownership": "verified",
+          "uptime": "100.0%",
+          "tdqs": { "grade": "A", "score": 4.0, "scale": 5.0 },
+          "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/youtube-transcript-hook",
+          "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/youtube-transcript-hook/badges/score.svg"
+        }
+      },
       "docs_url": null,
       "icon": "assets/brand/icon-youtube-hook-256.webp",
       "icon_96": "assets/brand/icon-youtube-hook-96.webp",
@@ -419,6 +514,28 @@
       "mcpize_url": null,
       "mcp_endpoint": "https://global-size-converter-mcp.onrender.com/mcp",
       "health_url": "https://global-size-converter-mcp.onrender.com/health",
+      "verification": {
+        "schema": "1.1",
+        "annotations": true,
+        "output_schema": true,
+        "mcp_registry": {
+          "id": "io.github.imloveleejoy-code/global-size-converter",
+          "version": "1.0.0",
+          "status": "active",
+          "is_latest": true,
+          "published_at": "2026-12-22T06:21:08.984117Z",
+          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Fglobal-size-converter/versions/1.0.0"
+        },
+        "glama": {
+          "id": "io.github.imloveleejoy-code/global-size-converter",
+          "status": "healthy",
+          "ownership": "verified",
+          "uptime": "100.0%",
+          "tdqs": { "grade": "A", "score": 4.2, "scale": 5.0 },
+          "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/global-size-converter",
+          "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/global-size-converter/badges/score.svg"
+        }
+      },
       "docs_url": null,
       "icon": "assets/brand/icon-global-size-converter-256.webp",
       "icon_96": "assets/brand/icon-global-size-converter-96.webp",

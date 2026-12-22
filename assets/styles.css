@@ -1220,6 +1220,9 @@ button {
   color: #6ee7b7;
   white-space: nowrap;
 }
+.registry-status-pending {
+  color: #7dd3fc;
+}
 .registry-id,
 .registry-id-link {
   font-family: var(--font-mono);

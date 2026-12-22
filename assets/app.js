@@ -30,15 +30,21 @@
       "hero.badge": "Joyleestudio · AI Agent Tool Hub",
       "hero.h1a": "Deterministic MCP tools",
       "hero.h1b": "for AI agents.",
-      "hero.sub": "Compact JSON receipts, zero LLM guesswork, and free daily calls on every live endpoint — built for Claude, Cursor and any Streamable HTTP agent.",
+      "hero.sub": "Deterministic MCP servers returning compact JSON receipts — three free calls a day on every live endpoint, built for Claude, Cursor and any Streamable HTTP agent.",
       "hero.cta1": "Explore the tools",
       "hero.cta2": "Distribution & pricing",
       "hero.terminal_caption": "Real response from the live Web SEO & WCAG server · deterministic, no LLM",
-      "stats.live": "Live endpoints",
-      "stats.live_mcpize": "Live on MCPize",
-      "stats.scheduled": "MCPize scheduled",
-      "stats.built": "MCPize pending",
-      "stats.target": "Target by Jan 31, 2027",
+      "stats.registry.name": "Official MCP Registry",
+      "stats.registry.value": "5/5 Active",
+      "stats.glama.name": "Glama",
+      "stats.glama.value": "5/5 Healthy · TDQS A",
+      "stats.mcpize.name": "MCPize",
+      "stats.mcpize.value": "3 Live",
+      "stats.apify.name": "Apify Store",
+      "stats.apify.value": "1 Paid live",
+      "stats.schema.name": "Schema",
+      "stats.schema.value": "v1.1 · Annotations",
+      "stats.note": "5 live Streamable HTTP endpoints on Render Free · Target 100 tools by Jan 31, 2027 · Status verified from live records on Dec 21, 2026 HST",
       "tools.eyebrow": "THE CATALOG",
       "tools.title": "Five tools. One consistent receipt format.",
       "tools.sub": "Every server is stateless Streamable HTTP MCP, deterministic, and returns structured JSON you can parse without an LLM.",
@@ -50,12 +56,40 @@
       "cat.commerce": "Commerce",
       "distribution.eyebrow": "DISTRIBUTION",
       "distribution.title": "Where Joyleestudio tools live.",
-      "distribution.sub": "One deterministic catalog, three distribution channels — $0 upfront until revenue reaches $3,000.",
+      "distribution.sub": "One deterministic catalog, verified across the Official MCP Registry, Glama, MCPize and Apify — $0 upfront until revenue reaches $3,000.",
+      "registry.eyebrow": "REGISTRY & VERIFICATION",
+      "registry.title": "Published in the Official MCP Registry. Verified on Glama.",
+      "registry.sub": "Every tool has a verified registry record, an ownership-verified Glama listing (Healthy · TDQS A) and the same v1.1 MCP schema — tool annotations and output schemas included.",
+      "registry.stamp": "Verified 2026-12-21 HST",
+      "registry.mcp.pill": "5/5 Active",
+      "registry.mcp.body": "Namespace io.github.imloveleejoy-code/* · version 1.0.0 · Streamable HTTP remotes · published 2026-12-22 06:21 UTC.",
+      "registry.glama.ownership": "Ownership verified",
+      "registry.glama.pill": "5/5 Healthy",
+      "registry.glama.body": "Ownership verified on all five connectors via GitHub. Every listing is Healthy with 100.0% uptime and 100% profile completion; Glama TDQS grade A on all five (3.9–4.4 / 5.0).",
+      "registry.row.active": "Active · v1.0.0",
+      "registry.row.glama_badge": "Glama · Healthy",
+      "registry.row.tdqs": "TDQS",
+      "registry.tool.completion-receipt-qa": "Completion Receipt QA",
+      "registry.tool.roblox-glb-spec-qa": "Roblox GLB Spec QA",
+      "registry.tool.web-seo-a11y": "Web SEO, OG & WCAG Audit",
+      "registry.tool.youtube-hook-analyzer": "YouTube & Shorts Hook Analyzer",
+      "registry.tool.global-size-converter": "Global Size Converter",
       "channel.mcpize.badge": "Free Community Catalog",
       "channel.mcpize.body": "Three servers are live on MCPize, where agents discover and connect to them. The YouTube analyzer is scheduled for Dec 22 15:40 HST and Global Size Converter is pending. The Free plan allows up to 3 new servers a day, matching the shipping pace.",
       "channel.mcpize.scheduled_short": "Dec 22 · 15:40 HST",
       "channel.mcpize.pending_short": "Pending",
       "status.live": "Live",
+      "verify.registry": "MCP Registry",
+      "verify.active": "Active",
+      "verify.glama": "Glama",
+      "verify.healthy": "Healthy",
+      "verify.schema": "Schema v1.1",
+      "verify.official_registry": "Official MCP Registry",
+      "verify.live": "Live",
+      "verify.scheduled": "Scheduled",
+      "verify.pending": "Pending",
+      "verify.paid_live": "Paid live",
+      "verify.drawer_schema": "v1.1 · Schema & Annotations",
       "channel.hub.badge": "You are here",
       "channel.hub.body": "This site — the owned brand home for all 100 tools. Unlimited listings, full SEO, and llms.txt so AI agents can crawl every endpoint. Hosted for $0 on GitHub Pages.",
       "channel.hub.li1": "Static HTML/CSS/JS · zero build step · zero tracking",
@@ -84,7 +118,7 @@
       "roadmap.sub": "New deterministic tools ship nearly daily across MCPize, this hub and Apify. Target: 100 published tools by January 31, 2027.",
       "roadmap.note": "Adding tool #6–#100 takes one commit: append an entry to data/tools.json.",
       "footer.tagline": "Deterministic tools for AI agents.",
-      "footer.verified": "Status verified from deployment records on Dec 21, 2026",
+      "footer.verified": "Status verified from live records on Dec 21, 2026",
       "footer.fine": "Roblox is a trademark of Roblox Corporation; Joyleestudio is not affiliated with or endorsed by Roblox Corporation. No user counts, reviews or revenue are claimed.",
       "drawer.tools": "Tools in this server",
       "drawer.connect": "Connect",
@@ -96,6 +130,8 @@
       "drawer.limits": "Known limits",
       "drawer.close": "Close details",
       "drawer.open_mcpize": "Open on MCPize",
+      "drawer.open_glama": "Glama connector",
+      "drawer.open_registry": "Registry record",
       "drawer.open_apify": "Open on Apify",
       "drawer.health": "Health endpoint",
       "drawer.copy_endpoint": "Copy endpoint",
@@ -134,7 +170,7 @@
       "status.built_short": "Built",
       "error.load": "Could not load data/tools.json. Serve this folder over HTTP (python3 -m http.server) and reload.",
       "doc.title": "Joyleestudio Tool Hub — Deterministic MCP Tools for AI Agents",
-      "doc.desc": "Deterministic MCP tools for AI agents: pre-release image QA, Roblox GLB specs, SEO & WCAG audits, YouTube hook analysis and size conversion. 3 free calls a day."
+      "doc.desc": "Deterministic MCP tools for AI agents — Official MCP Registry 5/5 active, Glama 5/5 healthy (ownership verified · TDQS grade A). Pre-release image QA, Roblox GLB specs, SEO & WCAG audits, YouTube hook analysis and size conversion with 3 free calls a day."
     },
     ko: {
       "a11y.skip": "본문으로 건너뛰기",
@@ -145,15 +181,21 @@
       "hero.badge": "Joyleestudio · AI 에이전트 툴 허브",
       "hero.h1a": "AI 에이전트를 위한",
       "hero.h1b": "결정론적 MCP 도구.",
-      "hero.sub": "간결한 JSON 영수증, LLM 추측 없음, 라이브 엔드포인트마다 매일 무료 호출 — Claude, Cursor, 모든 Streamable HTTP 에이전트를 위해 만들었습니다.",
+      "hero.sub": "간결한 JSON 영수증을 반환하는 결정론적 MCP 서버 — 라이브 엔드포인트마다 하루 3회 무료, Claude·Cursor·모든 Streamable HTTP 에이전트를 위해 만들었습니다.",
       "hero.cta1": "도구 둘러보기",
       "hero.cta2": "배포 채널·요금",
       "hero.terminal_caption": "라이브 Web SEO·WCAG 서버의 실제 응답 · 결정론적, LLM 없음",
-      "stats.live": "라이브 엔드포인트",
-      "stats.live_mcpize": "MCPize 라이브",
-      "stats.scheduled": "MCPize 등록 예약",
-      "stats.built": "MCPize 등록 대기",
-      "stats.target": "2027년 1월 31일 목표",
+      "stats.registry.name": "공식 MCP Registry",
+      "stats.registry.value": "5/5 활성",
+      "stats.glama.name": "Glama",
+      "stats.glama.value": "5/5 정상 · TDQS A",
+      "stats.mcpize.name": "MCPize",
+      "stats.mcpize.value": "3 라이브",
+      "stats.apify.name": "Apify Store",
+      "stats.apify.value": "1 유료 라이브",
+      "stats.schema.name": "스키마",
+      "stats.schema.value": "v1.1 · 애노테이션",
+      "stats.note": "Render Free에서 5개 Streamable HTTP 엔드포인트 라이브 · 2027년 1월 31일까지 도구 100개 목표 · 2026년 12월 21일 HST 라이브 기록 기준 검증",
       "tools.eyebrow": "카탈로그",
       "tools.title": "도구 다섯 개, 하나의 일관된 영수증 형식.",
       "tools.sub": "모든 서버는 상태 없는 Streamable HTTP MCP이며 결정론적입니다. LLM 없이 파싱할 수 있는 구조화된 JSON을 돌려줍니다.",
@@ -165,12 +207,40 @@
       "cat.commerce": "커머스",
       "distribution.eyebrow": "배포 채널",
       "distribution.title": "Joyleestudio 도구가 사는 곳.",
-      "distribution.sub": "하나의 결정론적 카탈로그, 세 개의 배포 채널 — 수익 $3,000까지 초기 지출 $0.",
+      "distribution.sub": "하나의 결정론적 카탈로그 — 공식 MCP Registry·Glama·MCPize·Apify에서 검증되며, 수익 $3,000까지 초기 지출 $0.",
+      "registry.eyebrow": "레지스트리 & 검증",
+      "registry.title": "공식 MCP Registry에 게시, Glama 소유권 인증을 마쳤습니다.",
+      "registry.sub": "모든 도구가 검증된 레지스트리 레코드, 소유권 인증을 마친 Glama 리스팅(Healthy · TDQS A), 도구 애노테이션과 출력 스키마를 포함한 동일한 v1.1 MCP 스키마를 갖추었습니다.",
+      "registry.stamp": "2026-12-21 HST 검증",
+      "registry.mcp.pill": "5/5 활성",
+      "registry.mcp.body": "네임스페이스 io.github.imloveleejoy-code/* · 버전 1.0.0 · Streamable HTTP 원격 엔드포인트 · 게시 2026-12-22 06:21 UTC.",
+      "registry.glama.ownership": "소유권 인증",
+      "registry.glama.pill": "5/5 정상",
+      "registry.glama.body": "5개 커넥터 모두 GitHub 소유권 인증을 마쳤습니다. 전부 Healthy · 가동률 100.0% · 프로필 완성도 100%이며, Glama TDQS 등급은 다섯 개 모두 A(5.0점 만점에 3.9–4.4)입니다.",
+      "registry.row.active": "활성 · v1.0.0",
+      "registry.row.glama_badge": "Glama · 정상",
+      "registry.row.tdqs": "TDQS",
+      "registry.tool.completion-receipt-qa": "완료 영수증 QA",
+      "registry.tool.roblox-glb-spec-qa": "로블록스 GLB 규격 QA",
+      "registry.tool.web-seo-a11y": "웹 SEO·OG·WCAG 감사",
+      "registry.tool.youtube-hook-analyzer": "유튜브·쇼츠 훅 분석기",
+      "registry.tool.global-size-converter": "글로벌 사이즈 변환기",
       "channel.mcpize.badge": "무료 Community Catalog",
       "channel.mcpize.body": "MCPize에는 3개 서버가 라이브로 올라가 있어 에이전트가 발견하고 바로 연결할 수 있습니다. 유튜브 훅 분석기는 12월 22일 15:40 HST 예약, 글로벌 사이즈 변환기는 대기 중입니다. Free 플랜은 하루 새 서버 3개까지 허용해 제작 속도와 맞습니다.",
       "channel.mcpize.scheduled_short": "12/22 · 15:40 HST",
       "channel.mcpize.pending_short": "대기",
       "status.live": "라이브",
+      "verify.registry": "MCP Registry",
+      "verify.active": "활성",
+      "verify.glama": "Glama",
+      "verify.healthy": "정상",
+      "verify.schema": "스키마 v1.1",
+      "verify.official_registry": "공식 MCP Registry",
+      "verify.live": "라이브",
+      "verify.scheduled": "예약",
+      "verify.pending": "대기",
+      "verify.paid_live": "유료 라이브",
+      "verify.drawer_schema": "v1.1 · 스키마 & 애노테이션",
       "channel.hub.badge": "지금 이 사이트",
       "channel.hub.body": "100개 도구를 위한 자체 브랜드 홈입니다. 등록 수 제한 없음, 완전한 SEO, AI 에이전트가 모든 엔드포인트를 크롤링할 수 있는 llms.txt. GitHub Pages 무료($0) 호스팅.",
       "channel.hub.li1": "정적 HTML/CSS/JS · 빌드 단계 없음 · 추적 없음",
@@ -199,7 +269,7 @@
       "roadmap.sub": "새 결정론적 도구가 MCPize·이 허브·Apify를 통해 거의 매일 추가됩니다. 목표: 2027년 1월 31일까지 100개 공개.",
       "roadmap.note": "6번~100번 도구 추가는 커밋 하나면 됩니다: data/tools.json에 항목을 덧붙이세요.",
       "footer.tagline": "AI 에이전트를 위한 결정론적 도구.",
-      "footer.verified": "상태는 2026년 12월 21일 배포 기록에서 확인",
+      "footer.verified": "상태는 2026년 12월 21일 라이브 기록에서 확인",
       "footer.fine": "Roblox는 Roblox Corporation의 상표이며 Joyleestudio는 Roblox Corporation과 제휴하거나 보증받지 않았습니다. 사용자 수·리뷰·수익을 주장하지 않습니다.",
       "drawer.tools": "이 서버의 도구",
       "drawer.connect": "연결",
@@ -211,6 +281,8 @@
       "drawer.limits": "알려진 한계",
       "drawer.close": "상세 닫기",
       "drawer.open_mcpize": "MCPize에서 열기",
+      "drawer.open_glama": "Glama 커넥터",
+      "drawer.open_registry": "레지스트리 레코드",
       "drawer.open_apify": "Apify에서 열기",
       "drawer.health": "헬스 엔드포인트",
       "drawer.copy_endpoint": "엔드포인트 복사",
@@ -249,7 +321,7 @@
       "status.built_short": "빌드 완료",
       "error.load": "data/tools.json을 불러오지 못했습니다. 이 폴더를 HTTP로 서빙(python3 -m http.server)한 뒤 새로고침하세요.",
       "doc.title": "Joyleestudio Tool Hub — AI 에이전트를 위한 결정론적 MCP 도구",
-      "doc.desc": "AI 에이전트를 위한 결정론적 MCP 도구: 출시 전 이미지 QA, 로블록스 GLB 규격, SEO·WCAG 감사, 유튜브 훅 분석, 사이즈 변환. 매일 3회 무료."
+      "doc.desc": "AI 에이전트를 위한 결정론적 MCP 도구 — 공식 MCP Registry 5/5 활성, Glama 5/5 정상(소유권 인증 · TDQS A등급). 출시 전 이미지 QA, 로블록스 GLB 규격, SEO·WCAG 감사, 유튜브 훅 분석, 사이즈 변환. 매일 3회 무료."
     }
   };
 
@@ -298,6 +370,7 @@
     els.drawerKicker = $("#drawer-kicker");
     els.drawerTitle = $("#drawer-title");
     els.drawerStatusRow = $("#drawer-status-row");
+    els.drawerSignals = $("#drawer-signals");
     els.drawerDesc = $("#drawer-desc");
     els.drawerTools = $("#drawer-tools");
     els.connectTabs = $("#connect-tabs");
@@ -447,6 +520,33 @@
     return { main: main, sub: sub };
   }
 
+  function tdqsLabel(glama) {
+    var tdqs = (glama && glama.tdqs) || {};
+    if (!tdqs.grade || tdqs.score == null) return "";
+    var scale = tdqs.scale != null ? Number(tdqs.scale) : 5;
+    return "TDQS " + tdqs.grade + " " + Number(tdqs.score).toFixed(1) + "/" + scale.toFixed(1);
+  }
+
+  function verificationChips(tool) {
+    var v = tool.verification || {};
+    var reg = v.mcp_registry || {};
+    var glama = v.glama || {};
+    var out = [];
+    if (reg.status === "active") {
+      out.push('<span class="verify-chip"><span class="dot dot-live" aria-hidden="true"></span>' + esc(t("verify.registry")) + " · " + esc(t("verify.active")) + "</span>");
+    }
+    if (glama.status === "healthy") {
+      var glamaChip = esc(t("verify.glama")) + " · " + esc(t("verify.healthy"));
+      var tdqs = tdqsLabel(glama);
+      if (tdqs) glamaChip += " · " + esc(tdqs);
+      out.push('<span class="verify-chip"><img class="glama-mark" src="assets/brand/glama-mark.svg" width="8" height="11" alt="">' + glamaChip + "</span>");
+    }
+    if (v.schema) {
+      out.push('<span class="verify-chip verify-chip-schema">' + esc(t("verify.schema")) + "</span>");
+    }
+    return out.join("");
+  }
+
   function renderCards() {
     if (!els.grid) return;
     var list = visibleTools();
@@ -488,6 +588,7 @@
               '<span class="card-price-sub">' + esc(price.sub) + "</span>" +
             "</div>" +
           "</div>" +
+          '<div class="card-verify">' + verificationChips(tool) + "</div>" +
           '<footer class="card-foot">' +
             '<div class="card-badges">' + channelBadges(tool) + "</div>" +
             '<span class="card-open">' + esc(t("card.connect")) +
@@ -603,6 +704,41 @@
     }
   }
 
+  /* ---------- Drawer: verification signals ---------- */
+  function renderDrawerSignals(tool) {
+    if (!els.drawerSignals) return;
+    var v = tool.verification || {};
+    var reg = v.mcp_registry || {};
+    var glama = v.glama || {};
+    var ch = tool.channels || [];
+    var out = [];
+    if (reg.status === "active") {
+      out.push('<span class="verify-pill verify-pill-live"><span class="dot dot-live" aria-hidden="true"></span>' + esc(t("verify.official_registry")) + " · " + esc(t("verify.active")) + "</span>");
+    }
+    if (glama.status === "healthy" || glama.ownership === "verified") {
+      var glamaParts = [esc(t("verify.glama"))];
+      if (glama.ownership === "verified") glamaParts.push(esc(t("registry.glama.ownership")));
+      if (glama.status === "healthy") glamaParts.push(esc(t("verify.healthy")));
+      var glamaTdqs = tdqsLabel(glama);
+      if (glamaTdqs) glamaParts.push(esc(glamaTdqs));
+      out.push('<span class="verify-pill verify-pill-live"><img class="glama-mark" src="assets/brand/glama-mark.svg" width="9" height="12" alt="">' + glamaParts.join(" · ") + "</span>");
+    }
+    if (ch.indexOf("mcpize") !== -1) {
+      out.push('<span class="verify-pill verify-pill-live"><span class="dot dot-live" aria-hidden="true"></span>MCPize · ' + esc(t("verify.live")) + "</span>");
+    } else if (ch.indexOf("mcpize_scheduled") !== -1) {
+      out.push('<span class="verify-pill verify-pill-scheduled"><span class="dot dot-scheduled" aria-hidden="true"></span>MCPize · ' + esc(t("verify.scheduled")) + "</span>");
+    } else if (ch.indexOf("mcpize_pending") !== -1) {
+      out.push('<span class="verify-pill verify-pill-pending"><span class="dot dot-built" aria-hidden="true"></span>MCPize · ' + esc(t("verify.pending")) + "</span>");
+    }
+    if (tool.apify_slot != null) {
+      out.push('<span class="verify-pill verify-pill-live"><span class="dot dot-live" aria-hidden="true"></span>Apify Store · ' + esc(t("verify.paid_live")) + "</span>");
+    }
+    if (v.schema) {
+      out.push('<span class="verify-pill verify-pill-accent">' + esc(t("verify.drawer_schema")) + "</span>");
+    }
+    els.drawerSignals.innerHTML = out.join("");
+  }
+
   /* ---------- Drawer: full render ---------- */
   function renderDrawer() {
     var tool = state.activeTool;
@@ -621,6 +757,7 @@
       statusHtml += '<span class="drawer-status-note">· ' + esc(loc(tool.apify.status_label)) + "</span>";
     }
     els.drawerStatusRow.innerHTML = statusHtml;
+    renderDrawerSignals(tool);
 
     els.drawerDesc.textContent = loc(tool.description);
 
@@ -671,8 +808,15 @@
 
     // links
     var links = [];
+    var vf = tool.verification || {};
     if (tool.mcpize_url) {
       links.push('<a class="drawer-link primary" href="' + esc(tool.mcpize_url) + '" target="_blank" rel="noopener">' + esc(t("drawer.open_mcpize")) + ' <span aria-hidden="true">↗</span></a>');
+    }
+    if (vf.glama && vf.glama.url) {
+      links.push('<a class="drawer-link drawer-link-glama" href="' + esc(vf.glama.url) + '" target="_blank" rel="noopener"><img class="glama-mark" src="assets/brand/glama-mark.svg" width="9" height="12" alt="">' + esc(t("drawer.open_glama")) + ' <span aria-hidden="true">↗</span></a>');
+    }
+    if (vf.mcp_registry && vf.mcp_registry.url) {
+      links.push('<a class="drawer-link" href="' + esc(vf.mcp_registry.url) + '" target="_blank" rel="noopener">' + esc(t("drawer.open_registry")) + ' <span aria-hidden="true">↗</span></a>');
     }
     if (tool.apify && tool.apify.url) {
       links.push('<a class="drawer-link" href="' + esc(tool.apify.url) + '" target="_blank" rel="noopener">' + esc(t("drawer.open_apify")) + ' <span aria-hidden="true">↗</span></a>');

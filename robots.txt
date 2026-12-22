@@ -1,0 +1,8 @@
+# Joyleestudio Tool Hub — all crawlers welcome (including AI agents)
+User-agent: *
+Allow: /
+
+# Machine-readable catalog for AI agents
+# https://imloveleejoy-code.github.io/joyleestudio-tools/llms.txt
+
+Sitemap: https://imloveleejoy-code.github.io/joyleestudio-tools/sitemap.xml

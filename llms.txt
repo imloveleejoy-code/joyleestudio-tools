@@ -1,0 +1,82 @@
+# Joyleestudio Tool Hub
+
+> Deterministic MCP servers and compact JSON-receipt tools for AI agents — QA, SEO, creator and commerce utilities. Every server is stateless Streamable HTTP MCP (JSON-RPC 2.0), makes no LLM calls, and charges $0 for the first 3 calls per day. Status verified from deployment records on 2026-12-21.
+
+- Site: https://imloveleejoy-code.github.io/joyleestudio-tools/
+- Machine-readable catalog (JSON): https://imloveleejoy-code.github.io/joyleestudio-tools/data/tools.json
+- Sitemap: https://imloveleejoy-code.github.io/joyleestudio-tools/sitemap.xml
+- Current totals: 5 tools — all 5 live on Render Free. MCPize listings: 3 live, 1 scheduled (YouTube & Shorts Hook Analyzer, 2026-12-22 15:40 HST), 1 pending (Global Size Converter). Roadmap: 100 tools by 2027-01-31.
+
+## How to connect (any Streamable HTTP MCP client)
+
+- Transport: HTTP POST to the tool’s `/mcp` URL, JSON-RPC 2.0 (`initialize`, `tools/list`, `tools/call`).
+- Protocol version: `2025-03-26`. No authentication on direct Render endpoints.
+- Health check: `GET /health` on the same host.
+- First call after ~15 min idle may take up to ~50 s (Render Free cold start).
+- Every tool returns a compact JSON receipt with `verdict` (pass | needs_fix | unverified), a 0–100 `score` where applicable, `error_code`s instead of guesses, and an explicit `unverified` / `studio_unverified` list for what cannot be proven.
+
+## Tools
+
+### Completion Receipt QA
+- ID: completion-receipt-qa · Slug: completionreceiptqa
+- Status: live (Render + MCPize)
+- MCP endpoint: https://completion-receipt-mcp.onrender.com/mcp
+- MCPize listing: https://mcpize.com/mcp/completionreceiptqa
+- Functions: `audit_single_asset` (1 image → full receipt), `audit_asset_bundle` (up to 5 images → per-file verdicts, duplicates, prioritized fixes)
+- Use for: pre-release QA of game thumbnails, app UI screenshots, social images — edge clipping, alpha, focal clarity, contrast, 180px legibility, near-duplicates, request-spec mismatches.
+- Pricing: 3 free single-image checks/day → $0.90 per image · $4.50 per 5-image bundle.
+- Verified: check_assets.py v2.4 engine; 53/53 MCP server tests; 5/5 synthetic defects caught with 0/5 false positives; 10-image set in 0.50 s locally at $0.00.
+- Limits: deterministic pixel heuristics (not artistic judgment); read-only; Render cold start ~50 s.
+
+### Roblox GLB Spec QA
+- ID: roblox-glb-spec-qa · Slug: robloxglbqamcp
+- Status: live (Render + MCPize); Apify Store slot #1 of 5 — published 2026-12-21 with pay-per-event monetization ($0.02 single / $0.08 batch), build 0.0.3 Succeeded, verified run 100/100 pass in 292.9 ms; Apify Store search indexing can take up to 3 days
+- Apify Store listing: https://apify.com/joyleestudio/roblox-glb-spec-qa
+- MCP endpoint: https://roblox-glb-qa-mcp.onrender.com/mcp
+- MCPize listing: https://mcpize.com/mcp/robloxglbqamcp
+- Apify Actor endpoint (requires Apify API token): https://joyleestudio--roblox-glb-spec-qa.apify.actor/mcp
+- Functions: `validate_roblox_glb` (file_url or base64 → full receipt), `validate_roblox_glb_batch` (1–5 GLBs)
+- Asset types (9): ugc_hat, ugc_hair, ugc_face, ugc_back, ugc_waist, ugc_shoulder, ugc_front, ugc_neck, generic_prop
+- Checks: 4,000-triangle rigid accessory budget (20,000 props), single mesh & material, embedded textures ≤1024, UVs, normals, bounding-box reference sizes, GLB integrity. Draco/meshopt GLBs are rejected as `unsupported_version`.
+- Pricing: 3 free single checks/day → $0.02 per GLB · $0.08 per 5-GLB batch.
+- Verified: 191/191 server checks; ~2.5 ms per 4,000-triangle GLB; 24.5 MB idle RSS.
+- Limits: studio_unverified (avatar clipping, lighting, upload eligibility, watertightness, attachment points) must be checked in Roblox Studio. Not affiliated with or endorsed by Roblox Corporation.
+
+### Web SEO, OG & WCAG Audit
+- ID: web-seo-a11y · Slug: webseoa11y
+- Status: live (Render + MCPize)
+- MCP endpoint: https://web-seo-a11y-mcp.onrender.com/mcp
+- MCPize listing: https://mcpize.com/mcp/webseoa11y
+- Functions: `audit_web_page` (URL → SEO 40 · Social/OG 20 · A11y 25 · Links 15), `check_color_contrast` (free WCAG 2.1 calculator)
+- Use for: pre-deploy sanity checks — title/description length, canonical, lang, viewport, noindex, h1, JSON-LD, Open Graph/Twitter, img alt, form labels, literal WCAG contrast, up to 20 broken links.
+- Pricing: 3 free page audits/day → $0.02 per page · $0.08 per 5-page batch · `check_color_contrast` always free.
+- Verified: 230/230 mocked unit + E2E tests (+4/4 live); 0.09 s live fetch of example.com; ~24 MB idle RSS; 3.3 KB clean-page receipt.
+- Limits: no JavaScript execution, no external CSS fetching (JS DOM and computed contrast are listed under `unverified`); HTML-level heuristics; link probing capped at 20 links; public http(s) on ports 80/443 only.
+
+### YouTube & Shorts Hook Analyzer
+- ID: youtube-hook-analyzer · Slug: youtube-transcript-hook-analyzer
+- Status: live on Render; MCPize listing scheduled 2026-12-22 15:40 HST
+- MCP endpoint: https://youtube-transcript-hook-mcp.onrender.com/mcp
+- Functions: `extract_transcript_hook` (1 video → deduped transcript, hook_3s / hook_10s, EN/KO pattern tags, 0–100 hook_score, notes), `extract_transcript_batch` (up to 5 URLs)
+- Use for: finding the opening hook of a YouTube video or Short and getting a clean transcript for analysis. Accepts watch, youtu.be, shorts, live, embed, mobile URLs or an 11-char ID.
+- Pricing: 3 free single calls/day → $0.02 per video · $0.08 per 5-video batch. A $4.99–$9/mo bundle pack is suggested for heavy use (not implemented).
+- Verified: 230/230 hermetic tests; 0.5–1.3 s live transcript fetch when YouTube allows; 28.3 MB idle RSS; 11 pattern tags.
+- Limits: YouTube rate-limits shared cloud IPs — the server returns structured `error_code: rate_limited` (observed on Render at deploy time). Public captioned videos only. Hook scoring is a heuristic rubric; no translation.
+
+### Global Size Converter
+- ID: global-size-converter · Slug: global-size-converter
+- Status: live on Render Free; MCPize listing pending
+- MCP endpoint: https://global-size-converter-mcp.onrender.com/mcp
+- Health: https://global-size-converter-mcp.onrender.com/health
+- Functions: `convert_single_size`, `convert_size_chart_bundle` (1–50 SKUs + CSV), `list_supported_categories`
+- Coverage: 11 tables, 150 rows, 30 cited sources — women/men/kids shoes & apparel, rings, belts, hats, dog & cat.
+- Pricing: 3 free lookups/day → $0.02 per lookup · $0.08 per 50-SKU bundle.
+- Verified: 109/109 local tests; live /health dataset 11 tables / 150 rows / 30 sources; US women's 7 → UK 4.5 · EU 38 · JP 24 cm · KR 240 mm (200 OK, 0.087 s).
+- Limits: exact rows only (`unverified` + nearest rows instead of interpolation); brand-specific charts are variance notes; Render cold start ~50 s.
+
+## Distribution
+
+- MCPize (Free Community Catalog): https://mcpize.com — 3 servers live, 1 scheduled (YouTube & Shorts Hook Analyzer, 2026-12-22 15:40 HST), 1 pending (Global Size Converter); Free plan cap 3 new servers/day.
+- Joyleestudio Tool Hub: this site — owned brand home, unlimited tools, SEO + llms.txt.
+- Apify Store: top 5 highest-demand tools only (Free plan cap 5 Actors / 30 days), pay-per-event. Slot #1: `joyleestudio/roblox-glb-spec-qa` — published & monetized: https://apify.com/joyleestudio/roblox-glb-spec-qa
+- Joyleestudio Pro / Bundle via Polar.sh: coming soon — no checkout is live and no card is needed to try free endpoints.

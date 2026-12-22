@@ -1,0 +1,495 @@
+{
+  "meta": {
+    "site_name": "Joyleestudio Tool Hub",
+    "brand": "Joyleestudio",
+    "base_url": "https://imloveleejoy-code.github.io/joyleestudio-tools/",
+    "repo": "imloveleejoy-code/joyleestudio-tools",
+    "updated_at": "2026-12-21",
+    "target_total": 100,
+    "target_date": "2027-01-31",
+    "categories": [
+      { "id": "qa-dev", "label": { "en": "QA & Dev", "ko": "QA & 개발" } },
+      { "id": "creator", "label": { "en": "Creator", "ko": "크리에이터" } },
+      { "id": "commerce", "label": { "en": "Commerce", "ko": "커머스" } }
+    ]
+  },
+  "tools": [
+    {
+      "id": "completion-receipt-qa",
+      "order": 1,
+      "slug": "completionreceiptqa",
+      "name": { "en": "Completion Receipt QA", "ko": "완료 영수증 QA" },
+      "short_name": "Completion Receipt",
+      "tagline": {
+        "en": "Pre-release image & asset QA with a 100-point deterministic receipt.",
+        "ko": "출시 전 이미지·에셋을 100점 만점 결정론적 영수증으로 검수."
+      },
+      "description": {
+        "en": "Checks game thumbnails, app UI screenshots and social images before release: edge clipping, alpha, focal clarity, contrast, 180px legibility, near-duplicates and request-spec mismatches. One call returns a compact JSON receipt with pass / needs_fix / unverified, a 0–100 score (PASS at 85+) and a 3-line fix. Runs locally on Pillow + OpenCV + NumPy — no LLM, no third-party uploads.",
+        "ko": "출시 전 게임 썸네일·앱 UI 스크린샷·소셜 이미지를 검수합니다. 4면 잘림, 알파, 초점 명료도, 대비, 180px 가독성, 근접 중복, 요청서 불일치를 확인해 pass / needs_fix / unverified 판정, 0–100 점수(85점 이상 PASS), 3줄 수정안을 JSON 영수증으로 돌려줍니다. Pillow + OpenCV + NumPy 로컬 처리 — LLM도 외부 업로드도 없습니다."
+      },
+      "status": "live",
+      "status_note": {
+        "en": "Live on Render + MCPize",
+        "ko": "Render + MCPize 라이브"
+      },
+      "category": "qa-dev",
+      "channels": ["mcpize", "direct"],
+      "mcpize_url": "https://mcpize.com/mcp/completionreceiptqa",
+      "mcp_endpoint": "https://completion-receipt-mcp.onrender.com/mcp",
+      "health_url": "https://completion-receipt-mcp.onrender.com/health",
+      "docs_url": null,
+      "icon": "assets/brand/icon-completion-receipt-256.webp",
+      "icon_96": "assets/brand/icon-completion-receipt-96.webp",
+      "accent": "#2DD4BF",
+      "apify_slot": null,
+      "apify": null,
+      "tools": [
+        {
+          "name": "audit_single_asset",
+          "desc": {
+            "en": "1 image → full numeric receipt with score, evidence and a 3-line fix (free daily taste).",
+            "ko": "이미지 1장 → 점수·근거·3줄 수정안이 담긴 전체 수치 영수증 (무료 맛보기)."
+          }
+        },
+        {
+          "name": "audit_asset_bundle",
+          "desc": {
+            "en": "Up to 5 images → per-file verdicts, duplicate pairs, request-spec check and prioritized fix list.",
+            "ko": "최대 5장 → 파일별 판정, 중복 쌍, 요청서 대조, 우선순위 수정 목록."
+          }
+        }
+      ],
+      "pricing": {
+        "free_per_day": 3,
+        "currency": "USD",
+        "single_usd": "0.90",
+        "single_unit": { "en": "per image", "ko": "이미지당" },
+        "bundle_usd": "4.50",
+        "bundle_items": 5,
+        "bundle_label": { "en": "5-image bundle", "ko": "5장 묶음" },
+        "summary": {
+          "en": "3 free single-image checks / day → $0.90 per image · $4.50 per 5-image bundle",
+          "ko": "하루 무료 단건 3회 → 이미지당 $0.90 · 5장 묶음 $4.50"
+        },
+        "note": {
+          "en": "Prices live in the server's upgrade envelope on the free MCPize Community Catalog; payment enforcement belongs to the gateway layer and is not wired yet.",
+          "ko": "가격은 MCPize 무료 Community Catalog 서버 응답의 upgrade 블록에 담깁니다. 실제 결제 집행은 아직 연결되지 않은 게이트웨이 몫입니다."
+        }
+      },
+      "test_metrics": [
+        { "value": "v2.4", "label": { "en": "check_assets.py engine", "ko": "check_assets.py 엔진" } },
+        { "value": "53/53", "label": { "en": "MCP server tests passed", "ko": "MCP 서버 테스트 통과" } },
+        { "value": "5/5 · 0/5", "label": { "en": "synthetic defects caught · false positives", "ko": "합성 결함 검출 · 정상 오탐" } },
+        { "value": "0.50 s", "label": { "en": "for a 10-image set (local, $0.00)", "ko": "10장 세트 처리 (로컬, $0.00)" } }
+      ],
+      "limits": [
+        {
+          "en": "Render Free sleeps after ~15 min idle; the first call can take ~50 s to wake.",
+          "ko": "Render Free는 약 15분 유휴 후 잠들고, 첫 호출이 깨어나는 데 ~50초 걸릴 수 있습니다."
+        },
+        {
+          "en": "Deterministic pixel heuristics: it validates technical/visual completion, not artistic quality or brand fit.",
+          "ko": "결정론적 픽셀 휴리스틱입니다. 기술·시각적 완성도를 검사할 뿐 예술성이나 브랜드 적합성은 판단하지 않습니다."
+        },
+        {
+          "en": "Read-only QA: the receipt tells you what to fix, it never edits the image.",
+          "ko": "읽기 전용 검수입니다. 무엇을 고칠지 알려주지만 이미지를 수정하지는 않습니다."
+        },
+        {
+          "en": "MCPize listing is the Free Community Catalog; paid per-call billing is not connected to a payment provider yet.",
+          "ko": "MCPize 등록은 무료 Community Catalog이며, 유료 건당 과금은 아직 결제사와 연동되지 않았습니다."
+        }
+      ],
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "roblox-glb-spec-qa",
+      "order": 2,
+      "slug": "robloxglbqamcp",
+      "name": { "en": "Roblox GLB Spec QA", "ko": "로블록스 GLB 규격 QA" },
+      "short_name": "Roblox GLB Spec QA",
+      "tagline": {
+        "en": "Validates any .glb against documented Roblox UGC & prop specs in ~3 ms.",
+        "ko": "Roblox UGC·소품 .glb를 문서화된 규격과 대조해 ~3 ms 만에 검사."
+      },
+      "description": {
+        "en": "Deterministic Roblox 3D asset QA for AI agents and creators: 4,000-triangle rigid accessory budget (20,000 for generic props), single mesh & material, embedded textures ≤1024, UVs, normals, bounding-box reference sizes and full GLB file integrity across 9 asset types. Returns verdict, 0–100 score, per-rule checks, fix suggestions and an explicit studio_unverified list. Pure Python stdlib — no Blender, GPU or LLM.",
+        "ko": "AI 에이전트와 크리에이터를 위한 결정론적 Roblox 3D 에셋 검수기입니다. 리지드 액세서리 4,000 삼각형 예산(일반 소품 20,000), 단일 메시·재질, 내장 텍스처 ≤1024, UV, 노멀, 바운딩 박스 참고 규격, GLB 파일 무결성을 9종 asset_type에 대해 확인합니다. verdict, 0–100 점수, 규칙별 체크, 수정 제안, studio_unverified 목록을 반환합니다. 순수 Python 표준 라이브러리 — Blender·GPU·LLM 불필요."
+      },
+      "status": "live",
+      "status_note": {
+        "en": "Live on Render + MCPize · Apify Store published (slot #1 of 5, pay per event)",
+        "ko": "Render + MCPize 라이브 · Apify Store 공개 (5개 중 슬롯 #1, 건당 과금)"
+      },
+      "category": "qa-dev",
+      "channels": ["mcpize", "direct", "apify"],
+      "mcpize_url": "https://mcpize.com/mcp/robloxglbqamcp",
+      "mcp_endpoint": "https://roblox-glb-qa-mcp.onrender.com/mcp",
+      "health_url": "https://roblox-glb-qa-mcp.onrender.com/health",
+      "docs_url": null,
+      "icon": "assets/brand/icon-roblox-glb-qa-256.webp",
+      "icon_96": "assets/brand/icon-roblox-glb-qa-96.webp",
+      "accent": "#A78BFA",
+      "apify_slot": 1,
+      "apify": {
+        "actor": "joyleestudio/roblox-glb-spec-qa",
+        "actor_id": "g2emshkbBzppLhIbs",
+        "slot": 1,
+        "slots_total": 5,
+        "status": "published",
+        "status_label": {
+          "en": "Apify Store slot #1 · published (Store search indexing up to 3 days)",
+          "ko": "Apify Store 슬롯 #1 · 공개됨 (Store 검색 노출 최대 3일)"
+        },
+        "url": "https://apify.com/joyleestudio/roblox-glb-spec-qa",
+        "build": "0.0.3",
+        "build_status": "Succeeded",
+        "verified_run": "100/100 pass in 292.9 ms",
+        "endpoint": "https://joyleestudio--roblox-glb-spec-qa.apify.actor/mcp",
+        "note": {
+          "en": "Published on the Apify Store with pay-per-event monetization ($0.02 per single check · $0.08 per batch of up to 5), KYC verified and PayPal payout set. Store search indexing can take up to 3 days. Direct endpoint calls require an Apify API token.",
+          "ko": "건당 과금($0.02 단건 · $0.08 최대 5개 배치)으로 Apify Store에 공개됐고 KYC·PayPal 정산이 설정됐습니다. Store 검색 노출은 최대 3일 걸릴 수 있습니다. 직접 엔드포인트 호출에는 Apify API 토큰이 필요합니다."
+        }
+      },
+      "tools": [
+        {
+          "name": "validate_roblox_glb",
+          "desc": {
+            "en": "One GLB via HTTPS URL or base64 → full receipt with verdict, score, metrics, checks and fixes.",
+            "ko": "HTTPS URL 또는 base64 GLB 1개 → verdict·점수·지표·체크·수정안이 담긴 전체 영수증."
+          }
+        },
+        {
+          "name": "validate_roblox_glb_batch",
+          "desc": {
+            "en": "1–5 GLBs in one call; a bad item never fails the rest of the batch.",
+            "ko": "한 번에 1–5개 GLB; 잘못된 항목이 있어도 나머지 결과는 유지됩니다."
+          }
+        }
+      ],
+      "pricing": {
+        "free_per_day": 3,
+        "currency": "USD",
+        "single_usd": "0.02",
+        "single_unit": { "en": "per GLB", "ko": "GLB당" },
+        "bundle_usd": "0.08",
+        "bundle_items": 5,
+        "bundle_label": { "en": "5-GLB batch", "ko": "5개 배치" },
+        "summary": {
+          "en": "3 free single checks / day → $0.02 per GLB · $0.08 per 5-GLB batch ($0.016 each)",
+          "ko": "하루 무료 단건 3회 → GLB당 $0.02 · 5개 배치 $0.08 (개당 $0.016)"
+        },
+        "note": {
+          "en": "Pricing envelope is shown in the MCPize server responses; the Apify Store Actor is live with pay-per-event pricing ($0.02 per GLB · $0.08 per 5-GLB batch).",
+          "ko": "가격 안내는 MCPize 서버 응답에 담깁니다. Apify Store Actor는 건당 과금($0.02 / $0.08)으로 라이브 중입니다."
+        }
+      },
+      "test_metrics": [
+        { "value": "191/191", "label": { "en": "server checks passed (~0.5 s)", "ko": "서버 체크 통과 (~0.5초)" } },
+        { "value": "~2.5 ms", "label": { "en": "per 4,000-triangle GLB", "ko": "4,000 삼각형 GLB당" } },
+        { "value": "24.5 MB", "label": { "en": "measured idle RSS", "ko": "측정 유휴 메모리(RSS)" } },
+        { "value": "100/100", "label": { "en": "Apify run verdict · build 0.0.3 · 292.9 ms", "ko": "Apify 실행 판정 · 빌드 0.0.3 · 292.9 ms" } }
+      ],
+      "limits": [
+        {
+          "en": "Draco / meshopt compressed GLBs are rejected as unsupported_version instead of guessed.",
+          "ko": "Draco·meshopt 압축 GLB는 추측하지 않고 unsupported_version으로 거부합니다."
+        },
+        {
+          "en": "studio_unverified: avatar clipping, lighting, upload eligibility, watertightness and attachment points cannot be proven from the binary — check them in Roblox Studio.",
+          "ko": "studio_unverified: 아바타 착용 시 겹침, 조명, 업로드 자격, 워터타이트, 부착점은 파일만으로 증명할 수 없어 Roblox Studio에서 확인해야 합니다."
+        },
+        {
+          "en": "Bounding box uses mesh-local bounds; Roblox decides final upload eligibility. Not affiliated with or endorsed by Roblox Corporation.",
+          "ko": "바운딩 박스는 메시 로컬 기준이며 최종 업로드 적격 여부는 Roblox가 결정합니다. Roblox Corporation과 제휴·보증 관계가 없습니다."
+        },
+        {
+          "en": "Render Free cold start ~50 s; the Apify Store listing is public, but Store search indexing can take up to 3 days. Direct Apify endpoint calls require an Apify API token.",
+          "ko": "Render Free 콜드 스타트 ~50초. Apify Store 목록은 공개됐지만 검색 노출까지 최대 3일 걸릴 수 있습니다. Apify 엔드포인트 직접 호출에는 API 토큰이 필요합니다."
+        }
+      ],
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "web-seo-a11y",
+      "order": 3,
+      "slug": "webseoa11y",
+      "name": { "en": "Web SEO, OG & WCAG Audit", "ko": "웹 SEO·OG·WCAG 감사" },
+      "short_name": "Web SEO & WCAG Audit",
+      "tagline": {
+        "en": "Zero-browser audit for any public URL: SEO meta, Open Graph, WCAG contrast, broken links.",
+        "ko": "브라우저 없이 공개 URL 감사: SEO 메타, Open Graph, WCAG 대비, 깨진 링크."
+      },
+      "description": {
+        "en": "One public URL in, one compact JSON receipt out: title and description length, canonical, lang, viewport, noindex, h1, JSON-LD, Open Graph / Twitter cards, image alt coverage, form labels, WCAG 2.1 literal color contrast and up to 20 broken links. Verdict pass / needs_fix / unverified with a 0–100 score, capped issues and up to 3 fixes. ~0.1 s for a live page — pure Python stdlib, no headless Chrome.",
+        "ko": "공개 URL 하나를 넣으면 간결한 JSON 영수증 하나가 나옵니다. title·description 길이, canonical, lang, viewport, noindex, h1, JSON-LD, Open Graph·Twitter 카드, 이미지 alt, 폼 라벨, WCAG 2.1 색 대비, 최대 20개 깨진 링크를 점검합니다. pass / needs_fix / unverified 판정, 0–100 점수, 상한이 있는 이슈 목록, 최대 3개 수정안을 반환합니다. 라이브 페이지 ~0.1초 — 순수 Python 표준 라이브러리, 헤드리스 Chrome 불필요."
+      },
+      "status": "live",
+      "status_note": {
+        "en": "Live on Render + MCPize",
+        "ko": "Render + MCPize 라이브"
+      },
+      "category": "qa-dev",
+      "channels": ["mcpize", "direct"],
+      "mcpize_url": "https://mcpize.com/mcp/webseoa11y",
+      "mcp_endpoint": "https://web-seo-a11y-mcp.onrender.com/mcp",
+      "health_url": "https://web-seo-a11y-mcp.onrender.com/health",
+      "docs_url": null,
+      "icon": "assets/brand/icon-web-seo-wcag-256.webp",
+      "icon_96": "assets/brand/icon-web-seo-wcag-96.webp",
+      "accent": "#38BDF8",
+      "apify_slot": null,
+      "apify": null,
+      "tools": [
+        {
+          "name": "audit_web_page",
+          "desc": {
+            "en": "Audit one public page across SEO 40 · Social/OG 20 · A11y 25 · Links 15 (check_links toggles link probing).",
+            "ko": "공개 페이지 1개 감사: SEO 40 · 소셜/OG 20 · 접근성 25 · 링크 15 (check_links로 링크 점검 선택)."
+          }
+        },
+        {
+          "name": "check_color_contrast",
+          "desc": {
+            "en": "Free WCAG 2.1 contrast ratio calculator with nearest-passing color hint.",
+            "ko": "무료 WCAG 2.1 대비 계산기 — 기준을 통과하는 가장 가까운 색 제안 포함."
+          }
+        }
+      ],
+      "pricing": {
+        "free_per_day": 3,
+        "currency": "USD",
+        "single_usd": "0.02",
+        "single_unit": { "en": "per page", "ko": "페이지당" },
+        "bundle_usd": "0.08",
+        "bundle_items": 5,
+        "bundle_label": { "en": "5-URL batch", "ko": "5개 URL 배치" },
+        "free_utility": "check_color_contrast",
+        "summary": {
+          "en": "3 free page audits / day → $0.02 per page · $0.08 per 5-page batch · check_color_contrast is always free",
+          "ko": "하루 무료 페이지 감사 3회 → 페이지당 $0.02 · 5페이지 배치 $0.08 · check_color_contrast는 항상 무료"
+        },
+        "note": {
+          "en": "The server returns its free-quota and price envelope; billing is enforced by the gateway layer (not wired to a payment provider yet).",
+          "ko": "서버가 무료 할당량과 가격 안내를 반환합니다. 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다."
+        }
+      },
+      "test_metrics": [
+        { "value": "230/230", "label": { "en": "mocked unit + E2E tests passed (+4/4 live)", "ko": "모의 단위·E2E 테스트 통과 (+라이브 4/4)" } },
+        { "value": "0.09 s", "label": { "en": "live fetch of example.com", "ko": "example.com 라이브 조회" } },
+        { "value": "~24 MB", "label": { "en": "measured idle RSS", "ko": "측정 유휴 메모리(RSS)" } },
+        { "value": "3.3 KB", "label": { "en": "receipt for a clean page", "ko": "정상 페이지 영수증 크기" } }
+      ],
+      "limits": [
+        {
+          "en": "No JavaScript execution and no external CSS fetching — JS-rendered DOM and computed CSS contrast are always listed under unverified.",
+          "ko": "JavaScript를 실행하지 않고 외부 CSS도 가져오지 않습니다. JS로 렌더링된 DOM과 계산된 CSS 대비는 항상 unverified로 표시됩니다."
+        },
+        {
+          "en": "HTML-level heuristics, not a full axe/WCAG audit (no keyboard or screen-reader testing).",
+          "ko": "HTML 수준 휴리스틱이며 전체 axe/WCAG 감사가 아닙니다 (키보드·스크린리더 테스트 없음)."
+        },
+        {
+          "en": "Link probing caps at 20 unique anchor links per page; some sites answer 403/429 to non-browser clients.",
+          "ko": "링크 점검은 페이지당 고유 링크 20개까지이며, 일부 사이트는 비브라우저 클라이언트에 403/429를 반환합니다."
+        },
+        {
+          "en": "Render Free cold start ~50 s; only public http(s) URLs on ports 80/443 are accepted.",
+          "ko": "Render Free 콜드 스타트 ~50초. 공개 http(s) URL의 80/443 포트만 허용합니다."
+        }
+      ],
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "youtube-hook-analyzer",
+      "order": 4,
+      "slug": "youtube-transcript-hook-analyzer",
+      "name": { "en": "YouTube & Shorts Hook Analyzer", "ko": "유튜브·쇼츠 훅 분석기" },
+      "short_name": "YouTube Hook Analyzer",
+      "tagline": {
+        "en": "Transcript + first-3-second hook analysis for any YouTube video or Short, as structured JSON.",
+        "ko": "유튜브 영상·쇼츠의 자막과 첫 3초 훅을 구조화된 JSON으로 분석."
+      },
+      "description": {
+        "en": "Takes any YouTube URL (watch, youtu.be, shorts, live, embed, mobile or an 11-char ID) and returns a deduped transcript plus deterministic hook analysis: exact hook_3s / hook_10s text, EN/KO pattern tags, a 0–100 hook_score, slow-intro detection and grounded notes. Two fetchers with automatic fallback, structured error codes, and a batch tool for up to 5 URLs. No LLM, no paid API, no cookies.",
+        "ko": "유튜브 URL(watch, youtu.be, shorts, live, embed, 모바일, 11자 ID)을 받아 중복 제거된 자막과 결정론적 훅 분석을 돌려줍니다. 정확한 hook_3s / hook_10s 텍스트, EN/KO 패턴 태그, 0–100 hook_score, 느린 도입부 감지, 근거 기반 노트를 제공합니다. 자동 폴백이 있는 두 가지 자막 엔진, 구조화된 오류 코드, 최대 5개 URL 배치 도구 포함. LLM·유료 API·쿠키 없음."
+      },
+      "status": "live",
+      "status_note": {
+        "en": "Live on Render · MCPize listing scheduled 2026-12-22 15:40 HST",
+        "ko": "Render 라이브 · MCPize 등록 예약 2026-12-22 15:40 HST"
+      },
+      "category": "creator",
+      "channels": ["direct", "mcpize_scheduled"],
+      "mcpize_url": null,
+      "mcpize_scheduled_at": "2026-12-22T15:40:00-10:00",
+      "mcp_endpoint": "https://youtube-transcript-hook-mcp.onrender.com/mcp",
+      "health_url": "https://youtube-transcript-hook-mcp.onrender.com/health",
+      "docs_url": null,
+      "icon": "assets/brand/icon-youtube-hook-256.webp",
+      "icon_96": "assets/brand/icon-youtube-hook-96.webp",
+      "accent": "#FB7185",
+      "apify_slot": null,
+      "apify": null,
+      "tools": [
+        {
+          "name": "extract_transcript_hook",
+          "desc": {
+            "en": "One video → deduped transcript, hook_3s / hook_10s, pattern tags, 0–100 hook score (free daily taste).",
+            "ko": "영상 1개 → 중복 제거 자막, hook_3s / hook_10s, 패턴 태그, 0–100 훅 점수 (무료 맛보기)."
+          }
+        },
+        {
+          "name": "extract_transcript_batch",
+          "desc": {
+            "en": "Up to 5 URLs in one call with per-URL results and error codes; partial failures stay isolated.",
+            "ko": "한 번에 최대 5개 URL, URL별 결과·오류 코드 반환, 부분 실패 격리."
+          }
+        }
+      ],
+      "pricing": {
+        "free_per_day": 3,
+        "currency": "USD",
+        "single_usd": "0.02",
+        "single_unit": { "en": "per video", "ko": "영상당" },
+        "bundle_usd": "0.08",
+        "bundle_items": 5,
+        "bundle_label": { "en": "5-video batch", "ko": "5개 영상 배치" },
+        "summary": {
+          "en": "3 free single calls / day → $0.02 per video · $0.08 per 5-video batch ($0.016 each)",
+          "ko": "하루 무료 단건 3회 → 영상당 $0.02 · 5개 배치 $0.08 (개당 $0.016)"
+        },
+        "subscription_note": {
+          "en": "A $4.99–$9/mo bundle pack is suggested for heavy users; the subscription is not implemented in this $0 server.",
+          "ko": "자주 쓰는 사용자에게는 월 $4.99–$9 번들 요금제를 제안합니다. 구독 자체는 이 $0 서버에 구현되어 있지 않습니다."
+        },
+        "note": {
+          "en": "MCPize listing opens 2026-12-22 15:40 HST (Free plan: 3 new servers/day). Until then use the direct endpoint.",
+          "ko": "MCPize 등록은 2026-12-22 15:40 HST에 열립니다 (Free 플랜: 하루 신규 서버 3개). 그 전까지는 직접 엔드포인트를 사용하세요."
+        }
+      },
+      "test_metrics": [
+        { "value": "230/230", "label": { "en": "hermetic tests passed (~0.8 s)", "ko": "자체 완결 테스트 통과 (~0.8초)" } },
+        { "value": "0.5–1.3 s", "label": { "en": "live transcript fetch when YouTube allows", "ko": "YouTube가 허용할 때 라이브 자막 조회" } },
+        { "value": "28.3 MB", "label": { "en": "measured idle RSS", "ko": "측정 유휴 메모리(RSS)" } },
+        { "value": "11", "label": { "en": "EN/KO hook pattern tags", "ko": "EN/KO 훅 패턴 태그" } }
+      ],
+      "limits": [
+        {
+          "en": "YouTube throttles shared cloud IPs: the endpoint returns a structured error_code: rate_limited instead of guessing (observed on Render at deploy time).",
+          "ko": "YouTube는 공유 클라우드 IP를 제한합니다. 엔드포인트는 추측 대신 구조화된 error_code: rate_limited를 반환합니다 (배포 당시 Render에서 확인됨)."
+        },
+        {
+          "en": "Public videos with captions only; live streams need a caption track. Hook scoring is a deterministic heuristic rubric, not semantic understanding, and transcripts are not translated.",
+          "ko": "자막이 있는 공개 영상만 지원하며 라이브 스트림은 자막 트랙이 있어야 합니다. 훅 점수는 결정론적 휴리스틱이며 의미 이해가 아니고 자막 번역도 하지 않습니다."
+        },
+        {
+          "en": "In-memory free quota resets on restart and is per instance; real billing belongs to the gateway.",
+          "ko": "무료 할당량은 메모리 기반이라 재시작 시 초기화되고 인스턴스별로 계산됩니다. 실제 과금은 게이트웨이 몫입니다."
+        },
+        {
+          "en": "Render Free cold start ~50 s; MCPize listing is scheduled for 2026-12-22 15:40 HST.",
+          "ko": "Render Free 콜드 스타트 ~50초. MCPize 등록은 2026-12-22 15:40 HST 예약입니다."
+        }
+      ],
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "global-size-converter",
+      "order": 5,
+      "slug": "global-size-converter",
+      "name": { "en": "Global Size Converter", "ko": "글로벌 사이즈 변환기" },
+      "short_name": "Global Size Converter",
+      "tagline": {
+        "en": "Source-cited clothing, shoe, ring, belt, hat and pet size conversions across 11 tables.",
+        "ko": "출처를 밝힌 의류·신발·반지·벨트·모자·반려동물 사이즈 변환표 11종."
+      },
+      "description": {
+        "en": "Exact-row size lookups across Women / Men / Kids shoes and apparel, rings, belts, hats, and dog & cat apparel — 11 tables, 150 rows, 30 cited sources. One SKU or a 1–50 SKU bundle returns status ok / unverified, nearest rows instead of invented sizes, variance notes, fit tips and a CSV export. Pure Python stdlib, deterministic lookup, no interpolation.",
+        "ko": "여성·남성·키즈 신발과 의류, 반지, 벨트, 모자, 강아지·고양이 옷까지 정확한 행 단위 사이즈 조회 — 표 11종, 150행, 출처 30개. SKU 1개 또는 1–50개 번들 요청에 ok / unverified 상태, 추측 대신 가장 가까운 행, 오차 안내, 핏 팁, CSV 내보내기를 반환합니다. 순수 Python 표준 라이브러리, 보간 없는 결정론적 조회."
+      },
+      "status": "live",
+      "status_note": {
+        "en": "Live on Render · MCPize listing pending",
+        "ko": "Render 라이브 · MCPize 등록 대기"
+      },
+      "category": "commerce",
+      "channels": ["direct", "mcpize_pending"],
+      "mcpize_url": null,
+      "mcp_endpoint": "https://global-size-converter-mcp.onrender.com/mcp",
+      "health_url": "https://global-size-converter-mcp.onrender.com/health",
+      "docs_url": null,
+      "icon": "assets/brand/icon-global-size-converter-256.webp",
+      "icon_96": "assets/brand/icon-global-size-converter-96.webp",
+      "accent": "#FBBF24",
+      "apify_slot": null,
+      "apify": null,
+      "tools": [
+        {
+          "name": "convert_single_size",
+          "desc": {
+            "en": "One size lookup (e.g. Women's US 7 → UK 4.5 · EU 38 · JP 24.0 cm · KR 240 mm) with fit tip, variance note and sources.",
+            "ko": "사이즈 1개 조회(예: 여성 US 7 → UK 4.5 · EU 38 · JP 24.0 cm · KR 240 mm), 핏 팁·오차 안내·출처 포함."
+          }
+        },
+        {
+          "name": "convert_size_chart_bundle",
+          "desc": {
+            "en": "1–50 SKUs per call with per-row status, nearest rows for misses, summary counts and a CSV export string.",
+            "ko": "한 번에 1–50 SKU, 행별 상태·미스 시 근접 행·요약 집계·CSV 내보내기 문자열."
+          }
+        },
+        {
+          "name": "list_supported_categories",
+          "desc": {
+            "en": "Catalog of categories, segments, systems, value ranges, row counts and sources.",
+            "ko": "카테고리·세그먼트·표기 시스템·값 범위·행 수·출처 목록."
+          }
+        }
+      ],
+      "pricing": {
+        "free_per_day": 3,
+        "currency": "USD",
+        "single_usd": "0.02",
+        "single_unit": { "en": "per lookup", "ko": "조회당" },
+        "bundle_usd": "0.08",
+        "bundle_items": 50,
+        "bundle_label": { "en": "50-SKU bundle", "ko": "50 SKU 번들" },
+        "summary": {
+          "en": "3 free lookups / day → $0.02 per lookup · $0.08 per 50-SKU bundle",
+          "ko": "하루 무료 3회 → 조회당 $0.02 · 50 SKU 번들 $0.08"
+        },
+        "note": {
+          "en": "Prices come from the live server's upgrade envelope (verified 2026-12-21 HST: $0.02 single · $0.08 50-SKU bundle · 3 free calls per day per UTC day). Billing is enforced by the gateway layer and is not wired to a payment provider yet. MCPize listing is pending; use the direct Render endpoint.",
+          "ko": "가격은 라이브 서버의 upgrade 응답 기준입니다(2026-12-21 HST 확인: 단건 $0.02 · 50 SKU 번들 $0.08 · UTC 기준 하루 3회 무료). 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다. MCPize 등록은 대기 중이므로 Render 직접 엔드포인트를 사용하세요."
+        }
+      },
+      "test_metrics": [
+        { "value": "109/109", "label": { "en": "tests passed (2026-12-21)", "ko": "테스트 통과 (2026-12-21)" } },
+        { "value": "11 · 150", "label": { "en": "tables · rows", "ko": "표 · 행" } },
+        { "value": "30", "label": { "en": "cited sources", "ko": "인용 출처" } },
+        { "value": "US 7 → 240", "label": { "en": "women's shoe → UK 4.5 · EU 38 · KR 240", "ko": "여성 신발 → UK 4.5 · EU 38 · KR 240" } }
+      ],
+      "limits": [
+        {
+          "en": "Render Free cold start ~50 s after ~15 min idle; the MCPize listing is pending, so use the direct Render endpoint for now.",
+          "ko": "Render Free는 약 15분 유휴 후 잠들고 첫 호출이 깨어나는 데 ~50초 걸릴 수 있습니다. MCPize 등록은 대기 중이므로 지금은 Render 직접 엔드포인트를 사용하세요."
+        },
+        {
+          "en": "Exact rows only: unknown values return status unverified with nearest rows, never interpolated sizes.",
+          "ko": "정확한 행만 사용합니다. 모르는 값은 보간하지 않고 근접 행과 함께 unverified로 반환합니다."
+        },
+        {
+          "en": "Brand-specific charts (Nike/Adidas/Uniqlo/Zara) are a variance note, not separate tables.",
+          "ko": "브랜드별 차트(Nike/Adidas/Uniqlo/Zara)는 별도 표가 아니라 오차 안내로 다룹니다."
+        },
+        {
+          "en": "Pet ranges follow one cited brand chart per species — measure your pet before ordering.",
+          "ko": "반려동물 범위는 종별로 인용한 브랜드 차트 1개 기준입니다. 주문 전에 직접 측정하세요."
+        }
+      ],
+      "updated_at": "2026-12-21"
+    }
+  ]
+}

@@ -4,20 +4,21 @@
     "brand": "Joyleestudio",
     "base_url": "https://imloveleejoy-code.github.io/joyleestudio-tools/",
     "repo": "imloveleejoy-code/joyleestudio-tools",
-    "updated_at": "2026-12-21",
+    "updated_at": "2026-12-22",
     "target_total": 100,
     "target_date": "2027-01-31",
     "verification": {
-      "verified_at": "2026-12-21",
-      "verified_at_hst": "2026-12-21 21:54 HST",
-      "mcp_registry": { "total": 5, "active": 5, "version": "1.0.0", "published_at": "2026-12-22T06:21:08Z" },
+      "verified_at": "2026-12-22",
+      "verified_at_hst": "2026-12-22 12:14 HST",
+      "mcp_registry": { "total": 6, "active": 6, "version": "1.0.0", "published_at": "2026-12-22T06:21:08Z", "kitchen_published_at": "2026-12-22T22:11:59.781974Z" },
       "glama": { "total": 5, "healthy": 5, "ownership": "verified", "uptime": "100.0%", "profile_completion": 100, "tdqs_scored": 5, "tdqs_grade": "A" },
       "schema": { "version": "1.1", "annotations": true, "output_schema": true }
     },
     "categories": [
       { "id": "qa-dev", "label": { "en": "QA & Dev", "ko": "QA & 개발" } },
       { "id": "creator", "label": { "en": "Creator", "ko": "크리에이터" } },
-      { "id": "commerce", "label": { "en": "Commerce", "ko": "커머스" } }
+      { "id": "commerce", "label": { "en": "Commerce", "ko": "커머스" } },
+      { "id": "kitchen", "label": { "en": "Kitchen", "ko": "주방·요리" } }
     ]
   },
   "tools": [
@@ -607,6 +608,138 @@
         }
       ],
       "updated_at": "2026-12-21"
+    },
+    {
+      "id": "tastefullyjoy-kitchen",
+      "order": 6,
+      "slug": "tastefullyjoy-kitchen",
+      "name": { "en": "TastefullyJOY Kitchen MCP", "ko": "TastefullyJOY 키친 MCP" },
+      "short_name": "TastefullyJOY Kitchen",
+      "tagline": {
+        "en": "Deterministic kitchen calculator: non-linear recipe scaling, 5-country cups, appliances, allergens and kimchi salt %.",
+        "ko": "비선형 레시피 배수, 5개국 컵, 조리기기 변환, 알레르겐 교차 판정, 김치 소금 %까지."
+      },
+      "description": {
+        "en": "Deterministic kitchen calculator for AI agents: non-linear recipe scaling (salt and salty seasonings m^0.75, spice/garlic m^0.85, pan oil m^0.8, sweetener m^0.95, leavening m^0.9, whole counts snapped to 0.5, to-taste never scaled), 5-country cup systems (US 236.588 ml · UK/metric 250 ml · AU 250 ml + 20 ml tbsp · KR·JP 200 ml), density-based volume↔mass with 5 verified densities (Korean pantry items return unverified), oven / air-fryer / microwave / stovetop conversions, US FDA 9 / KR MFDS 19 / EU 14 allergen cross-check and kimchi salt %. Compact JSON receipts with rule ids, engine_version and pricing metadata. Pure Python stdlib, no LLM, no network.",
+        "ko": "AI 에이전트용 결정론적 요리 계산기: 비선형 레시피 배수(소금·짠양념 m^0.75, 향신료·마늘 m^0.85, 팬 기름 m^0.8, 단맛 m^0.95, 발효 m^0.9, 통째 개수 0.5 단위, 기호 조절은 자동 배수 없음), 5개국 컵 체계(US 236.588 ml · UK·미터법 250 ml · AU 250 ml + 큰술 20 ml · KR·JP 200 ml), 검증된 밀도 5종 기반 부피↔무게 변환(한국 팬트리는 unverified로 정직하게 반환), 오븐·에어프라이어·전자레인지·스토브 변환, US FDA 9 / KR MFDS 19 / EU 14 알레르겐 교차 판정, 김치 소금 % 계산. 규칙 ID와 engine_version, 가격 메타데이터가 붙은 간결한 JSON 영수증. 순수 Python 표준 라이브러리, LLM·네트워크 호출 없음."
+      },
+      "status": "live",
+      "status_note": {
+        "en": "Live on Render Free (direct MCP)",
+        "ko": "Render Free 라이브 (직접 MCP)"
+      },
+      "category": "kitchen",
+      "channels": ["direct"],
+      "mcpize_url": null,
+      "mcp_endpoint": "https://tastefullyjoy-kitchen-mcp.onrender.com/mcp",
+      "health_url": "https://tastefullyjoy-kitchen-mcp.onrender.com/health",
+      "verification": {
+        "schema": "1.1",
+        "annotations": true,
+        "output_schema": true,
+        "mcp_registry": {
+          "id": "io.github.imloveleejoy-code/tastefullyjoy-kitchen",
+          "version": "1.0.0",
+          "status": "active",
+          "is_latest": true,
+          "published_at": "2026-12-22T22:11:59.781974Z",
+          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Ftastefullyjoy-kitchen/versions/1.0.0"
+        },
+        "glama": {
+          "id": "io.github.imloveleejoy-code/tastefullyjoy-kitchen",
+          "status": "pending",
+          "ownership": "pending",
+          "uptime": null,
+          "tdqs": null,
+          "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/tastefullyjoy-kitchen",
+          "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/tastefullyjoy-kitchen/badges/score.svg"
+        }
+      },
+      "docs_url": null,
+      "icon": "assets/brand/icon-kitchen-256.webp",
+      "icon_96": "assets/brand/icon-kitchen-96.webp",
+      "accent": "#FB923C",
+      "apify_slot": null,
+      "apify": null,
+      "tools": [
+        {
+          "name": "scale_recipe",
+          "desc": {
+            "en": "Scale a bundled recipe (korean-beef-bulgogi, easy-korean-kimchi, jalape-o-cheddar-soft-pretzels) or inline JSON by target yield or multiplier — non-linear kitchen curves with a reason per ingredient, 5-country cups, timeline.",
+            "ko": "기본 레시피 3종 또는 인라인 JSON을 인분·배수로 조정 — 재료별 보정 사유가 붙는 비선형 주방 곡선, 5개국 컵, 타임라인."
+          }
+        },
+        {
+          "name": "convert_cooking_unit",
+          "desc": {
+            "en": "Cups, spoons, ml, L, fl oz, pint, quart, gallon, g, kg, oz, lb. Volume↔mass only with 5 verified densities; Korean pantry items return unverified instead of an invented gram figure.",
+            "ko": "컵·큰술·ml·L·fl oz·pint·quart·gallon·g·kg·oz·lb. 부피↔무게는 검증된 밀도 5종만 사용하고, 고춧가루·간장 등 한국 팬트리는 그램 수를 지어내지 않고 unverified로 반환합니다."
+          }
+        },
+        {
+          "name": "convert_appliance",
+          "desc": {
+            "en": "Oven °F ↔ °C ↔ fan ↔ gas mark 1–9 ↔ air fryer (with ×0.77 time estimate), microwave wattage/time and a 5-step stovetop ladder (US Low–High ↔ KR 약불–강불 ↔ induction 1–10).",
+            "ko": "오븐 °F ↔ °C ↔ 컨벡션 ↔ 가스 마크 1–9 ↔ 에어프라이어(시간 ×0.77 추정), 전자레인지 와트·시간, 5단계 스토브 사다리(US Low–High ↔ 약불–강불 ↔ 인덕션 1–10)."
+          }
+        },
+        {
+          "name": "decode_allergens",
+          "desc": {
+            "en": "US FDA 9, KR MFDS 19 and EU 14 cross-check: ready declaration text, triggering ingredients, tokens not on that market's list (sesame and fish are not on KR 19), brand cautions.",
+            "ko": "US FDA 9·KR MFDS 19·EU 14 교차 판정: 완성 선언문, 원인 재료, 해당 시장 목록에 없는 성분(참깨·생선은 KR 19종 밖), 브랜드별 주의 포인트."
+          }
+        },
+        {
+          "name": "calc_kimchi_salt",
+          "desc": {
+            "en": "Salt % of vegetable mass (salt g / vegetable g × 100), salting vs seasoning split (default 85% / 15%) and coarse sea salt spoon ranges.",
+            "ko": "채소 무게 대비 소금 %(소금 g / 채소 g × 100), 절임·양념 분배(기본 85% / 15%), 굵은 천일염 큰술 범위."
+          }
+        }
+      ],
+      "pricing": {
+        "free_per_day": 3,
+        "currency": "USD",
+        "single_usd": "0.02",
+        "single_unit": { "en": "per call", "ko": "호출당" },
+        "bundle_usd": "0.08",
+        "bundle_items": 5,
+        "bundle_label": { "en": "5-call kitchen bundle", "ko": "5회 키친 번들" },
+        "summary": {
+          "en": "3 free calls / day → $0.02 per call · $0.08 per 5-call kitchen bundle",
+          "ko": "하루 무료 3회 → 호출당 $0.02 · 5회 키친 번들 $0.08"
+        },
+        "note": {
+          "en": "Prices come from the live server's upgrade envelope (verified 2026-12-22 HST: $0.02 per call · $0.08 per 5-tool-call kitchen bundle · 3 free calls per account per UTC day). Billing is enforced by the gateway layer and is not wired to a payment provider yet. Direct Render endpoint only; no MCPize listing yet.",
+          "ko": "가격은 라이브 서버의 upgrade 응답 기준입니다(2026-12-22 HST 확인: 호출당 $0.02 · 5회 도구 호출 키친 번들 $0.08 · UTC 기준 계정당 하루 3회 무료). 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다. Render 직접 엔드포인트만 제공하며 MCPize 등록은 아직 없습니다."
+        }
+      },
+      "test_metrics": [
+        { "value": "110", "label": { "en": "server tests passed (incl. 27 engine + 18 golden vectors)", "ko": "서버 테스트 통과 (엔진 27 + 골든 벡터 18 포함)" } },
+        { "value": "3 · 31", "label": { "en": "recipes · ingredients", "ko": "레시피 · 재료" } },
+        { "value": "5", "label": { "en": "country cup systems (US · UK · AU · KR · JP)", "ko": "국가별 컵 체계 (US · UK · AU · KR · JP)" } },
+        { "value": "9 · 19 · 14", "label": { "en": "US · KR · EU allergens", "ko": "US · KR · EU 알레르겐" } }
+      ],
+      "limits": [
+        {
+          "en": "Kitchen guidance only — not a packaged-food regulatory label or a food-safety measurement.",
+          "ko": "주방 안내용이며 포장식품 규제 표시나 식품 안전 측정값이 아닙니다."
+        },
+        {
+          "en": "Unverified densities (gochugaru, soy sauce, gochujang, coarse salt …) return status unverified with value null instead of an invented gram count.",
+          "ko": "검증되지 않은 밀도(고춧가루·간장·고추장·굵은소금 등)는 그램 수를 지어내지 않고 value null과 unverified 상태로 반환합니다."
+        },
+        {
+          "en": "Air-fryer time (×0.77) is an estimate and microwave/stovetop results are approximate; strict=true turns them into errors.",
+          "ko": "에어프라이어 시간(×0.77)은 추정값이고 전자레인지·스토브 결과는 근사값입니다. strict=true면 구조화된 오류로 바뀝니다."
+        },
+        {
+          "en": "Render Free cold start ~50 s after ~15 min idle; direct Render endpoint only (no MCPize listing yet).",
+          "ko": "Render Free는 약 15분 유휴 후 잠들고 첫 호출이 깨어나는 데 ~50초 걸릴 수 있습니다. Render 직접 엔드포인트만 제공합니다(MCPize 등록 없음)."
+        }
+      ],
+      "updated_at": "2026-12-22"
     }
   ]
 }

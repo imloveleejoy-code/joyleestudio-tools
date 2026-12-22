@@ -9,9 +9,9 @@
     "target_date": "2027-01-31",
     "verification": {
       "verified_at": "2026-12-22",
-      "verified_at_hst": "2026-12-22 12:14 HST",
-      "mcp_registry": { "total": 6, "active": 6, "version": "1.0.0", "published_at": "2026-12-22T06:21:08Z", "kitchen_published_at": "2026-12-22T22:11:59.781974Z" },
-      "glama": { "total": 5, "healthy": 5, "ownership": "verified", "uptime": "100.0%", "profile_completion": 100, "tdqs_scored": 5, "tdqs_grade": "A" },
+      "verified_at_hst": "2026-12-22 13:26 HST",
+      "mcp_registry": { "total": 8, "active": 8, "version": "1.0.0", "published_at": "2026-12-22T06:21:08Z", "kitchen_published_at": "2026-12-22T22:11:59.781974Z", "invoice_receipt_published_at": "2026-12-22T23:26:49.803208Z", "cs_review_published_at": "2026-12-22T23:26:49.975185Z" },
+      "glama": { "total": 5, "healthy": 5, "pending": 3, "ownership": "verified", "uptime": "100.0%", "profile_completion": 100, "tdqs_scored": 5, "tdqs_grade": "A" },
       "schema": { "version": "1.1", "annotations": true, "output_schema": true }
     },
     "categories": [
@@ -737,6 +737,270 @@
         {
           "en": "Render Free cold start ~50 s after ~15 min idle; direct Render endpoint only (no MCPize listing yet).",
           "ko": "Render Free는 약 15분 유휴 후 잠들고 첫 호출이 깨어나는 데 ~50초 걸릴 수 있습니다. Render 직접 엔드포인트만 제공합니다(MCPize 등록 없음)."
+        }
+      ],
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "invoice-receipt-qa",
+      "order": 7,
+      "slug": "invoice-receipt-qa",
+      "name": { "en": "Invoice & Receipt QA MCP", "ko": "인보이스·영수증 QA MCP" },
+      "short_name": "Invoice & Receipt QA",
+      "tagline": {
+        "en": "Deterministic invoice & receipt QA: Decimal-exact math audit, duplicate charges, fraud screening, field normalization and margin.",
+        "ko": "소수점 정확한 계산 검산, 중복 청구 탐지, 사기 위험 스크리닝, 필드 정규화, 마진·손익분기까지."
+      },
+      "description": {
+        "en": "Deterministic invoice & receipt QA for AI bookkeeping agents: Decimal-exact invoice math audit (every stated value checked within one minor unit), duplicate charge detection across 1–200 transactions, rule-based invoice-fraud screening in English and Korean, ambiguity-safe normalization of dates / money / phones / postal codes, and margin / breakeven pricing. Money is returned as exact decimal strings quantized to the currency's minor units (never binary floating point) and ambiguous dates come back with both candidates instead of a guess. Compact JSON receipts carry verdict, 0–100 score, rule ids (IR-MATH, IR-DUP, IR-FRAUD, IR-NORM, IR-MB), engine_version and pricing metadata. Pure Python stdlib, no LLM, no network.",
+        "ko": "AI 부기 에이전트를 위한 결정론적 인보이스·영수증 QA: 소수점 정확한 계산 검산(모든 기재 값을 최소 화폐 단위 오차 안에서 확인), 1–200건 거래의 중복 청구 탐지, 영·한 규칙 기반 사기 위험 스크리닝, 날짜·금액·전화·우편번호의 모호성 안전 정규화, 마진·손익분기 계산. 금액은 이진 부동소수점 없이 통화 최소 단위로 반올림한 정확한 십진 문자열로 반환하고, 모호한 날짜는 추측 대신 두 후보를 함께 돌려줍니다. verdict, 0–100 점수, 규칙 ID(IR-MATH·IR-DUP·IR-FRAUD·IR-NORM·IR-MB), engine_version, 가격 메타데이터가 붙은 간결한 JSON 영수증. 순수 Python 표준 라이브러리, LLM·네트워크 호출 없음."
+      },
+      "status": "live",
+      "status_note": {
+        "en": "Live on Render Free (direct MCP)",
+        "ko": "Render Free 라이브 (직접 MCP)"
+      },
+      "category": "commerce",
+      "channels": ["direct"],
+      "mcpize_url": null,
+      "mcp_endpoint": "https://invoice-receipt-qa-mcp.onrender.com/mcp",
+      "health_url": "https://invoice-receipt-qa-mcp.onrender.com/health",
+      "verification": {
+        "schema": "1.1",
+        "annotations": true,
+        "output_schema": true,
+        "mcp_registry": {
+          "id": "io.github.imloveleejoy-code/invoice-receipt-qa",
+          "version": "1.0.0",
+          "status": "active",
+          "is_latest": true,
+          "published_at": "2026-12-22T23:26:49.803208Z",
+          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Finvoice-receipt-qa/versions/1.0.0"
+        },
+        "glama": {
+          "id": "io.github.imloveleejoy-code/invoice-receipt-qa",
+          "status": "pending",
+          "ownership": "pending",
+          "uptime": null,
+          "tdqs": null,
+          "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/invoice-receipt-qa",
+          "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/invoice-receipt-qa/badges/score.svg"
+        }
+      },
+      "docs_url": null,
+      "icon": "assets/brand/icon-invoice-receipt-256.webp",
+      "icon_96": "assets/brand/icon-invoice-receipt-96.webp",
+      "accent": "#4ADE80",
+      "apify_slot": null,
+      "apify": null,
+      "tools": [
+        {
+          "name": "audit_invoice_math",
+          "desc": {
+            "en": "Decimal-exact invoice math audit: line totals, subtotal, discount, tax (after/before discount base), shipping, tip and total checked within one minor unit; verdict pass | needs_fix | unverified with a one-line fix per issue (IR-MATH-01..06).",
+            "ko": "소수점 정확한 인보이스 계산 검산: 라인 합계·소계·할인·세금(할인 전·후 과세 기준)·배송비·팁·총액을 최소 화폐 단위 오차 안에서 확인. pass | needs_fix | unverified 판정과 이슈별 한 줄 수정안(IR-MATH-01..06)."
+          }
+        },
+        {
+          "name": "detect_duplicate_charges",
+          "desc": {
+            "en": "Finds exact, same-reference, near-date and likely duplicate charges across 1–200 transactions, clusters the pairs and reports saveable savings (duplicate risk 0–100, IR-DUP-01..07).",
+            "ko": "1–200건 거래에서 완전 중복·같은 참조번호·근접 날짜·유사 중복을 찾아 쌍을 묶고 절감 가능액을 계산합니다(중복 위험 0–100, IR-DUP-01..07)."
+          }
+        },
+        {
+          "name": "screen_invoice_fraud",
+          "desc": {
+            "en": "Rule-based invoice fraud screening in English and Korean: urgency, bank-account changes, gift cards / crypto, lookalike and mismatched domains, risky links and attachment types. verdict low_risk | caution | high_risk, 0–100 score (IR-FRAUD-01..17).",
+            "ko": "영·한 규칙 기반 인보이스 사기 스크리닝: 긴박감·계좌 변경·기프트카드·가상화폐·유사 도메인·발신 도메인 불일치·위험 링크·첨부 형식을 검사합니다. low_risk | caution | high_risk 판정, 0–100 점수(IR-FRAUD-01..17)."
+          }
+        },
+        {
+          "name": "normalize_financial_fields",
+          "desc": {
+            "en": "Ambiguity-safe normalization: dates → ISO 8601 (both candidates returned when ambiguous), locale money and numbers → exact decimal strings, phones → E.164, postal codes validated per country (IR-NORM-01..10).",
+            "ko": "모호성 안전 정규화: 날짜 → ISO 8601(모호하면 두 후보 모두), 로캘 금액·숫자 → 정확한 십진 문자열, 전화 → E.164, 국가별 우편번호 검증(IR-NORM-01..10)."
+          }
+        },
+        {
+          "name": "calc_margin_breakeven",
+          "desc": {
+            "en": "Waste-adjusted cost, payment / platform / delivery fees, net profit and margin, breakeven price, target-margin and floor price, max discount (IR-MB-01..09).",
+            "ko": "로스 반영 원가, 결제·플랫폼·배송 수수료, 순이익·마진, 손익분기 가격, 목표 마진가·최저가, 최대 할인(IR-MB-01..09)."
+          }
+        }
+      ],
+      "pricing": {
+        "free_per_day": 3,
+        "currency": "USD",
+        "single_usd": "0.02",
+        "single_unit": { "en": "per call", "ko": "호출당" },
+        "bundle_usd": "0.08",
+        "bundle_items": 5,
+        "bundle_label": { "en": "5-call invoice bundle", "ko": "5회 인보이스 번들" },
+        "summary": {
+          "en": "3 free calls / day → $0.02 per call · $0.08 per 5-call invoice bundle",
+          "ko": "하루 무료 3회 → 호출당 $0.02 · 5회 인보이스 번들 $0.08"
+        },
+        "note": {
+          "en": "Prices come from the live server's upgrade envelope (verified 2026-12-22 HST: $0.02 per call · $0.08 per 5-tool-call invoice bundle · 3 free calls per account per UTC day). Billing is enforced by the gateway layer and is not wired to a payment provider yet. Direct Render endpoint only; no MCPize listing yet.",
+          "ko": "가격은 라이브 서버의 upgrade 응답 기준입니다(2026-12-22 HST 확인: 호출당 $0.02 · 5회 도구 호출 인보이스 번들 $0.08 · UTC 기준 계정당 하루 3회 무료). 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다. Render 직접 엔드포인트만 제공하며 MCPize 등록은 아직 없습니다."
+        }
+      },
+      "test_metrics": [
+        { "value": "158/158", "label": { "en": "server tests passed", "ko": "서버 테스트 통과" } },
+        { "value": "51", "label": { "en": "rule ids (IR-MATH · DUP · FRAUD · NORM · MB)", "ko": "규칙 ID (IR-MATH · DUP · FRAUD · NORM · MB)" } },
+        { "value": "32", "label": { "en": "ISO 4217 currencies (4 zero-decimal)", "ko": "ISO 4217 통화 (소수점 없는 통화 4종)" } },
+        { "value": "36 · 31", "label": { "en": "phone · postal-code countries", "ko": "전화 · 우편번호 국가" } }
+      ],
+      "limits": [
+        {
+          "en": "Rule-based red flags only — not a legal determination or proof of fraud.",
+          "ko": "규칙 기반 위험 신호일 뿐 법적 판단이나 사기 증명이 아닙니다."
+        },
+        {
+          "en": "Ambiguous dates are never guessed: both candidates are returned until date_order is set explicitly.",
+          "ko": "모호한 날짜는 추측하지 않고 date_order를 명시할 때까지 두 후보를 함께 반환합니다."
+        },
+        {
+          "en": "Decimal-exact arithmetic only — no currency conversion and no live exchange rates.",
+          "ko": "십진 정확 계산만 하며 통화 변환이나 실시간 환율은 제공하지 않습니다."
+        },
+        {
+          "en": "Render Free cold start ~50 s after ~15 min idle; direct Render endpoint only (no MCPize listing yet).",
+          "ko": "Render Free는 약 15분 유휴 후 첫 호출에 ~50초 걸릴 수 있습니다. Render 직접 엔드포인트만 제공합니다(MCPize 등록 없음)."
+        }
+      ],
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "cs-review-qa",
+      "order": 8,
+      "slug": "cs-review-qa",
+      "name": { "en": "CS & Review Safety QA MCP", "ko": "CS·리뷰 안전 QA MCP" },
+      "short_name": "CS & Review Safety QA",
+      "tagline": {
+        "en": "Deterministic CS reply & review QA: PII, refund promises, spam signals, refund policy, redaction and tone.",
+        "ko": "CS 답변·리뷰의 PII 노출, 환불 약속, 스팸 신호, 환불 정책, 마스킹, 톤 검사."
+      },
+      "description": {
+        "en": "Deterministic rule-based QA for small-business customer replies and reviews, for AI agents: pre-send reply audit (PII exposure, unauthorized refund/compensation promises, legal/medical certainty, hostile tone, missing apology / next step / contact), fake and spam review risk signals (0–100) with evidence, refund-eligibility verdict from a store policy JSON, deterministic PII redaction before logs or LLM prompts, and tone / brand / SLA-promise checks. Draft, review and text inputs are never echoed back raw. Compact JSON receipts carry verdict, 0–100 score, rule ids (CR-REPLY, CR-SPAM, CR-REFUND, CR-PII, CR-TONE), engine_version and pricing metadata. Pure Python stdlib, no LLM, no network.",
+        "ko": "소규모 사업자의 고객 답변·리뷰를 위한 AI 에이전트용 결정론적 규칙 기반 QA: 발송 전 답변 감사(PII 노출, 무단 환불·보상 약속, 법적·의료적 단정, 공격적 톤, 사과·다음 단계·연락처 누락), 증거가 붙은 가짜·스팸 리뷰 위험 신호(0–100), 매장 정책 JSON 기반 환불 자격 판정, 로그·LLM 프롬프트 전 결정론적 PII 마스킹, 톤·브랜드·SLA 약속 검사. 초안·리뷰·본문 입력은 원문 그대로 반환하지 않습니다. verdict, 0–100 점수, 규칙 ID(CR-REPLY·CR-SPAM·CR-REFUND·CR-PII·CR-TONE), engine_version, 가격 메타데이터가 붙은 간결한 JSON 영수증. 순수 Python 표준 라이브러리, LLM·네트워크 호출 없음."
+      },
+      "status": "live",
+      "status_note": {
+        "en": "Live on Render Free (direct MCP)",
+        "ko": "Render Free 라이브 (직접 MCP)"
+      },
+      "category": "commerce",
+      "channels": ["direct"],
+      "mcpize_url": null,
+      "mcp_endpoint": "https://cs-review-qa-mcp.onrender.com/mcp",
+      "health_url": "https://cs-review-qa-mcp.onrender.com/health",
+      "verification": {
+        "schema": "1.1",
+        "annotations": true,
+        "output_schema": true,
+        "mcp_registry": {
+          "id": "io.github.imloveleejoy-code/cs-review-qa",
+          "version": "1.0.0",
+          "status": "active",
+          "is_latest": true,
+          "published_at": "2026-12-22T23:26:49.975185Z",
+          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Fcs-review-qa/versions/1.0.0"
+        },
+        "glama": {
+          "id": "io.github.imloveleejoy-code/cs-review-qa",
+          "status": "pending",
+          "ownership": "pending",
+          "uptime": null,
+          "tdqs": null,
+          "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/cs-review-qa",
+          "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/cs-review-qa/badges/score.svg"
+        }
+      },
+      "docs_url": null,
+      "icon": "assets/brand/icon-cs-review-256.webp",
+      "icon_96": "assets/brand/icon-cs-review-96.webp",
+      "accent": "#E879F9",
+      "apify_slot": null,
+      "apify": null,
+      "tools": [
+        {
+          "name": "audit_cs_reply",
+          "desc": {
+            "en": "Pre-send audit of a CS reply: PII exposure (masked evidence), unauthorized refund/compensation promises, legal/medical certainty, hostile tone, missing apology / next step / contact. verdict pass | needs_fix, 0–100 score (CR-REPLY-01..05); the draft is never echoed back.",
+            "ko": "발송 전 CS 답변 감사: PII 노출(마스킹된 증거), 무단 환불·보상 약속, 법적·의료적 단정, 공격적 톤, 사과·다음 단계·연락처 누락. pass | needs_fix, 0–100 점수(CR-REPLY-01..05), 초안 원문은 반환하지 않습니다."
+          }
+        },
+        {
+          "name": "detect_spam_review",
+          "desc": {
+            "en": "Spam / fake review risk signals 0–100: shortened links, off-platform contact, promo keywords, rating–text mismatch, near-duplicate text (Jaccard), new account, unverified purchase, competitor mention. verdict likely_genuine | suspicious | likely_spam (CR-SPAM-01..08).",
+            "ko": "스팸·가짜 리뷰 위험 신호 0–100: 단축 링크, 외부 연락처, 홍보 키워드, 별점-본문 불일치, 근접 중복(Jaccard), 신규 계정, 비구매, 경쟁사 언급. likely_genuine | suspicious | likely_spam(CR-SPAM-01..08)."
+          }
+        },
+        {
+          "name": "check_refund_eligibility",
+          "desc": {
+            "en": "Refund eligibility from a store policy JSON: return window, opened / used, defect path, final sale, restocking fee, auto-refund limit. verdict eligible | partial | ineligible | manual_review (CR-REFUND-01..07).",
+            "ko": "매장 정책 JSON으로 환불 자격 판정: 반품 기한, 개봉·사용, 불량 경로, 최종 세일, 재입고 수수료, 자동 환불 한도. eligible | partial | ineligible | manual_review(CR-REFUND-01..07)."
+          }
+        },
+        {
+          "name": "redact_pii",
+          "desc": {
+            "en": "Deterministic PII redaction before logs or LLM prompts: email, phone, Luhn-valid card, national_id, account, order_id, address, ip. label | mask | redacted styles; matched values are never returned (CR-PII-01..03).",
+            "ko": "로그·LLM 프롬프트 전 결정론적 PII 마스킹: 이메일·전화·Luhn 검증 카드·주민번호·계좌·주문번호·주소·IP. label | mask | redacted 방식, 일치 값은 반환하지 않습니다(CR-PII-01..03)."
+          }
+        },
+        {
+          "name": "check_tone_brand",
+          "desc": {
+            "en": "Tone & brand rules: word count, polite vs impolite markers, forbidden / required terms, sign-off, emoji and exclamation limits, numeric response promises vs SLA hours. verdict pass | needs_fix (CR-TONE-01..06).",
+            "ko": "톤·브랜드 규칙: 단어 수, 정중·무례 표현, 금지·필수 용어, 서명, 이모지·느낌표 제한, 응답 시간 약속과 SLA 비교. pass | needs_fix(CR-TONE-01..06)."
+          }
+        }
+      ],
+      "pricing": {
+        "free_per_day": 3,
+        "currency": "USD",
+        "single_usd": "0.02",
+        "single_unit": { "en": "per call", "ko": "호출당" },
+        "bundle_usd": "0.08",
+        "bundle_items": 5,
+        "bundle_label": { "en": "5-call CS bundle", "ko": "5회 CS 번들" },
+        "summary": {
+          "en": "3 free calls / day → $0.02 per call · $0.08 per 5-call CS bundle",
+          "ko": "하루 무료 3회 → 호출당 $0.02 · 5회 CS 번들 $0.08"
+        },
+        "note": {
+          "en": "Prices come from the live server's upgrade envelope (verified 2026-12-22 HST: $0.02 per call · $0.08 per 5-tool-call CS bundle · 3 free calls per account per UTC day). Billing is enforced by the gateway layer and is not wired to a payment provider yet. Direct Render endpoint only; no MCPize listing yet.",
+          "ko": "가격은 라이브 서버의 upgrade 응답 기준입니다(2026-12-22 HST 확인: 호출당 $0.02 · 5회 도구 호출 CS 번들 $0.08 · UTC 기준 계정당 하루 3회 무료). 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다. Render 직접 엔드포인트만 제공하며 MCPize 등록은 아직 없습니다."
+        }
+      },
+      "test_metrics": [
+        { "value": "206/206", "label": { "en": "server tests passed", "ko": "서버 테스트 통과" } },
+        { "value": "30", "label": { "en": "rules (CR-REPLY · SPAM · REFUND · PII · TONE)", "ko": "규칙 (CR-REPLY · SPAM · REFUND · PII · TONE)" } },
+        { "value": "8 · 14", "label": { "en": "PII · refund categories", "ko": "PII · 환불 카테고리" } },
+        { "value": "48", "label": { "en": "spam ad keywords · 14 link shorteners", "ko": "스팸 광고 키워드 · 단축 링크 14종" } }
+      ],
+      "limits": [
+        {
+          "en": "Rule-based indicators only — not proof of fraud, legal advice or a final decision on a reviewer.",
+          "ko": "규칙 기반 지표일 뿐 사기 증명, 법률 자문, 리뷰어에 대한 최종 판단이 아닙니다."
+        },
+        {
+          "en": "Draft, review and text inputs are never echoed back raw — only character count and a sha256 prefix.",
+          "ko": "초안·리뷰·본문 입력은 원문으로 반환하지 않고 글자 수와 sha256 접두사만 남깁니다."
+        },
+        {
+          "en": "English and Korean rules; other languages return partial coverage rather than an invented verdict.",
+          "ko": "영어·한국어 규칙만 제공하며 다른 언어는 지어낸 판정 대신 일부 범위만 검사합니다."
+        },
+        {
+          "en": "Render Free cold start ~50 s after ~15 min idle; direct Render endpoint only (no MCPize listing yet).",
+          "ko": "Render Free는 약 15분 유휴 후 첫 호출에 ~50초 걸릴 수 있습니다. Render 직접 엔드포인트만 제공합니다(MCPize 등록 없음)."
         }
       ],
       "updated_at": "2026-12-22"

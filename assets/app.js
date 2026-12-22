@@ -35,18 +35,18 @@
       "hero.cta2": "Distribution & pricing",
       "hero.terminal_caption": "Real response from the live Web SEO & WCAG server · deterministic, no LLM",
       "stats.registry.name": "Official MCP Registry",
-      "stats.registry.value": "5/5 Active",
+      "stats.registry.value": "6/6 Active",
       "stats.glama.name": "Glama",
-      "stats.glama.value": "5/5 Healthy · TDQS A",
+      "stats.glama.value": "5 Healthy · TDQS A",
       "stats.mcpize.name": "MCPize",
       "stats.mcpize.value": "3 Live",
       "stats.apify.name": "Apify Store",
       "stats.apify.value": "1 Paid live",
       "stats.schema.name": "Schema",
       "stats.schema.value": "v1.1 · Annotations",
-      "stats.note": "5 live Streamable HTTP endpoints on Render Free · Target 100 tools by Jan 31, 2027 · Status verified from live records on Dec 21, 2026 HST",
+      "stats.note": "6 live Streamable HTTP endpoints on Render Free · Target 100 tools by Jan 31, 2027 · Status verified from live records on Dec 22, 2026 HST",
       "tools.eyebrow": "THE CATALOG",
-      "tools.title": "Five tools. One consistent receipt format.",
+      "tools.title": "Six tools. One consistent receipt format.",
       "tools.sub": "Every server is stateless Streamable HTTP MCP, deterministic, and returns structured JSON you can parse without an LLM.",
       "filter.all": "All",
       "filter.mcpize": "MCPize",
@@ -54,18 +54,19 @@
       "cat.qa-dev": "QA & Dev",
       "cat.creator": "Creator",
       "cat.commerce": "Commerce",
+      "cat.kitchen": "Kitchen",
       "distribution.eyebrow": "DISTRIBUTION",
       "distribution.title": "Where Joyleestudio tools live.",
       "distribution.sub": "One deterministic catalog, verified across the Official MCP Registry, Glama, MCPize and Apify — $0 upfront until revenue reaches $3,000.",
       "registry.eyebrow": "REGISTRY & VERIFICATION",
       "registry.title": "Published in the Official MCP Registry. Verified on Glama.",
       "registry.sub": "Every tool has a verified registry record, an ownership-verified Glama listing (Healthy · TDQS A) and the same v1.1 MCP schema — tool annotations and output schemas included.",
-      "registry.stamp": "Verified 2026-12-21 HST",
-      "registry.mcp.pill": "5/5 Active",
-      "registry.mcp.body": "Namespace io.github.imloveleejoy-code/* · version 1.0.0 · Streamable HTTP remotes · published 2026-12-22 06:21 UTC.",
+      "registry.stamp": "Verified 2026-12-22 HST",
+      "registry.mcp.pill": "6/6 Active",
+      "registry.mcp.body": "Namespace io.github.imloveleejoy-code/* · version 1.0.0 · Streamable HTTP remotes · published 2026-12-22 06:21 UTC (five tools) & 22:11 UTC (TastefullyJOY Kitchen).",
       "registry.glama.ownership": "Ownership verified",
-      "registry.glama.pill": "5/5 Healthy",
-      "registry.glama.body": "Ownership verified on all five connectors via GitHub. Every listing is Healthy with 100.0% uptime and 100% profile completion; Glama TDQS grade A on all five (3.9–4.4 / 5.0).",
+      "registry.glama.pill": "5 Healthy",
+      "registry.glama.body": "Ownership verified on all five connectors via GitHub. Every listing is Healthy with 100.0% uptime and 100% profile completion; Glama TDQS grade A on all five (3.9–4.4 / 5.0). The TastefullyJOY Kitchen connector is auto-imported from the Official MCP Registry — listing pending.",
       "registry.row.active": "Active · v1.0.0",
       "registry.row.glama_badge": "Glama · Healthy",
       "registry.row.tdqs": "TDQS",
@@ -74,8 +75,9 @@
       "registry.tool.web-seo-a11y": "Web SEO, OG & WCAG Audit",
       "registry.tool.youtube-hook-analyzer": "YouTube & Shorts Hook Analyzer",
       "registry.tool.global-size-converter": "Global Size Converter",
+      "registry.tool.tastefullyjoy-kitchen": "TastefullyJOY Kitchen MCP",
       "channel.mcpize.badge": "Free Community Catalog",
-      "channel.mcpize.body": "Three servers are live on MCPize, where agents discover and connect to them. The YouTube analyzer is scheduled for Dec 22 15:40 HST and Global Size Converter is pending. The Free plan allows up to 3 new servers a day, matching the shipping pace.",
+      "channel.mcpize.body": "Three servers are live on MCPize, where agents discover and connect to them. The YouTube analyzer is scheduled for Dec 22 15:40 HST and Global Size Converter is pending. TastefullyJOY Kitchen is live on its direct Render endpoint and is not yet submitted to MCPize. The Free plan allows up to 3 new servers a day, matching the shipping pace.",
       "channel.mcpize.scheduled_short": "Dec 22 · 15:40 HST",
       "channel.mcpize.pending_short": "Pending",
       "status.live": "Live",
@@ -114,11 +116,11 @@
       "pro.li3": "Pro plan opens after the first revenue milestone",
       "pro.cta": "No checkout live yet — nothing to buy",
       "roadmap.eyebrow": "ROADMAP",
-      "roadmap.title": "From 5 tools to 100.",
+      "roadmap.title": "From 6 tools to 100.",
       "roadmap.sub": "New deterministic tools ship nearly daily across MCPize, this hub and Apify. Target: 100 published tools by January 31, 2027.",
-      "roadmap.note": "Adding tool #6–#100 takes one commit: append an entry to data/tools.json.",
+      "roadmap.note": "Adding tool #7–#100 takes one commit: append an entry to data/tools.json.",
       "footer.tagline": "Deterministic tools for AI agents.",
-      "footer.verified": "Status verified from live records on Dec 21, 2026",
+      "footer.verified": "Status verified from live records on Dec 22, 2026",
       "footer.fine": "Roblox is a trademark of Roblox Corporation; Joyleestudio is not affiliated with or endorsed by Roblox Corporation. No user counts, reviews or revenue are claimed.",
       "drawer.tools": "Tools in this server",
       "drawer.connect": "Connect",
@@ -155,7 +157,7 @@
       "result.showing": "Showing {n} of {total} tools",
       "card.connect": "Connect",
       "ghost.eyebrow": "SHIPPING NEXT",
-      "ghost.title": "Tool #06 is on the way",
+      "ghost.title": "Tool #07 is on the way",
       "ghost.body": "New deterministic MCP tools ship nearly daily across MCPize, this hub and Apify. Adding one is a single entry in data/tools.json.",
       "ghost.cta": "See the 100-tool roadmap",
       "card.deployment_queued": "Deployment queued",
@@ -170,7 +172,7 @@
       "status.built_short": "Built",
       "error.load": "Could not load data/tools.json. Serve this folder over HTTP (python3 -m http.server) and reload.",
       "doc.title": "Joyleestudio Tool Hub — Deterministic MCP Tools for AI Agents",
-      "doc.desc": "Deterministic MCP tools for AI agents — Official MCP Registry 5/5 active, Glama 5/5 healthy (ownership verified · TDQS grade A). Pre-release image QA, Roblox GLB specs, SEO & WCAG audits, YouTube hook analysis and size conversion with 3 free calls a day."
+      "doc.desc": "Deterministic MCP tools for AI agents — Official MCP Registry 6/6 active, Glama 5 connectors healthy (ownership verified · TDQS grade A). Pre-release image QA, Roblox GLB specs, SEO & WCAG audits, YouTube hook analysis, size conversion and a kitchen calculator with 3 free calls a day."
     },
     ko: {
       "a11y.skip": "본문으로 건너뛰기",
@@ -186,18 +188,18 @@
       "hero.cta2": "배포 채널·요금",
       "hero.terminal_caption": "라이브 Web SEO·WCAG 서버의 실제 응답 · 결정론적, LLM 없음",
       "stats.registry.name": "공식 MCP Registry",
-      "stats.registry.value": "5/5 활성",
+      "stats.registry.value": "6/6 활성",
       "stats.glama.name": "Glama",
-      "stats.glama.value": "5/5 정상 · TDQS A",
+      "stats.glama.value": "5 정상 · TDQS A",
       "stats.mcpize.name": "MCPize",
       "stats.mcpize.value": "3 라이브",
       "stats.apify.name": "Apify Store",
       "stats.apify.value": "1 유료 라이브",
       "stats.schema.name": "스키마",
       "stats.schema.value": "v1.1 · 애노테이션",
-      "stats.note": "Render Free에서 5개 Streamable HTTP 엔드포인트 라이브 · 2027년 1월 31일까지 도구 100개 목표 · 2026년 12월 21일 HST 라이브 기록 기준 검증",
+      "stats.note": "Render Free에서 6개 Streamable HTTP 엔드포인트 라이브 · 2027년 1월 31일까지 도구 100개 목표 · 2026년 12월 22일 HST 라이브 기록 기준 검증",
       "tools.eyebrow": "카탈로그",
-      "tools.title": "도구 다섯 개, 하나의 일관된 영수증 형식.",
+      "tools.title": "도구 여섯 개, 하나의 일관된 영수증 형식.",
       "tools.sub": "모든 서버는 상태 없는 Streamable HTTP MCP이며 결정론적입니다. LLM 없이 파싱할 수 있는 구조화된 JSON을 돌려줍니다.",
       "filter.all": "전체",
       "filter.mcpize": "MCPize",
@@ -205,18 +207,19 @@
       "cat.qa-dev": "QA & 개발",
       "cat.creator": "크리에이터",
       "cat.commerce": "커머스",
+      "cat.kitchen": "주방·요리",
       "distribution.eyebrow": "배포 채널",
       "distribution.title": "Joyleestudio 도구가 사는 곳.",
       "distribution.sub": "하나의 결정론적 카탈로그 — 공식 MCP Registry·Glama·MCPize·Apify에서 검증되며, 수익 $3,000까지 초기 지출 $0.",
       "registry.eyebrow": "레지스트리 & 검증",
       "registry.title": "공식 MCP Registry에 게시, Glama 소유권 인증을 마쳤습니다.",
       "registry.sub": "모든 도구가 검증된 레지스트리 레코드, 소유권 인증을 마친 Glama 리스팅(Healthy · TDQS A), 도구 애노테이션과 출력 스키마를 포함한 동일한 v1.1 MCP 스키마를 갖추었습니다.",
-      "registry.stamp": "2026-12-21 HST 검증",
-      "registry.mcp.pill": "5/5 활성",
-      "registry.mcp.body": "네임스페이스 io.github.imloveleejoy-code/* · 버전 1.0.0 · Streamable HTTP 원격 엔드포인트 · 게시 2026-12-22 06:21 UTC.",
+      "registry.stamp": "2026-12-22 HST 검증",
+      "registry.mcp.pill": "6/6 활성",
+      "registry.mcp.body": "네임스페이스 io.github.imloveleejoy-code/* · 버전 1.0.0 · Streamable HTTP 원격 엔드포인트 · 게시 2026-12-22 06:21 UTC(5종) · 22:11 UTC(TastefullyJOY Kitchen).",
       "registry.glama.ownership": "소유권 인증",
-      "registry.glama.pill": "5/5 정상",
-      "registry.glama.body": "5개 커넥터 모두 GitHub 소유권 인증을 마쳤습니다. 전부 Healthy · 가동률 100.0% · 프로필 완성도 100%이며, Glama TDQS 등급은 다섯 개 모두 A(5.0점 만점에 3.9–4.4)입니다.",
+      "registry.glama.pill": "5 정상",
+      "registry.glama.body": "5개 커넥터 모두 GitHub 소유권 인증을 마쳤습니다. 전부 Healthy · 가동률 100.0% · 프로필 완성도 100%이며, Glama TDQS 등급은 다섯 개 모두 A(5.0점 만점에 3.9–4.4)입니다. TastefullyJOY Kitchen 커넥터는 공식 MCP Registry에서 자동으로 수입되는 대기 상태입니다.",
       "registry.row.active": "활성 · v1.0.0",
       "registry.row.glama_badge": "Glama · 정상",
       "registry.row.tdqs": "TDQS",
@@ -225,8 +228,9 @@
       "registry.tool.web-seo-a11y": "웹 SEO·OG·WCAG 감사",
       "registry.tool.youtube-hook-analyzer": "유튜브·쇼츠 훅 분석기",
       "registry.tool.global-size-converter": "글로벌 사이즈 변환기",
+      "registry.tool.tastefullyjoy-kitchen": "TastefullyJOY 키친 MCP",
       "channel.mcpize.badge": "무료 Community Catalog",
-      "channel.mcpize.body": "MCPize에는 3개 서버가 라이브로 올라가 있어 에이전트가 발견하고 바로 연결할 수 있습니다. 유튜브 훅 분석기는 12월 22일 15:40 HST 예약, 글로벌 사이즈 변환기는 대기 중입니다. Free 플랜은 하루 새 서버 3개까지 허용해 제작 속도와 맞습니다.",
+      "channel.mcpize.body": "MCPize에는 3개 서버가 라이브로 올라가 있어 에이전트가 발견하고 바로 연결할 수 있습니다. 유튜브 훅 분석기는 12월 22일 15:40 HST 예약, 글로벌 사이즈 변환기는 대기 중입니다. TastefullyJOY Kitchen은 Render 직접 엔드포인트에서 라이브이며 MCPize에는 아직 제출하지 않았습니다. Free 플랜은 하루 새 서버 3개까지 허용해 제작 속도와 맞습니다.",
       "channel.mcpize.scheduled_short": "12/22 · 15:40 HST",
       "channel.mcpize.pending_short": "대기",
       "status.live": "라이브",
@@ -265,11 +269,11 @@
       "pro.li3": "첫 수익 마일스톤 이후 Pro 플랜 오픈",
       "pro.cta": "아직 열린 결제 없음 — 살 것 없음",
       "roadmap.eyebrow": "로드맵",
-      "roadmap.title": "도구 5개에서 100개까지.",
+      "roadmap.title": "도구 6개에서 100개까지.",
       "roadmap.sub": "새 결정론적 도구가 MCPize·이 허브·Apify를 통해 거의 매일 추가됩니다. 목표: 2027년 1월 31일까지 100개 공개.",
-      "roadmap.note": "6번~100번 도구 추가는 커밋 하나면 됩니다: data/tools.json에 항목을 덧붙이세요.",
+      "roadmap.note": "7번~100번 도구 추가는 커밋 하나면 됩니다: data/tools.json에 항목을 덧붙이세요.",
       "footer.tagline": "AI 에이전트를 위한 결정론적 도구.",
-      "footer.verified": "상태는 2026년 12월 21일 라이브 기록에서 확인",
+      "footer.verified": "상태는 2026년 12월 22일 라이브 기록에서 확인",
       "footer.fine": "Roblox는 Roblox Corporation의 상표이며 Joyleestudio는 Roblox Corporation과 제휴하거나 보증받지 않았습니다. 사용자 수·리뷰·수익을 주장하지 않습니다.",
       "drawer.tools": "이 서버의 도구",
       "drawer.connect": "연결",
@@ -306,7 +310,7 @@
       "result.showing": "전체 {total}개 중 {n}개 도구 표시",
       "card.connect": "연결하기",
       "ghost.eyebrow": "다음 도구",
-      "ghost.title": "6번 도구가 준비 중입니다",
+      "ghost.title": "7번 도구가 준비 중입니다",
       "ghost.body": "새 결정론적 MCP 도구가 MCPize·이 허브·Apify를 통해 거의 매일 추가됩니다. data/tools.json에 항목 하나만 더하면 됩니다.",
       "ghost.cta": "100개 로드맵 보기",
       "card.deployment_queued": "배포 대기",
@@ -321,7 +325,7 @@
       "status.built_short": "빌드 완료",
       "error.load": "data/tools.json을 불러오지 못했습니다. 이 폴더를 HTTP로 서빙(python3 -m http.server)한 뒤 새로고침하세요.",
       "doc.title": "Joyleestudio Tool Hub — AI 에이전트를 위한 결정론적 MCP 도구",
-      "doc.desc": "AI 에이전트를 위한 결정론적 MCP 도구 — 공식 MCP Registry 5/5 활성, Glama 5/5 정상(소유권 인증 · TDQS A등급). 출시 전 이미지 QA, 로블록스 GLB 규격, SEO·WCAG 감사, 유튜브 훅 분석, 사이즈 변환. 매일 3회 무료."
+      "doc.desc": "AI 에이전트를 위한 결정론적 MCP 도구 — 공식 MCP Registry 6/6 활성, Glama 5개 커넥터 정상(소유권 인증 · TDQS A등급). 출시 전 이미지 QA, 로블록스 GLB 규격, SEO·WCAG 감사, 유튜브 훅 분석, 사이즈 변환, 요리 계산기. 매일 3회 무료."
     }
   };
 
@@ -473,6 +477,7 @@
       "qa-dev": function (x) { return x.category === "qa-dev"; },
       creator: function (x) { return x.category === "creator"; },
       commerce: function (x) { return x.category === "commerce"; },
+      kitchen: function (x) { return x.category === "kitchen"; },
       apify: function (x) { return x.apify_slot != null; }
     };
   }
@@ -602,7 +607,7 @@
     if (state.filter === "all") {
       html +=
         '<a class="tool-card-ghost" href="#roadmap" style="--i:' + list.length + '">' +
-          '<span class="ghost-top"><span class="ghost-badge">#06 → #100</span><span class="ghost-eyebrow">' + esc(t("ghost.eyebrow")) + "</span></span>" +
+          '<span class="ghost-top"><span class="ghost-badge">#07 → #100</span><span class="ghost-eyebrow">' + esc(t("ghost.eyebrow")) + "</span></span>" +
           '<span class="ghost-title">' + esc(t("ghost.title")) + "</span>" +
           '<span class="ghost-body">' + esc(t("ghost.body")) + "</span>" +
           '<span class="ghost-cta">' + esc(t("ghost.cta")) +
@@ -812,7 +817,7 @@
     if (tool.mcpize_url) {
       links.push('<a class="drawer-link primary" href="' + esc(tool.mcpize_url) + '" target="_blank" rel="noopener">' + esc(t("drawer.open_mcpize")) + ' <span aria-hidden="true">↗</span></a>');
     }
-    if (vf.glama && vf.glama.url) {
+    if (vf.glama && vf.glama.url && vf.glama.status === "healthy") {
       links.push('<a class="drawer-link drawer-link-glama" href="' + esc(vf.glama.url) + '" target="_blank" rel="noopener"><img class="glama-mark" src="assets/brand/glama-mark.svg" width="9" height="12" alt="">' + esc(t("drawer.open_glama")) + ' <span aria-hidden="true">↗</span></a>');
     }
     if (vf.mcp_registry && vf.mcp_registry.url) {

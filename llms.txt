@@ -1,19 +1,19 @@
 # Joyleestudio Tool Hub
 
-> Deterministic MCP servers and compact JSON-receipt tools for AI agents — QA, SEO, creator and commerce utilities. Every server is stateless Streamable HTTP MCP (JSON-RPC 2.0), makes no LLM calls, and charges $0 for the first 3 calls per day. Status verified from live records on 2026-12-21 HST.
+> Deterministic MCP servers and compact JSON-receipt tools for AI agents — QA, SEO, creator and commerce utilities. Every server is stateless Streamable HTTP MCP (JSON-RPC 2.0), makes no LLM calls, and charges $0 for the first 3 calls per day. Status verified from live records on 2026-12-22 HST.
 
 - Site: https://imloveleejoy-code.github.io/joyleestudio-tools/
 - Machine-readable catalog (JSON): https://imloveleejoy-code.github.io/joyleestudio-tools/data/tools.json
 - Sitemap: https://imloveleejoy-code.github.io/joyleestudio-tools/sitemap.xml
-- Current totals: 6 tools — all 6 live on Render Free. Official MCP Registry: 6/6 Active (v1.0.0). Glama: 5 Healthy connectors (ownership verified · uptime 100.0% · TDQS grade A); TastefullyJOY Kitchen connector auto-import pending. MCPize: 3 Live, 1 scheduled (YouTube & Shorts Hook Analyzer, 2026-12-22 15:40 HST), 1 pending (Global Size Converter); TastefullyJOY Kitchen is direct Render only. Apify Store: 1 Paid Live (slot #1 of 5). MCP schema: v1.1 — tool annotations and outputSchema on every tool. Roadmap: 100 tools by 2027-01-31.
+- Current totals: 8 tools — all 8 live on Render Free. Official MCP Registry: 8/8 Active (v1.0.0). Glama: 5 Healthy connectors (ownership verified · uptime 100.0% · TDQS grade A); 3 connectors auto-import pending (TastefullyJOY Kitchen, Invoice & Receipt QA, CS & Review Safety QA). MCPize: 3 Live, 1 scheduled (YouTube & Shorts Hook Analyzer, 2026-12-22 15:40 HST), 1 pending (Global Size Converter); TastefullyJOY Kitchen, Invoice & Receipt QA and CS & Review Safety QA are direct Render only. Apify Store: 1 Paid Live (slot #1 of 5). MCP schema: v1.1 — tool annotations and outputSchema on every tool. Roadmap: 100 tools by 2027-01-31.
 
 ## Registry & verification
 
-- Official MCP Registry — 6/6 Active · version 1.0.0 · isLatest true · Streamable HTTP remotes · published 2026-12-22 06:21 UTC (five tools) · TastefullyJOY Kitchen published 22:11 UTC · namespace io.github.imloveleejoy-code/*
+- Official MCP Registry — 8/8 Active · version 1.0.0 · isLatest true · Streamable HTTP remotes · published 2026-12-22 06:21 UTC (five tools) · TastefullyJOY Kitchen published 22:11 UTC · Invoice & Receipt QA and CS & Review Safety QA published 23:26 UTC · namespace io.github.imloveleejoy-code/*
   - Search: https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.imloveleejoy-code
-- Glama — 5 connector listings Healthy · uptime 100.0% · ownership verified via GitHub · profile completion 100% · TDQS grade A on all five (completion-receipt-qa 3.9 · roblox-glb-spec-qa 4.3 · web-seo-a11y 4.4 · youtube-transcript-hook 4.0 · global-size-converter 4.2 — out of 5.0). TastefullyJOY Kitchen connector is auto-imported from the Official MCP Registry — listing pending.
+- Glama — 5 connector listings Healthy · uptime 100.0% · ownership verified via GitHub · profile completion 100% · TDQS grade A on all five (completion-receipt-qa 3.9 · roblox-glb-spec-qa 4.3 · web-seo-a11y 4.4 · youtube-transcript-hook 4.0 · global-size-converter 4.2 — out of 5.0). TastefullyJOY Kitchen, Invoice & Receipt QA and CS & Review Safety QA connectors are auto-imported from the Official MCP Registry — listing pending.
   - Namespace: https://glama.ai/mcp/connectors?query=imloveleejoy-code
-- MCP server schema — v1.1 on all 6 services: tool annotations (title, readOnlyHint, destructiveHint, idempotentHint, openWorldHint), outputSchema on every tool, GET /llms.txt, GET /.well-known/mcp/server-card.json, input examples and a per-IP rate limiter.
+- MCP server schema — v1.1 on all 8 services: tool annotations (title, readOnlyHint, destructiveHint, idempotentHint, openWorldHint), outputSchema on every tool, GET /llms.txt, GET /.well-known/mcp/server-card.json, input examples and a per-IP rate limiter.
 
 ## How to connect (any Streamable HTTP MCP client)
 
@@ -105,11 +105,35 @@
 - Verified: 110 server tests (incl. 27 engine + 18 golden vectors); 3 recipes / 31 ingredients; unverified densities return status `unverified` and value `null`, never an invented gram figure.
 - Limits: kitchen guidance only — not a packaged-food regulatory label or a food-safety measurement; air-fryer time (×0.77) is an estimate and microwave/stovetop results are approximate; Korean pantry densities are unverified; Render cold start ~50 s.
 
+### Invoice & Receipt QA MCP
+- ID: invoice-receipt-qa · Slug: invoice-receipt-qa
+- Status: live on Render Free (direct MCP) · Schema v1.1 (annotations + outputSchema)
+- Official MCP Registry: `io.github.imloveleejoy-code/invoice-receipt-qa` — Active · v1.0.0 — https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Finvoice-receipt-qa/versions/1.0.0
+- Glama connector: auto-import from the Official MCP Registry pending — https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/invoice-receipt-qa
+- MCP endpoint: https://invoice-receipt-qa-mcp.onrender.com/mcp
+- Health: https://invoice-receipt-qa-mcp.onrender.com/health
+- Functions: `audit_invoice_math` (Decimal-exact line / subtotal / discount / tax / shipping / tip / total check), `detect_duplicate_charges` (1–200 transactions, clusters + savings), `screen_invoice_fraud` (EN/KO rule-based red flags, 0–100), `normalize_financial_fields` (dates → ISO 8601 with both candidates when ambiguous, locale money/number, phones → E.164, postal codes), `calc_margin_breakeven` (waste-adjusted cost, fees, breakeven, max discount)
+- Pricing: 3 free calls/day → $0.02 per call · $0.08 per 5-call invoice bundle.
+- Verified: 158/158 server tests; 32 ISO 4217 currencies (4 zero-decimal); 51 rule ids; 36 phone · 31 postal-code countries; money returned as exact decimal strings.
+- Limits: rule-based red flags only — not a legal determination or proof of fraud; ambiguous dates are never guessed; no currency conversion or live FX rates; Render cold start ~50 s.
+
+### CS & Review Safety QA MCP
+- ID: cs-review-qa · Slug: cs-review-qa
+- Status: live on Render Free (direct MCP) · Schema v1.1 (annotations + outputSchema)
+- Official MCP Registry: `io.github.imloveleejoy-code/cs-review-qa` — Active · v1.0.0 — https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Fcs-review-qa/versions/1.0.0
+- Glama connector: auto-import from the Official MCP Registry pending — https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/cs-review-qa
+- MCP endpoint: https://cs-review-qa-mcp.onrender.com/mcp
+- Health: https://cs-review-qa-mcp.onrender.com/health
+- Functions: `audit_cs_reply` (PII exposure, refund/compensation promises, legal certainty, hostile tone, missing apology / next step / contact), `detect_spam_review` (spam / fake review risk 0–100 with evidence), `check_refund_eligibility` (store policy JSON → eligible | partial | ineligible | manual_review), `redact_pii` (label | mask | redacted; matched values never returned), `check_tone_brand` (word count, politeness, forbidden / required terms, sign-off, emoji, SLA promises)
+- Pricing: 3 free calls/day → $0.02 per call · $0.08 per 5-call CS bundle.
+- Verified: 206/206 server tests; 30 rules; 8 PII · 14 refund categories; 48 spam ad keywords · 14 link shorteners; draft / review / text inputs are never echoed back raw.
+- Limits: rule-based indicators only — not proof of fraud, legal advice or a final decision on a reviewer; English and Korean rules; Render cold start ~50 s.
+
 ## Distribution
 
-- Official MCP Registry (Free Community Registry): 6/6 Active — https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.imloveleejoy-code
-- Glama: 5 Healthy connectors (uptime 100.0%), ownership verified via GitHub, TDQS grade A on all five; TastefullyJOY Kitchen auto-import pending — https://glama.ai/mcp/connectors?query=imloveleejoy-code
-- MCPize (Free Community Catalog): https://mcpize.com — 3 servers live, 1 scheduled (YouTube & Shorts Hook Analyzer, 2026-12-22 15:40 HST), 1 pending (Global Size Converter); TastefullyJOY Kitchen is not on MCPize yet (direct Render endpoint only); Free plan cap 3 new servers/day.
+- Official MCP Registry (Free Community Registry): 8/8 Active — https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.imloveleejoy-code
+- Glama: 5 Healthy connectors (uptime 100.0%), ownership verified via GitHub, TDQS grade A on all five; TastefullyJOY Kitchen, Invoice & Receipt QA and CS & Review Safety QA auto-import pending — https://glama.ai/mcp/connectors?query=imloveleejoy-code
+- MCPize (Free Community Catalog): https://mcpize.com — 3 servers live, 1 scheduled (YouTube & Shorts Hook Analyzer, 2026-12-22 15:40 HST), 1 pending (Global Size Converter); TastefullyJOY Kitchen, Invoice & Receipt QA and CS & Review Safety QA are not on MCPize yet (direct Render endpoint only); Free plan cap 3 new servers/day.
 - Joyleestudio Tool Hub: this site — owned brand home, unlimited tools, SEO + llms.txt.
 - Apify Store: top 5 highest-demand tools only (Free plan cap 5 Actors / 30 days), pay-per-event. Slot #1: `joyleestudio/roblox-glb-spec-qa` — paid live: https://apify.com/joyleestudio/roblox-glb-spec-qa
 - Joyleestudio Pro / Bundle via Polar.sh: coming soon — no checkout is live and no card is needed to try free endpoints.

@@ -1,11 +1,19 @@
 # Joyleestudio Tool Hub
 
-> Deterministic MCP servers and compact JSON-receipt tools for AI agents — QA, SEO, creator and commerce utilities. Every server is stateless Streamable HTTP MCP (JSON-RPC 2.0), makes no LLM calls, and charges $0 for the first 3 calls per day. Status verified from deployment records on 2026-12-21.
+> Deterministic MCP servers and compact JSON-receipt tools for AI agents — QA, SEO, creator and commerce utilities. Every server is stateless Streamable HTTP MCP (JSON-RPC 2.0), makes no LLM calls, and charges $0 for the first 3 calls per day. Status verified from live records on 2026-12-21 HST.
 
 - Site: https://imloveleejoy-code.github.io/joyleestudio-tools/
 - Machine-readable catalog (JSON): https://imloveleejoy-code.github.io/joyleestudio-tools/data/tools.json
 - Sitemap: https://imloveleejoy-code.github.io/joyleestudio-tools/sitemap.xml
-- Current totals: 5 tools — all 5 live on Render Free. MCPize listings: 3 live, 1 scheduled (YouTube & Shorts Hook Analyzer, 2026-12-22 15:40 HST), 1 pending (Global Size Converter). Roadmap: 100 tools by 2027-01-31.
+- Current totals: 5 tools — all 5 live on Render Free. Official MCP Registry: 5/5 Active (v1.0.0). Glama: 5/5 Healthy connectors (ownership verified · uptime 100.0% · TDQS grade A). MCPize: 3 Live, 1 scheduled (YouTube & Shorts Hook Analyzer, 2026-12-22 15:40 HST), 1 pending (Global Size Converter). Apify Store: 1 Paid Live (slot #1 of 5). MCP schema: v1.1 — tool annotations and outputSchema on every tool. Roadmap: 100 tools by 2027-01-31.
+
+## Registry & verification
+
+- Official MCP Registry — 5/5 Active · version 1.0.0 · isLatest true · Streamable HTTP remotes · published 2026-12-22 06:21 UTC · namespace io.github.imloveleejoy-code/*
+  - Search: https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.imloveleejoy-code
+- Glama — 5/5 connector listings Healthy · uptime 100.0% · ownership verified via GitHub · profile completion 100% · TDQS grade A on all five (completion-receipt-qa 3.9 · roblox-glb-spec-qa 4.3 · web-seo-a11y 4.4 · youtube-transcript-hook 4.0 · global-size-converter 4.2 — out of 5.0)
+  - Namespace: https://glama.ai/mcp/connectors?query=imloveleejoy-code
+- MCP server schema — v1.1 on all 5 services: tool annotations (title, readOnlyHint, destructiveHint, idempotentHint, openWorldHint), outputSchema on every tool, GET /llms.txt, GET /.well-known/mcp/server-card.json, input examples and a per-IP rate limiter.
 
 ## How to connect (any Streamable HTTP MCP client)
 
@@ -19,7 +27,9 @@
 
 ### Completion Receipt QA
 - ID: completion-receipt-qa · Slug: completionreceiptqa
-- Status: live (Render + MCPize)
+- Status: live (Render + MCPize) · Schema v1.1 (annotations + outputSchema)
+- Official MCP Registry: `io.github.imloveleejoy-code/completion-receipt-qa` — Active · v1.0.0 — https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Fcompletion-receipt-qa/versions/1.0.0
+- Glama connector (Healthy · Ownership verified · TDQS A 3.9/5.0): https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/completion-receipt-qa
 - MCP endpoint: https://completion-receipt-mcp.onrender.com/mcp
 - MCPize listing: https://mcpize.com/mcp/completionreceiptqa
 - Functions: `audit_single_asset` (1 image → full receipt), `audit_asset_bundle` (up to 5 images → per-file verdicts, duplicates, prioritized fixes)
@@ -30,7 +40,9 @@
 
 ### Roblox GLB Spec QA
 - ID: roblox-glb-spec-qa · Slug: robloxglbqamcp
-- Status: live (Render + MCPize); Apify Store slot #1 of 5 — published 2026-12-21 with pay-per-event monetization ($0.02 single / $0.08 batch), build 0.0.3 Succeeded, verified run 100/100 pass in 292.9 ms; Apify Store search indexing can take up to 3 days
+- Status: live (Render + MCPize) · Schema v1.1 (annotations + outputSchema); Apify Store slot #1 of 5 — published 2026-12-21 with pay-per-event monetization ($0.02 single / $0.08 batch), build 0.0.3 Succeeded, verified run 100/100 pass in 292.9 ms; Apify Store search indexing can take up to 3 days
+- Official MCP Registry: `io.github.imloveleejoy-code/roblox-glb-spec-qa` — Active · v1.0.0 — https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Froblox-glb-spec-qa/versions/1.0.0
+- Glama connector (Healthy · Ownership verified · TDQS A 4.3/5.0): https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/roblox-glb-spec-qa
 - Apify Store listing: https://apify.com/joyleestudio/roblox-glb-spec-qa
 - MCP endpoint: https://roblox-glb-qa-mcp.onrender.com/mcp
 - MCPize listing: https://mcpize.com/mcp/robloxglbqamcp
@@ -44,7 +56,9 @@
 
 ### Web SEO, OG & WCAG Audit
 - ID: web-seo-a11y · Slug: webseoa11y
-- Status: live (Render + MCPize)
+- Status: live (Render + MCPize) · Schema v1.1 (annotations + outputSchema)
+- Official MCP Registry: `io.github.imloveleejoy-code/web-seo-a11y` — Active · v1.0.0 — https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Fweb-seo-a11y/versions/1.0.0
+- Glama connector (Healthy · Ownership verified · TDQS A 4.4/5.0): https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/web-seo-a11y
 - MCP endpoint: https://web-seo-a11y-mcp.onrender.com/mcp
 - MCPize listing: https://mcpize.com/mcp/webseoa11y
 - Functions: `audit_web_page` (URL → SEO 40 · Social/OG 20 · A11y 25 · Links 15), `check_color_contrast` (free WCAG 2.1 calculator)
@@ -55,7 +69,9 @@
 
 ### YouTube & Shorts Hook Analyzer
 - ID: youtube-hook-analyzer · Slug: youtube-transcript-hook-analyzer
-- Status: live on Render; MCPize listing scheduled 2026-12-22 15:40 HST
+- Status: live on Render · MCPize listing scheduled 2026-12-22 15:40 HST · Schema v1.1 (annotations + outputSchema)
+- Official MCP Registry: `io.github.imloveleejoy-code/youtube-transcript-hook` — Active · v1.0.0 — https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Fyoutube-transcript-hook/versions/1.0.0
+- Glama connector (Healthy · Ownership verified · TDQS A 4.0/5.0): https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/youtube-transcript-hook
 - MCP endpoint: https://youtube-transcript-hook-mcp.onrender.com/mcp
 - Functions: `extract_transcript_hook` (1 video → deduped transcript, hook_3s / hook_10s, EN/KO pattern tags, 0–100 hook_score, notes), `extract_transcript_batch` (up to 5 URLs)
 - Use for: finding the opening hook of a YouTube video or Short and getting a clean transcript for analysis. Accepts watch, youtu.be, shorts, live, embed, mobile URLs or an 11-char ID.
@@ -65,7 +81,9 @@
 
 ### Global Size Converter
 - ID: global-size-converter · Slug: global-size-converter
-- Status: live on Render Free; MCPize listing pending
+- Status: live on Render Free · MCPize listing pending · Schema v1.1 (annotations + outputSchema)
+- Official MCP Registry: `io.github.imloveleejoy-code/global-size-converter` — Active · v1.0.0 — https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Fglobal-size-converter/versions/1.0.0
+- Glama connector (Healthy · Ownership verified · TDQS A 4.2/5.0): https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/global-size-converter
 - MCP endpoint: https://global-size-converter-mcp.onrender.com/mcp
 - Health: https://global-size-converter-mcp.onrender.com/health
 - Functions: `convert_single_size`, `convert_size_chart_bundle` (1–50 SKUs + CSV), `list_supported_categories`
@@ -76,7 +94,9 @@
 
 ## Distribution
 
+- Official MCP Registry (Free Community Registry): 5/5 Active — https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.imloveleejoy-code
+- Glama: 5/5 Healthy connectors (uptime 100.0%), ownership verified via GitHub, TDQS grade A on all five — https://glama.ai/mcp/connectors?query=imloveleejoy-code
 - MCPize (Free Community Catalog): https://mcpize.com — 3 servers live, 1 scheduled (YouTube & Shorts Hook Analyzer, 2026-12-22 15:40 HST), 1 pending (Global Size Converter); Free plan cap 3 new servers/day.
 - Joyleestudio Tool Hub: this site — owned brand home, unlimited tools, SEO + llms.txt.
-- Apify Store: top 5 highest-demand tools only (Free plan cap 5 Actors / 30 days), pay-per-event. Slot #1: `joyleestudio/roblox-glb-spec-qa` — published & monetized: https://apify.com/joyleestudio/roblox-glb-spec-qa
+- Apify Store: top 5 highest-demand tools only (Free plan cap 5 Actors / 30 days), pay-per-event. Slot #1: `joyleestudio/roblox-glb-spec-qa` — paid live: https://apify.com/joyleestudio/roblox-glb-spec-qa
 - Joyleestudio Pro / Bundle via Polar.sh: coming soon — no checkout is live and no card is needed to try free endpoints.

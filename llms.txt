@@ -1,11 +1,11 @@
-# MCPlix Tool Hub
+# MCPLIX Tool Hub
 
 > Deterministic MCP servers and compact JSON-receipt tools for AI agents — QA, SEO, creator, commerce, kitchen and woodworking utilities. Every server is stateless Streamable HTTP MCP (JSON-RPC 2.0), makes no LLM calls, and charges $0 for the first 3 calls per day. Status verified from live records on 2026-12-22 HST.
 
 - Site: https://imloveleejoy-code.github.io/joyleestudio-tools/
 - Machine-readable catalog (JSON): https://imloveleejoy-code.github.io/joyleestudio-tools/data/tools.json
 - Sitemap: https://imloveleejoy-code.github.io/joyleestudio-tools/sitemap.xml
-- Current totals: 10 tools — all 10 live. Every tool gives 3 free calls a day, no card required. Official MCP Registry: 10/10 Active (v1.0.0). Glama: 10/10 connectors Healthy (ownership verified · uptime 100.0% · TDQS grade A, 3.9–4.6 / 5.0); no connectors pending. MCPize: 5 Live — 3 listed in the marketplace (Completion Receipt QA, Roblox GLB Spec QA, Web SEO OG & WCAG Audit) and 2 working by direct link while marketplace review is pending (Invoice & Receipt QA, CS & Review Safety QA). Apify Store: 4 Paid Live — Invoice & Receipt QA, CS & Review Safety QA, Web SEO OG & WCAG Audit and Roblox GLB Spec QA at $0.02 per single check · $0.08 per 5-check batch (billed by Apify). MCP schema: v1.1 — tool annotations and outputSchema on every tool.
+- Current totals: 10 tools — all 10 live. Every tool gives 3 free calls a day, no card required. Official MCP Registry: 10/10 Active (v1.0.0). Glama: 10/10 connectors Healthy (ownership verified · uptime 100.0% · TDQS grade A, 3.9–4.6 / 5.0); no connectors pending. MCPize: 5 Live — 3 listed in the marketplace (Completion Receipt QA, Roblox GLB Spec QA, Web SEO OG & WCAG Audit) and 2 working by direct link while marketplace review is pending (Invoice & Receipt QA, CS & Review Safety QA). Apify Store: 4 Paid Live — Invoice & Receipt QA, CS & Review Safety QA, Web SEO OG & WCAG Audit and Roblox GLB Spec QA at $0.02 per single check · $0.08 per 5-check batch (billed by Apify). Pricing has two tiers: the 9 standard tools are $0.02 per single check · $0.08 per 5-check batch, while Completion Receipt QA is priced per image at $0.90 per image · $4.50 per 5-image bundle (MCPize listing) — not the $0.02 per-call rate. MCP schema: v1.1 — tool annotations and outputSchema on every tool.
 
 ## Registry & verification
 
@@ -166,10 +166,10 @@
 - Official MCP Registry (Free Community Registry): 10/10 Active — https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.imloveleejoy-code
 - Glama: 10/10 connectors Healthy (uptime 100.0%), ownership verified via GitHub, TDQS grade A on all ten (3.9–4.6 / 5.0); no connectors pending — https://glama.ai/mcp/connectors?query=imloveleejoy-code
 - MCPize: https://mcpize.com — 5 servers live: 3 listed (completionreceiptqa, robloxglbqamcp, webseoa11y) and 2 by direct link with marketplace review pending (invoicereceiptqa, csreviewqa).
-- MCPlix Tool Hub: this site — all 10 tools, plain pricing, live status and one-click connect configs for Claude Desktop, Cursor and any MCP client.
+- MCPLIX Tool Hub: this site — all 10 tools, plain pricing, live status and one-click connect configs for Claude Desktop, Cursor and any MCP client.
 - Apify Store — live pay-per-check checkout ($0.02 per single check · $0.08 per 5-check batch, billed by Apify):
   - Invoice & Receipt QA: https://apify.com/joyleestudio/invoice-receipt-qa
   - CS & Review Safety QA: https://apify.com/joyleestudio/cs-review-qa
   - Web SEO, OG & WCAG Audit: https://apify.com/joyleestudio/web-seo-a11y
   - Roblox GLB Spec QA: https://apify.com/joyleestudio/roblox-glb-spec-qa
-- Free tier: every tool gives 3 free calls a day, no card required. Paid checkout for the 4 live tools is handled by Apify Store.
+- Free tier: every tool gives 3 free calls a day, no card required. Paid checkout is live on Apify Store for 4 of the 9 standard-rate tools ($0.02 per single check · $0.08 per 5-check batch). Completion Receipt QA is priced per image instead — $0.90 per image · $4.50 per 5-image bundle (listed on MCPize).

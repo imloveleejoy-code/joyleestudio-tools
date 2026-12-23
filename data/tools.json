@@ -256,8 +256,8 @@
         "ko": "Roblox UGC·소품 .glb를 문서화된 규격과 대조해 ~3 ms 만에 검사."
       },
       "description": {
-        "en": "Deterministic Roblox 3D asset QA for AI agents and creators: 4,000-triangle rigid accessory budget (20,000 for generic props), single mesh & material, embedded textures ≤1024, UVs, normals, bounding-box reference sizes and full GLB file integrity across 9 asset types. Returns verdict, 0–100 score, per-rule checks, fix suggestions and an explicit studio_unverified list. Pure Python stdlib — no Blender, GPU or LLM.",
-        "ko": "AI 에이전트와 크리에이터를 위한 결정론적 Roblox 3D 에셋 검수기입니다. 리지드 액세서리 4,000 삼각형 예산(일반 소품 20,000), 단일 메시·재질, 내장 텍스처 ≤1024, UV, 노멀, 바운딩 박스 참고 규격, GLB 파일 무결성을 9종 asset_type에 대해 확인합니다. verdict, 0–100 점수, 규칙별 체크, 수정 제안, studio_unverified 목록을 반환합니다. 순수 Python 표준 라이브러리 — Blender·GPU·LLM 불필요."
+        "en": "Deterministic Roblox 3D asset QA for AI agents and creators: 4,000-triangle rigid accessory budget (20,000 for generic props), single mesh & material, embedded textures ≤1024×1024 MCPlix optimization target (Roblox official max 2048×2048), UVs, normals, bounding-box reference sizes and full GLB file integrity across 9 asset types. Returns verdict, 0–100 score, per-rule checks, fix suggestions and an explicit studio_unverified list. Pure Python stdlib — no Blender, GPU or LLM.",
+        "ko": "AI 에이전트와 크리에이터를 위한 결정론적 Roblox 3D 에셋 검수기입니다. 리지드 액세서리 4,000 삼각형 예산(일반 소품 20,000), 단일 메시·재질, 내장 텍스처 ≤1024×1024 MCPlix 최적화 권장 기준(Roblox 공식 최대치 2048×2048), UV, 노멀, 바운딩 박스 참고 규격, GLB 파일 무결성을 9종 asset_type에 대해 확인합니다. verdict, 0–100 점수, 규칙별 체크, 수정 제안, studio_unverified 목록을 반환합니다. 순수 Python 표준 라이브러리 — Blender·GPU·LLM 불필요."
       },
       "status": "live",
       "status_note": {

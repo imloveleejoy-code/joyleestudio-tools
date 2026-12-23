@@ -1,4 +1,4 @@
-# Joyleestudio Tool Hub
+# MCPlix Tool Hub
 
 > Deterministic MCP servers and compact JSON-receipt tools for AI agents — QA, SEO, creator, commerce, kitchen and woodworking utilities. Every server is stateless Streamable HTTP MCP (JSON-RPC 2.0), makes no LLM calls, and charges $0 for the first 3 calls per day. Status verified from live records on 2026-12-22 HST.
 
@@ -164,7 +164,7 @@
 - Official MCP Registry (Free Community Registry): 10/10 Active — https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.imloveleejoy-code
 - Glama: 10/10 connectors Healthy (uptime 100.0%), ownership verified via GitHub, TDQS grade A on all ten (3.9–4.6 / 5.0); no connectors pending — https://glama.ai/mcp/connectors?query=imloveleejoy-code
 - MCPize: https://mcpize.com — 5 servers live: 3 listed (completionreceiptqa, robloxglbqamcp, webseoa11y) and 2 by direct link with marketplace review pending (invoicereceiptqa, csreviewqa).
-- Joyleestudio Tool Hub: this site — all 10 tools, plain pricing, live status and one-click connect configs for Claude Desktop, Cursor and any MCP client.
+- MCPlix Tool Hub: this site — all 10 tools, plain pricing, live status and one-click connect configs for Claude Desktop, Cursor and any MCP client.
 - Apify Store — live pay-per-check checkout ($0.02 per single check · $0.08 per 5-check batch, billed by Apify):
   - Invoice & Receipt QA: https://apify.com/joyleestudio/invoice-receipt-qa
   - CS & Review Safety QA: https://apify.com/joyleestudio/cs-review-qa

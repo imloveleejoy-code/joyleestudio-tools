@@ -1,6 +1,6 @@
 /* ==========================================================================
    Joyleestudio Tool Hub — client logic
-   - Loads data/tools.json (single source of truth)
+   - Loads the tool catalog (data/tools.json)
    - Renders cards, filters, pricing table and the connect drawer
    - EN / KO toggle (EN default), persisted in localStorage
    ========================================================================== */
@@ -26,13 +26,12 @@
       "nav.tools": "Tools",
       "nav.distribution": "Distribution",
       "nav.pricing": "Pricing",
-      "nav.roadmap": "Roadmap",
       "hero.badge": "Joyleestudio · AI Agent Tool Hub",
       "hero.h1a": "Deterministic MCP tools",
       "hero.h1b": "for AI agents.",
-      "hero.sub": "Deterministic MCP servers returning compact JSON receipts — three free calls a day on every live endpoint, built for Claude, Cursor and any Streamable HTTP agent.",
+      "hero.sub": "Handy QA tools for AI agents that return compact JSON receipts. Every tool gives you 3 free calls a day — and you can pay per check on Apify Store when you need more. Works with Claude, Cursor and any MCP agent.",
       "hero.cta1": "Explore the tools",
-      "hero.cta2": "Distribution & pricing",
+      "hero.cta2": "See pricing & checkout",
       "hero.terminal_caption": "Real response from the live Web SEO & WCAG server · deterministic, no LLM",
       "stats.registry.name": "Official MCP Registry",
       "stats.registry.value": "10/10 Active",
@@ -41,16 +40,16 @@
       "stats.mcpize.name": "MCPize",
       "stats.mcpize.value": "5 Live · 3 Listed · 2 Review",
       "stats.apify.name": "Apify Store",
-      "stats.apify.value": "1 Paid live",
+      "stats.apify.value": "4 Paid live",
       "stats.schema.name": "Schema",
       "stats.schema.value": "v1.1 · Annotations",
-      "stats.note": "10 live Streamable HTTP endpoints on Render Free · Target 100 tools by Jan 31, 2027 · Status verified from live records on Dec 22, 2026 HST",
+      "stats.note": "10 live MCP endpoints · 3 free calls a day on every tool · 4 tools with live pay-per-check checkout on Apify Store · Status verified Dec 22, 2026 HST",
       "tools.eyebrow": "THE CATALOG",
       "tools.title": "Ten tools. One consistent receipt format.",
       "tools.sub": "Every server is stateless Streamable HTTP MCP, deterministic, and returns structured JSON you can parse without an LLM.",
       "filter.all": "All",
       "filter.mcpize": "MCPize",
-      "filter.apify": "Apify Top 5",
+      "filter.apify": "Apify Store",
       "cat.qa-dev": "QA & Dev",
       "cat.creator": "Creator",
       "cat.commerce": "Commerce",
@@ -58,7 +57,7 @@
       "cat.woodworking": "Woodworking",
       "distribution.eyebrow": "DISTRIBUTION",
       "distribution.title": "Where Joyleestudio tools live.",
-      "distribution.sub": "One deterministic catalog, verified across the Official MCP Registry, Glama, MCPize and Apify — $0 upfront until revenue reaches $3,000.",
+      "distribution.sub": "Ten MCP tools, listed on the Official MCP Registry, Glama and MCPize. Four are also live on Apify Store with instant pay-per-check checkout.",
       "registry.eyebrow": "REGISTRY & VERIFICATION",
       "registry.title": "Published in the Official MCP Registry. Verified on Glama.",
       "registry.sub": "Every tool has a verified registry record, an ownership-verified Glama listing (Healthy · TDQS A) and the same v1.1 MCP schema — tool annotations and output schemas included.",
@@ -84,7 +83,7 @@
       "registry.row.pending_glama": "Auto-import pending",
       "registry.row.glama_test_pending": "Ownership verified · test pending",
       "channel.mcpize.badge": "Free Community Catalog",
-      "channel.mcpize.body": "Five servers are live on MCPize: three are listed in the marketplace, and two (Invoice & Receipt QA, CS & Review Safety QA) work by direct link while marketplace review is pending. The Free plan holds up to 5 servers, so the 5/5 cap is now reached — TastefullyJOY Kitchen, YouTube & Shorts Hook Analyzer, Global Size Converter, Roblox UGC Policy QA and Grain by Joy Woodworking are served from their direct Render endpoints (also in the Official MCP Registry and on Glama).",
+      "channel.mcpize.body": "Five MCP servers are live on MCPize — Completion Receipt QA, Roblox GLB Spec QA and Web SEO, OG & WCAG Audit are listed in the marketplace, while Invoice & Receipt QA and CS & Review Safety QA work by direct link during marketplace review. Every one is also in the Official MCP Registry and on Glama.",
       "channel.mcpize.review_short": "In review",
       "channel.mcpize.scheduled_short": "Dec 22 · 15:40 HST",
       "channel.mcpize.pending_short": "Pending",
@@ -102,32 +101,47 @@
       "verify.paid_live": "Paid live",
       "verify.drawer_schema": "v1.1 · Schema & Annotations",
       "channel.hub.badge": "You are here",
-      "channel.hub.body": "This site — the owned brand home for all 100 tools. Unlimited listings, full SEO, and llms.txt so AI agents can crawl every endpoint. Hosted for $0 on GitHub Pages.",
-      "channel.hub.li1": "Static HTML/CSS/JS · zero build step · zero tracking",
-      "channel.hub.li2": "data/tools.json is the single source of truth",
+      "channel.hub.body": "The home for every Joyleestudio tool — plain pricing, live status and one-click connect configs for Claude Desktop, Cursor and any MCP client.",
+      "channel.hub.li1": "3 free calls a day on every tool — no account needed",
+      "channel.hub.li2": "Pay per check on Apify Store for live paid tools",
       "channel.hub.li3": "EN / KO bilingual catalog",
-      "channel.apify.badge": "Top 5 demand only",
-      "channel.apify.body": "Only the 5 highest-demand tools go to Apify (Free plan cap: 5 Actors / 30 days), billed pay-per-event. Slot #1 is live on the Apify Store.",
-      "channel.apify.meta": "Published Dec 21, 2026 · build 0.0.3 Succeeded · verified run 100/100 pass in 292.9 ms · pay per event $0.02 single / $0.08 batch.",
+      "channel.apify.badge": "4 Live · Pay as you go",
+      "channel.apify.body": "Four tools are live on Apify Store with simple pay-per-check pricing: $0.02 per single check and $0.08 per 5-check batch. Apify handles the card payment and billing — click any tool to pay and run.",
+      "channel.apify.meta": "Card payment handled by Apify · $0.02 per check · $0.08 per 5-check batch.",
+      "apify.tool.invoice": "Invoice & Receipt QA",
+      "apify.tool.cs": "CS & Review Safety QA",
+      "apify.tool.web": "Web SEO, OG & WCAG Audit",
+      "apify.tool.roblox": "Roblox GLB Spec QA",
+      "apify.pay_short": "Pay on Apify",
       "pricing.eyebrow": "PRICING",
-      "pricing.title": "Free to try. Per-call when you scale.",
-      "pricing.sub": "No signup for the free daily allowance. Every figure below is the exact pricing envelope each server returns.",
+      "pricing.title": "Free to try. Pay per check when you need more.",
+      "pricing.sub": "Every tool gives you 3 free calls a day — no signup or card required. When you need more, pay as you go on Apify Store: $0.02 per check or $0.08 for a 5-check batch.",
       "table.tool": "Tool",
       "table.free": "Free / day",
       "table.single": "Single",
       "table.bundle": "Bundle",
       "table.planned": "planned",
-      "pricing.footnote": "All figures come from each server's configured pricing envelope. MCPize Community Catalog listings do not process payments yet — nothing will be charged today.",
-      "pro.badge": "COMING SOON",
-      "pro.body": "A Pro / Bundle plan for heavy users is planned through Polar.sh — one checkout for every tool. There is no live checkout yet and no card is needed to try any free endpoint.",
-      "pro.li1": "3 free calls a day on every live endpoint",
-      "pro.li2": "Per-call and batch envelopes already returned by each server",
-      "pro.li3": "Pro plan opens after the first revenue milestone",
-      "pro.cta": "No checkout live yet — nothing to buy",
-      "roadmap.eyebrow": "ROADMAP",
-      "roadmap.title": "From 10 tools to 100.",
-      "roadmap.sub": "New deterministic tools ship nearly daily across MCPize, this hub and Apify. Target: 100 published tools by January 31, 2027.",
-      "roadmap.note": "Adding tool #11–#100 takes one commit: append an entry to data/tools.json.",
+      "pricing.footnote": "Paid checkout for live tools is handled securely by Apify Store (card accepted). Prices in the table are per single use and per bundle.",
+      "checkout.eyebrow": "PAY AS YOU GO · LIVE NOW",
+      "checkout.title": "Pay As You Go — Live Now on Apify",
+      "checkout.sub": "Every tool gives 3 free calls per day with no card required. Pay per check only when you need more — billed securely by Apify.",
+      "checkout.single": "per check",
+      "checkout.batch": "5-check batch",
+      "checkout.pick": "Choose a tool and pay on Apify Store:",
+      "checkout.go": "Pay on Apify",
+      "checkout.tool.invoice": "Invoice & Receipt QA",
+      "checkout.tool.cs": "CS & Review Safety QA",
+      "checkout.tool.web": "Web SEO, OG & WCAG Audit",
+      "checkout.tool.roblox": "Roblox GLB Spec QA",
+      "checkout.note": "Card payments and billing are handled by Apify Store.",
+      "steps.eyebrow": "HOW IT WORKS",
+      "steps.title": "Start in 3 steps.",
+      "steps.1.title": "Try free",
+      "steps.1.body": "3 calls a day on every tool. No signup, no card.",
+      "steps.2.title": "Pay per check on Apify",
+      "steps.2.body": "$0.02 per single check · $0.08 per 5-check batch. Billed by Apify.",
+      "steps.3.title": "Connect your AI agent",
+      "steps.3.body": "Copy one config for Claude Desktop, Cursor or any MCP client.",
       "footer.tagline": "Deterministic tools for AI agents.",
       "footer.verified": "Status verified from live records on Dec 22, 2026",
       "footer.fine": "Roblox is a trademark of Roblox Corporation; Joyleestudio is not affiliated with or endorsed by Roblox Corporation. No user counts, reviews or revenue are claimed.",
@@ -144,6 +158,7 @@
       "drawer.open_glama": "Glama connector",
       "drawer.open_registry": "Registry record",
       "drawer.open_apify": "Open on Apify",
+      "drawer.pay_apify": "Pay on Apify",
       "drawer.health": "Health endpoint",
       "drawer.copy_endpoint": "Copy endpoint",
       "drawer.not_deployed_title": "Endpoint not deployed yet",
@@ -164,11 +179,9 @@
       "toast.lang_ko": "한국어로 전환했습니다",
       "toast.lang_en": "Switched to English",
       "result.showing": "Showing {n} of {total} tools",
-      "card.connect": "Connect",
-      "ghost.eyebrow": "SHIPPING NEXT",
-      "ghost.title": "Tool #11 is on the way",
-      "ghost.body": "New deterministic MCP tools ship nearly daily across MCPize, this hub and Apify. Adding one is a single entry in data/tools.json.",
-      "ghost.cta": "See the 100-tool roadmap",
+      "card.connect": "Try free",
+      "card.try_free": "Try free",
+      "card.pay_apify": "Pay on Apify",
       "card.deployment_queued": "Deployment queued",
       "card.mcpize_scheduled": "MCPize · scheduled",
       "card.mcpize_pending": "MCPize · pending",
@@ -180,22 +193,21 @@
       "status.live_short": "Live",
       "status.scheduled_short": "Scheduled",
       "status.built_short": "Built",
-      "error.load": "Could not load data/tools.json. Serve this folder over HTTP (python3 -m http.server) and reload.",
+      "error.load": "Could not load the tool catalog. Please reload the page.",
       "doc.title": "Joyleestudio Tool Hub — Deterministic MCP Tools for AI Agents",
-      "doc.desc": "Deterministic MCP tools for AI agents — Official MCP Registry 10/10 active, Glama 10/10 connectors healthy (ownership verified · TDQS grade A), MCPize 5 live (3 listed · 2 in review). Pre-release image QA, Roblox GLB specs, Roblox UGC policy QA, SEO & WCAG audits, YouTube hook analysis, size conversion, a kitchen calculator, invoice & receipt QA, CS & review safety QA and a woodworking calculator with 3 free calls a day."
+      "doc.desc": "Handy QA tools for AI agents — 3 free calls a day on every tool, and instant pay-per-check checkout on Apify Store ($0.02 per check · $0.08 per 5-check batch). Invoice & receipt QA, customer-reply & review safety QA, web SEO & WCAG audits, Roblox GLB spec QA, image QA, size conversion, kitchen and woodworking calculators. Official MCP Registry 10/10 active · Glama 10/10 healthy (TDQS grade A)."
     },
     ko: {
       "a11y.skip": "본문으로 건너뛰기",
       "nav.tools": "도구",
       "nav.distribution": "배포 채널",
       "nav.pricing": "요금",
-      "nav.roadmap": "로드맵",
       "hero.badge": "Joyleestudio · AI 에이전트 툴 허브",
       "hero.h1a": "AI 에이전트를 위한",
       "hero.h1b": "결정론적 MCP 도구.",
-      "hero.sub": "간결한 JSON 영수증을 반환하는 결정론적 MCP 서버 — 라이브 엔드포인트마다 하루 3회 무료, Claude·Cursor·모든 Streamable HTTP 에이전트를 위해 만들었습니다.",
+      "hero.sub": "간결한 JSON 영수증을 돌려주는 AI 에이전트용 QA 도구. 모든 도구를 하루 3회 무료로 써 보고, 더 필요하면 Apify Store에서 건당 결제하세요. Claude·Cursor·모든 MCP 에이전트에서 동작합니다.",
       "hero.cta1": "도구 둘러보기",
-      "hero.cta2": "배포 채널·요금",
+      "hero.cta2": "요금·결제 보기",
       "hero.terminal_caption": "라이브 Web SEO·WCAG 서버의 실제 응답 · 결정론적, LLM 없음",
       "stats.registry.name": "공식 MCP Registry",
       "stats.registry.value": "10/10 활성",
@@ -204,16 +216,16 @@
       "stats.mcpize.name": "MCPize",
       "stats.mcpize.value": "5 라이브 · 등록 3 · 심사 2",
       "stats.apify.name": "Apify Store",
-      "stats.apify.value": "1 유료 라이브",
+      "stats.apify.value": "4 유료 라이브",
       "stats.schema.name": "스키마",
       "stats.schema.value": "v1.1 · 애노테이션",
-      "stats.note": "Render Free에서 10개 Streamable HTTP 엔드포인트 라이브 · 2027년 1월 31일까지 도구 100개 목표 · 2026년 12월 22일 HST 라이브 기록 기준 검증",
+      "stats.note": "라이브 MCP 엔드포인트 10개 · 모든 도구 하루 3회 무료 · 4개 도구는 Apify Store에서 바로 결제 가능 · 2026년 12월 22일 HST 라이브 기록 기준 검증",
       "tools.eyebrow": "카탈로그",
       "tools.title": "도구 열 개, 하나의 일관된 영수증 형식.",
       "tools.sub": "모든 서버는 상태 없는 Streamable HTTP MCP이며 결정론적입니다. LLM 없이 파싱할 수 있는 구조화된 JSON을 돌려줍니다.",
       "filter.all": "전체",
       "filter.mcpize": "MCPize",
-      "filter.apify": "Apify Top 5",
+      "filter.apify": "Apify Store",
       "cat.qa-dev": "QA & 개발",
       "cat.creator": "크리에이터",
       "cat.commerce": "커머스",
@@ -221,7 +233,7 @@
       "cat.woodworking": "목공",
       "distribution.eyebrow": "배포 채널",
       "distribution.title": "Joyleestudio 도구가 사는 곳.",
-      "distribution.sub": "하나의 결정론적 카탈로그 — 공식 MCP Registry·Glama·MCPize·Apify에서 검증되며, 수익 $3,000까지 초기 지출 $0.",
+      "distribution.sub": "공식 MCP Registry·Glama·MCPize에 등록된 MCP 도구 10개. 이 중 4개는 Apify Store에서 바로 건당 결제할 수 있습니다.",
       "registry.eyebrow": "레지스트리 & 검증",
       "registry.title": "공식 MCP Registry에 게시, Glama 소유권 인증을 마쳤습니다.",
       "registry.sub": "모든 도구가 검증된 레지스트리 레코드, 소유권 인증을 마친 Glama 리스팅(Healthy · TDQS A), 도구 애노테이션과 출력 스키마를 포함한 동일한 v1.1 MCP 스키마를 갖추었습니다.",
@@ -247,7 +259,7 @@
       "registry.row.pending_glama": "자동 수입 대기",
       "registry.row.glama_test_pending": "소유권 인증 · 테스트 대기",
       "channel.mcpize.badge": "무료 Community Catalog",
-      "channel.mcpize.body": "MCPize에는 5개 서버가 라이브입니다: 3개는 마켓에 노출되어 있고, 2개(인보이스·영수증 QA, CS·리뷰 안전 QA)는 마켓 심사 대기 중이며 직접 링크로 동작합니다. Free 플랜은 서버 5개까지라 5/5 상한에 도달했습니다 — TastefullyJOY 키친, 유튜브·쇼츠 훅 분석기, 글로벌 사이즈 변환기, 로블록스 UGC 정책 QA, Grain by Joy 목공은 Render 직접 엔드포인트(Official MCP Registry·Glama에도 게시)로 제공됩니다.",
+      "channel.mcpize.body": "MCPize에서 MCP 서버 5개가 라이브입니다 — 완료 영수증 QA, 로블록스 GLB 규격 QA, 웹 SEO·OG·WCAG 감사는 마켓에 등재되어 있고, 인보이스·영수증 QA와 CS·리뷰 안전 QA는 마켓 심사 중에도 직접 링크로 동작합니다. 모두 공식 MCP Registry와 Glama에도 등재되어 있습니다.",
       "channel.mcpize.review_short": "심사 중",
       "channel.mcpize.scheduled_short": "12/22 · 15:40 HST",
       "channel.mcpize.pending_short": "대기",
@@ -265,32 +277,47 @@
       "verify.paid_live": "유료 라이브",
       "verify.drawer_schema": "v1.1 · 스키마 & 애노테이션",
       "channel.hub.badge": "지금 이 사이트",
-      "channel.hub.body": "100개 도구를 위한 자체 브랜드 홈입니다. 등록 수 제한 없음, 완전한 SEO, AI 에이전트가 모든 엔드포인트를 크롤링할 수 있는 llms.txt. GitHub Pages 무료($0) 호스팅.",
-      "channel.hub.li1": "정적 HTML/CSS/JS · 빌드 단계 없음 · 추적 없음",
-      "channel.hub.li2": "data/tools.json이 단일 기준 데이터",
+      "channel.hub.body": "Joyleestudio의 모든 도구를 모은 홈입니다 — 쉬운 가격 안내, 라이브 상태, Claude Desktop·Cursor·모든 MCP 클라이언트용 연결 설정을 한곳에서.",
+      "channel.hub.li1": "모든 도구 하루 3회 무료 — 계정 불필요",
+      "channel.hub.li2": "라이브 유료 도구는 Apify Store에서 건당 결제",
       "channel.hub.li3": "EN / KO 이중 언어 카탈로그",
-      "channel.apify.badge": "수요 상위 5개만",
-      "channel.apify.body": "Apify에는 수요가 가장 높은 5개 도구만 올립니다(Free 플랜 한도: 30일당 Actor 5개). 건당 과금(PPE) 방식이며 1번 슬롯은 Apify Store에 공개됐습니다.",
-      "channel.apify.meta": "2026년 12월 21일 공개 · 빌드 0.0.3 성공 · 검증 실행 100/100 통과 292.9 ms · 건당 과금 단건 $0.02 / 배치 $0.08.",
+      "channel.apify.badge": "4개 라이브 · 건당 결제",
+      "channel.apify.body": "Apify Store에서 도구 4개가 라이브 중이며, 단건 점검 $0.02 · 5회 배치 $0.08의 간단한 건당 결제입니다. 카드 결제·청구는 Apify가 처리합니다 — 도구를 눌러 바로 결제·실행하세요.",
+      "channel.apify.meta": "카드 결제는 Apify가 처리 · 1회 $0.02 · 5회 묶음 $0.08.",
+      "apify.tool.invoice": "인보이스·영수증 QA",
+      "apify.tool.cs": "CS·리뷰 안전 QA",
+      "apify.tool.web": "웹 SEO·OG·WCAG 감사",
+      "apify.tool.roblox": "로블록스 GLB 규격 QA",
+      "apify.pay_short": "Apify에서 결제",
       "pricing.eyebrow": "요금",
-      "pricing.title": "무료로 써 보고, 커지면 건당 과금.",
-      "pricing.sub": "매일 주어지는 무료 할당량에는 가입이 필요 없습니다. 아래 수치는 각 서버가 실제로 반환하는 가격 안내와 정확히 같습니다.",
+      "pricing.title": "무료로 써 보고, 더 필요하면 건당 결제.",
+      "pricing.sub": "모든 도구를 하루 3회 무료로 쓸 수 있고, 가입이나 카드가 필요 없습니다. 더 필요하면 Apify Store에서 건당 결제하세요: 1회 $0.02 또는 5회 묶음 $0.08.",
       "table.tool": "도구",
       "table.free": "하루 무료",
       "table.single": "단건",
       "table.bundle": "묶음",
       "table.planned": "예정",
-      "pricing.footnote": "모든 수치는 각 서버에 설정된 가격 안내에서 가져왔습니다. MCPize Community Catalog 등록은 아직 결제를 처리하지 않으므로 오늘은 어떤 금액도 청구되지 않습니다.",
-      "pro.badge": "출시 예정",
-      "pro.body": "자주 쓰는 사용자를 위한 Pro·번들 요금제를 Polar.sh로 준비 중입니다 — 모든 도구를 하나의 결제로. 아직 열린 결제창은 없고, 무료 엔드포인트를 써 보는 데 카드는 필요 없습니다.",
-      "pro.li1": "라이브 엔드포인트마다 하루 3회 무료",
-      "pro.li2": "각 서버가 이미 반환하는 건당·묶음 가격 안내",
-      "pro.li3": "첫 수익 마일스톤 이후 Pro 플랜 오픈",
-      "pro.cta": "아직 열린 결제 없음 — 살 것 없음",
-      "roadmap.eyebrow": "로드맵",
-      "roadmap.title": "도구 10개에서 100개까지.",
-      "roadmap.sub": "새 결정론적 도구가 MCPize·이 허브·Apify를 통해 거의 매일 추가됩니다. 목표: 2027년 1월 31일까지 100개 공개.",
-      "roadmap.note": "11번~100번 도구 추가는 커밋 하나면 됩니다: data/tools.json에 항목을 덧붙이세요.",
+      "pricing.footnote": "유료 결제는 Apify Store가 안전하게 처리합니다(카드 결제 가능). 표의 가격은 단건과 묶음 기준입니다.",
+      "checkout.eyebrow": "건당 결제 · 지금 라이브",
+      "checkout.title": "지금 바로 결제·실행 — Apify Store",
+      "checkout.sub": "모든 도구를 하루 3회 무료로 쓸 수 있고 카드는 필요 없습니다. 더 필요할 때만 건당 결제하세요 — 결제는 Apify가 안전하게 처리합니다.",
+      "checkout.single": "1회 점검",
+      "checkout.batch": "5회 묶음",
+      "checkout.pick": "도구를 고르고 Apify Store에서 결제하세요:",
+      "checkout.go": "Apify에서 결제",
+      "checkout.tool.invoice": "인보이스·영수증 QA",
+      "checkout.tool.cs": "CS·리뷰 안전 QA",
+      "checkout.tool.web": "웹 SEO·OG·WCAG 감사",
+      "checkout.tool.roblox": "로블록스 GLB 규격 QA",
+      "checkout.note": "카드 결제·청구는 Apify Store가 처리합니다.",
+      "steps.eyebrow": "이용 방법",
+      "steps.title": "3단계로 바로 시작.",
+      "steps.1.title": "무료로 써 보기",
+      "steps.1.body": "모든 도구 하루 3회 무료. 가입도 카드도 필요 없습니다.",
+      "steps.2.title": "Apify에서 건당 결제",
+      "steps.2.body": "1회 $0.02 · 5회 묶음 $0.08. Apify가 청구합니다.",
+      "steps.3.title": "AI 에이전트에 연결",
+      "steps.3.body": "Claude Desktop·Cursor 등 어떤 MCP 클라이언트든 설정 하나만 복사하면 끝.",
       "footer.tagline": "AI 에이전트를 위한 결정론적 도구.",
       "footer.verified": "상태는 2026년 12월 22일 라이브 기록에서 확인",
       "footer.fine": "Roblox는 Roblox Corporation의 상표이며 Joyleestudio는 Roblox Corporation과 제휴하거나 보증받지 않았습니다. 사용자 수·리뷰·수익을 주장하지 않습니다.",
@@ -307,6 +334,7 @@
       "drawer.open_glama": "Glama 커넥터",
       "drawer.open_registry": "레지스트리 레코드",
       "drawer.open_apify": "Apify에서 열기",
+      "drawer.pay_apify": "Apify에서 결제",
       "drawer.health": "헬스 엔드포인트",
       "drawer.copy_endpoint": "엔드포인트 복사",
       "drawer.not_deployed_title": "아직 배포되지 않은 엔드포인트",
@@ -327,11 +355,9 @@
       "toast.lang_ko": "한국어로 전환했습니다",
       "toast.lang_en": "Switched to English",
       "result.showing": "전체 {total}개 중 {n}개 도구 표시",
-      "card.connect": "연결하기",
-      "ghost.eyebrow": "다음 도구",
-      "ghost.title": "11번 도구가 준비 중입니다",
-      "ghost.body": "새 결정론적 MCP 도구가 MCPize·이 허브·Apify를 통해 거의 매일 추가됩니다. data/tools.json에 항목 하나만 더하면 됩니다.",
-      "ghost.cta": "100개 로드맵 보기",
+      "card.connect": "무료로 써 보기",
+      "card.try_free": "무료로 써 보기",
+      "card.pay_apify": "Apify에서 결제",
       "card.deployment_queued": "배포 대기",
       "card.mcpize_scheduled": "MCPize · 예약",
       "card.mcpize_pending": "MCPize · 대기",
@@ -343,9 +369,9 @@
       "status.live_short": "라이브",
       "status.scheduled_short": "예약",
       "status.built_short": "빌드 완료",
-      "error.load": "data/tools.json을 불러오지 못했습니다. 이 폴더를 HTTP로 서빙(python3 -m http.server)한 뒤 새로고침하세요.",
+      "error.load": "도구 목록을 불러오지 못했습니다. 페이지를 새로고침해 주세요.",
       "doc.title": "Joyleestudio Tool Hub — AI 에이전트를 위한 결정론적 MCP 도구",
-      "doc.desc": "AI 에이전트를 위한 결정론적 MCP 도구 — 공식 MCP Registry 10/10 활성, Glama 10/10 커넥터 정상(소유권 인증 · TDQS A등급), MCPize 5 라이브(등록 3 · 심사 2). 출시 전 이미지 QA, 로블록스 GLB 규격, 로블록스 UGC 정책 QA, SEO·WCAG 감사, 유튜브 훅 분석, 사이즈 변환, 요리 계산기, 인보이스·영수증 QA, CS·리뷰 안전 QA, 목공 계산기. 매일 3회 무료."
+      "doc.desc": "AI 에이전트를 위한 QA 도구 — 모든 도구 하루 3회 무료, Apify Store에서 바로 건당 결제(1회 $0.02 · 5회 묶음 $0.08). 인보이스·영수증 QA, CS·리뷰 안전 QA, 웹 SEO·WCAG 감사, 로블록스 GLB 규격 QA, 이미지 QA, 사이즈 변환, 요리·목공 계산기. 공식 MCP Registry 10/10 활성 · Glama 10/10 정상(TDQS A등급)."
     }
   };
 
@@ -499,7 +525,7 @@
       commerce: function (x) { return x.category === "commerce"; },
       kitchen: function (x) { return x.category === "kitchen"; },
       woodworking: function (x) { return x.category === "woodworking"; },
-      apify: function (x) { return x.apify_slot != null; }
+      apify: function (x) { return !!(x.apify && x.apify.url); }
     };
   }
 
@@ -534,7 +560,7 @@
     if (ch.indexOf("direct") !== -1) out.push('<span class="chan-badge">' + esc(t("card.direct")) + "</span>");
     if (ch.indexOf("mcpize_scheduled") !== -1) out.push('<span class="chan-badge chan-scheduled">' + esc(t("card.mcpize_scheduled")) + "</span>");
     if (ch.indexOf("mcpize_pending") !== -1) out.push('<span class="chan-badge chan-pending">' + esc(t("card.mcpize_pending")) + "</span>");
-    if (tool.apify_slot != null) out.push('<span class="chan-badge chan-apify"><b>Apify #' + esc(tool.apify_slot) + "</b> / " + esc((tool.apify && tool.apify.slots_total) || 5) + "</span>");
+    if (tool.apify && tool.apify.url) out.push('<span class="chan-badge chan-apify"><b>Apify Store</b> \u00b7 ' + esc(t("verify.paid_live")) + "</span>");
     if (!ch.length && tool.apify_slot == null) out.push('<span class="chan-badge chan-pending">' + esc(t("card.deployment_queued")) + "</span>");
     return out.join("");
   }
@@ -620,25 +646,20 @@
           '<div class="card-verify">' + verificationChips(tool) + "</div>" +
           '<footer class="card-foot">' +
             '<div class="card-badges">' + channelBadges(tool) + "</div>" +
-            '<span class="card-open">' + esc(t("card.connect")) +
-              ' <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
-            "</span>" +
+            '<div class="card-actions">' +
+              (tool.apify && tool.apify.url
+                ? '<a class="card-buy" href="' + esc(tool.apify.url) + '" target="_blank" rel="noopener">' +
+                    esc(t("card.pay_apify")) + " ($" + esc((tool.pricing || {}).single_usd || "0.02") + ')' +
+                    ' <span aria-hidden="true">\u2197</span></a>'
+                : "") +
+              '<span class="card-open">' + esc(t("card.try_free")) +
+                ' <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
+              "</span>" +
+            "</div>" +
           "</footer>" +
         "</article>"
       );
     }).join("");
-
-    if (state.filter === "all") {
-      html +=
-        '<a class="tool-card-ghost" href="#roadmap" style="--i:' + list.length + '">' +
-          '<span class="ghost-top"><span class="ghost-badge">#11 → #100</span><span class="ghost-eyebrow">' + esc(t("ghost.eyebrow")) + "</span></span>" +
-          '<span class="ghost-title">' + esc(t("ghost.title")) + "</span>" +
-          '<span class="ghost-body">' + esc(t("ghost.body")) + "</span>" +
-          '<span class="ghost-cta">' + esc(t("ghost.cta")) +
-            ' <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
-          "</span>" +
-        "</a>";
-    }
 
     els.grid.innerHTML = html || '<p class="noscript-note">No tools match this filter yet.</p>';
     renderFilterResult();
@@ -760,7 +781,7 @@
     } else if (ch.indexOf("mcpize_pending") !== -1) {
       out.push('<span class="verify-pill verify-pill-pending"><span class="dot dot-built" aria-hidden="true"></span>MCPize · ' + esc(t("verify.pending")) + "</span>");
     }
-    if (tool.apify_slot != null) {
+    if (tool.apify && tool.apify.url) {
       out.push('<span class="verify-pill verify-pill-live"><span class="dot dot-live" aria-hidden="true"></span>Apify Store · ' + esc(t("verify.paid_live")) + "</span>");
     }
     if (v.schema) {
@@ -839,17 +860,18 @@
     // links
     var links = [];
     var vf = tool.verification || {};
+    var hasApifyCheckout = !!(tool.apify && tool.apify.url);
+    if (hasApifyCheckout) {
+      links.push('<a class="drawer-link primary drawer-link-apify" href="' + esc(tool.apify.url) + '" target="_blank" rel="noopener">' + esc(t("drawer.pay_apify")) + ' ($' + esc((tool.pricing || {}).single_usd || "0.02") + ') <span aria-hidden="true">↗</span></a>');
+    }
     if (tool.mcpize_url) {
-      links.push('<a class="drawer-link primary" href="' + esc(tool.mcpize_url) + '" target="_blank" rel="noopener">' + esc(t("drawer.open_mcpize")) + ' <span aria-hidden="true">↗</span></a>');
+      links.push('<a class="drawer-link' + (hasApifyCheckout ? "" : " primary") + '" href="' + esc(tool.mcpize_url) + '" target="_blank" rel="noopener">' + esc(t("drawer.open_mcpize")) + ' <span aria-hidden="true">↗</span></a>');
     }
     if (vf.glama && vf.glama.url && vf.glama.status === "healthy") {
       links.push('<a class="drawer-link drawer-link-glama" href="' + esc(vf.glama.url) + '" target="_blank" rel="noopener"><img class="glama-mark" src="assets/brand/glama-mark.svg" width="9" height="12" alt="">' + esc(t("drawer.open_glama")) + ' <span aria-hidden="true">↗</span></a>');
     }
     if (vf.mcp_registry && vf.mcp_registry.url) {
       links.push('<a class="drawer-link" href="' + esc(vf.mcp_registry.url) + '" target="_blank" rel="noopener">' + esc(t("drawer.open_registry")) + ' <span aria-hidden="true">↗</span></a>');
-    }
-    if (tool.apify && tool.apify.url) {
-      links.push('<a class="drawer-link" href="' + esc(tool.apify.url) + '" target="_blank" rel="noopener">' + esc(t("drawer.open_apify")) + ' <span aria-hidden="true">↗</span></a>');
     }
     if (tool.health_url) {
       links.push('<a class="drawer-link" href="' + esc(tool.health_url) + '" target="_blank" rel="noopener">' + esc(t("drawer.health")) + ' <span aria-hidden="true">↗</span></a>');
@@ -915,11 +937,13 @@
 
     // cards (click + keyboard)
     els.grid.addEventListener("click", function (ev) {
+      if (ev.target.closest("a")) return;
       var card = ev.target.closest(".tool-card");
       if (card) openDrawer(card.getAttribute("data-tool-id"));
     });
     els.grid.addEventListener("keydown", function (ev) {
       if (ev.key !== "Enter" && ev.key !== " ") return;
+      if (ev.target.closest("a")) return;
       var card = ev.target.closest(".tool-card");
       if (!card) return;
       ev.preventDefault();

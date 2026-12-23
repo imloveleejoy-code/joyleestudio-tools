@@ -1003,69 +1003,31 @@ button {
   color: var(--card-accent);
   gap: 9px;
 }
-
-/* ---------- Ghost "next tool" card ---------- */
-.tool-card-ghost {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 14px;
-  padding: 26px;
-  border-radius: var(--radius-xl);
-  border: 1px dashed var(--border-2);
-  background: rgba(255, 255, 255, 0.016);
-  transition: border-color 0.25s, background 0.25s, transform 0.25s;
-  animation: cardIn 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
-  animation-delay: calc(var(--i, 0) * 45ms);
-}
-.tool-card-ghost:hover {
-  border-color: rgba(196, 181, 253, 0.42);
-  background: rgba(196, 181, 253, 0.045);
-  transform: translateY(-2px);
-}
-.ghost-top {
+.card-actions {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 10px;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-left: auto;
 }
-.ghost-badge {
-  font-family: var(--font-mono);
-  font-size: 12px;
-  color: var(--accent);
-}
-.ghost-eyebrow {
-  font-size: 10.5px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-.ghost-title {
-  display: block;
-  margin: 0;
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 20px;
-  letter-spacing: -0.02em;
-  color: var(--text);
-}
-.ghost-body {
-  display: block;
-  margin: 0;
-  font-size: 14px;
-  line-height: 1.62;
-  color: var(--muted);
-  max-width: 44ch;
-}
-.ghost-cta {
+.card-buy {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  gap: 6px;
+  padding: 8px 13px;
+  border-radius: 10px;
+  border: 1px solid rgba(196, 181, 253, 0.42);
+  background: linear-gradient(180deg, rgba(196, 181, 253, 0.2), rgba(167, 139, 250, 0.12));
   font-size: 13px;
   font-weight: 600;
-  color: var(--accent);
+  color: var(--text);
+  white-space: nowrap;
+  transition: background 0.2s, border-color 0.2s, transform 0.2s;
+}
+.card-buy:hover {
+  background: rgba(196, 181, 253, 0.26);
+  border-color: rgba(196, 181, 253, 0.7);
+  transform: translateY(-1px);
 }
 
 /* ---------- Registry & verification ---------- */
@@ -1433,46 +1395,52 @@ button {
   background: var(--accent);
 }
 
-.apify-slot {
-  margin-top: auto;
-  padding: 14px;
-  border-radius: var(--radius);
-  border: 1px solid rgba(167, 139, 250, 0.26);
-  background: rgba(167, 139, 250, 0.07);
+.pill-live {
+  border: 1px solid rgba(52, 211, 153, 0.32);
+  background: rgba(52, 211, 153, 0.1);
+  color: #6ee7b7;
 }
-.apify-slot-head {
+.apify-list {
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 10px 0 0;
+  border-top: 1px solid var(--border);
   display: flex;
-  align-items: center;
-  gap: 9px;
-  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 6px;
 }
-.apify-badge {
-  padding: 2px 7px;
-  border-radius: 6px;
-  background: rgba(167, 139, 250, 0.22);
-  color: #ddd0ff;
-  font-size: 11px;
+.apify-list a {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 3px;
+  padding: 9px 12px;
+  border-radius: 11px;
+  border: 1px solid rgba(167, 139, 250, 0.24);
+  background: rgba(167, 139, 250, 0.07);
+  transition: border-color 0.2s, background 0.2s;
+}
+.apify-list a:hover {
+  border-color: rgba(167, 139, 250, 0.5);
+  background: rgba(167, 139, 250, 0.13);
+}
+.apify-name {
+  font-size: 13px;
   font-weight: 600;
-  letter-spacing: 0.04em;
+  color: var(--text);
 }
-.apify-actor {
-  font-family: var(--font-mono);
-  font-size: 11.5px;
-  color: var(--text-2);
-  word-break: break-all;
-}
-a.apify-actor {
-  text-decoration: none;
-  transition: color 0.2s;
-}
-a.apify-actor:hover {
+.apify-cta {
+  font-size: 12px;
+  font-weight: 600;
   color: var(--accent);
+  white-space: nowrap;
 }
 .apify-meta {
-  margin: 8px 0 0 !important;
-  font-size: 12.5px !important;
-  color: var(--muted) !important;
-  line-height: 1.55 !important;
+  margin: auto 0 0 !important;
+  font-size: 12px !important;
+  color: var(--faint) !important;
+  line-height: 1.5 !important;
 }
 
 /* ---------- Pricing ---------- */
@@ -1550,7 +1518,7 @@ a.apify-actor:hover {
   color: var(--faint);
 }
 
-.pro-card {
+.checkout-card {
   position: relative;
   display: flex;
   flex-direction: column;
@@ -1559,94 +1527,142 @@ a.apify-actor:hover {
   border-radius: var(--radius-xl);
   border: 1px solid rgba(196, 181, 253, 0.24);
   background:
-    radial-gradient(340px 200px at 100% 0%, rgba(139, 124, 246, 0.2), transparent 70%),
+    radial-gradient(340px 200px at 100% 0%, rgba(139, 124, 246, 0.22), transparent 70%),
     linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.008)),
     var(--surface);
   overflow: hidden;
 }
-.pro-eyebrow {
+.checkout-glow {
+  position: absolute;
+  top: -90px;
+  right: -60px;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(167, 139, 250, 0.3), transparent 70%);
+  pointer-events: none;
+}
+.checkout-eyebrow {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
   margin: 0;
   font-size: 11px;
   font-weight: 600;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.13em;
   text-transform: uppercase;
   color: var(--accent);
 }
-.pro-card h3 {
+.checkout-card h3 {
+  position: relative;
   margin: 0;
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: 26px;
+  font-size: 25px;
+  line-height: 1.16;
   letter-spacing: -0.025em;
   color: var(--text);
 }
-.pro-card > p:not(.pro-eyebrow) {
+.checkout-card > p:not(.checkout-eyebrow):not(.checkout-label):not(.checkout-note) {
+  position: relative;
   margin: 0;
   font-size: 14px;
   line-height: 1.62;
   color: var(--muted);
 }
-.pro-list {
+.checkout-prices {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 4px;
+}
+.checkout-price {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 14px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(196, 181, 253, 0.24);
+  background: rgba(196, 181, 253, 0.08);
+}
+.checkout-price b {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+.checkout-price span {
+  font-size: 12px;
+  color: var(--muted);
+}
+.checkout-label {
+  position: relative;
+  margin: 6px 0 0;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--text-2);
+}
+.checkout-list {
+  position: relative;
   list-style: none;
-  margin: 4px 0 0;
-  padding: 14px 0 0;
-  border-top: 1px solid var(--border);
+  margin: 0;
+  padding: 0;
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
-.pro-list li {
-  position: relative;
-  padding-left: 18px;
-  font-size: 13px;
-  line-height: 1.5;
-  color: var(--text-2);
-}
-.pro-list li::before {
-  content: "";
-  position: absolute;
-  left: 2px;
-  top: 7px;
-  width: 6px;
-  height: 6px;
-  border-radius: 2px;
-  background: linear-gradient(135deg, var(--accent), #7dd3fc);
-}
-.pro-cta {
-  margin-top: auto;
+.checkout-list a {
   display: flex;
   align-items: center;
-  gap: 9px;
+  justify-content: space-between;
+  gap: 12px;
   padding: 11px 14px;
   border-radius: 12px;
-  border: 1px solid var(--border-2);
-  background: rgba(255, 255, 255, 0.04);
-  font-size: 13px;
-  font-weight: 500;
-  color: var(--text-2);
-  cursor: default;
+  border: 1px solid rgba(196, 181, 253, 0.28);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text);
+  transition: border-color 0.2s, background 0.2s, transform 0.2s;
 }
-.pro-cta-dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 10px rgba(196, 181, 253, 0.8);
+.checkout-list a:hover {
+  border-color: rgba(196, 181, 253, 0.6);
+  background: rgba(196, 181, 253, 0.12);
+  transform: translateY(-1px);
+}
+.checkout-go {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--accent);
+  white-space: nowrap;
+}
+.checkout-note {
+  position: relative;
+  margin: auto 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--faint);
 }
 
-/* ---------- Roadmap ---------- */
-.roadmap-section {
+/* ---------- Start in 3 steps ---------- */
+.steps-section {
   padding-top: 0;
   border-top: 0 !important;
 }
-.roadmap-section .roadmap-card {
-  margin-top: 0;
-}
-.roadmap-card {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
-  gap: 44px;
-  align-items: center;
+.steps-card {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
   padding: 38px 40px;
   border-radius: var(--radius-xl);
   border: 1px solid var(--border);
@@ -1656,75 +1672,70 @@ a.apify-actor:hover {
     var(--surface);
   overflow: hidden;
 }
-.roadmap-copy h2 {
-  margin: 0 0 14px;
+.steps-head .eyebrow {
+  margin: 0;
+}
+.steps-head h2 {
+  margin: 10px 0 0;
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: clamp(1.8rem, 3vw, 2.35rem);
+  font-size: clamp(1.7rem, 2.7vw, 2.15rem);
   line-height: 1.12;
   letter-spacing: -0.03em;
 }
-.roadmap-copy .section-sub {
-  max-width: 480px;
-  justify-self: start;
-}
-.roadmap-progress {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-.roadmap-nums {
-  display: flex;
-  align-items: baseline;
-  gap: 8px;
-  font-family: var(--font-display);
-}
-.roadmap-current {
-  font-size: 42px;
-  font-weight: 600;
-  letter-spacing: -0.03em;
-  color: var(--text);
-  line-height: 1;
-}
-.roadmap-total {
-  font-size: 20px;
-  color: var(--muted);
-}
-.roadmap-pct {
-  margin-left: auto;
-  font-size: 13px;
-  color: var(--accent);
-  font-family: var(--font-mono);
-}
-.roadmap-bar {
-  height: 7px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.07);
-  overflow: hidden;
-}
-.roadmap-bar-fill {
-  display: block;
-  height: 100%;
-  border-radius: inherit;
-  background: linear-gradient(90deg, #8b7cf6, #c4b5fd 55%, #7dd3fc);
-  box-shadow: 0 0 16px rgba(167, 139, 250, 0.6);
-}
-.roadmap-ticks {
+.steps-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
   display: grid;
-  grid-template-columns: repeat(20, 1fr);
-  gap: 5px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
 }
-.roadmap-ticks i {
-  height: 4px;
-  border-radius: 2px;
-  background: rgba(255, 255, 255, 0.07);
+.step {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 20px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.02);
 }
-.roadmap-ticks i.on {
-  background: linear-gradient(90deg, #8b7cf6, #c4b5fd);
+.step-num {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(139, 124, 246, 0.9), rgba(125, 211, 252, 0.8));
+  color: #090b11;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
 }
-.roadmap-note {
-  margin: 2px 0 0;
-  font-size: 12.5px;
+.step-copy h3 {
+  margin: 2px 0 6px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 17px;
+  letter-spacing: -0.015em;
+  color: var(--text);
+}
+.step-copy h3 a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgba(196, 181, 253, 0.55);
+  text-underline-offset: 3px;
+}
+.step-copy h3 a:hover {
+  color: var(--accent);
+}
+.step-copy p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
   color: var(--muted);
 }
 
@@ -2255,10 +2266,11 @@ a.apify-actor:hover {
   .pricing-layout {
     grid-template-columns: 1fr;
   }
-  .roadmap-card {
-    grid-template-columns: 1fr;
-    gap: 28px;
+  .steps-card {
     padding: 30px;
+  }
+  .steps-list {
+    grid-template-columns: 1fr;
   }
   .footer-inner {
     grid-template-columns: 1fr;
@@ -2395,9 +2407,12 @@ a.apify-actor:hover {
     border-top: 1px dashed var(--border);
   }
   .channel-card,
-  .pro-card {
+  .checkout-card {
     padding: 22px 20px;
     border-radius: 22px;
+  }
+  .checkout-prices {
+    grid-template-columns: 1fr 1fr;
   }
   .registry-panel {
     padding: 22px 18px 16px;
@@ -2410,9 +2425,12 @@ a.apify-actor:hover {
     padding: 18px 16px 12px;
     border-radius: 18px;
   }
-  .roadmap-card {
+  .steps-card {
     padding: 24px 20px;
     border-radius: 22px;
+  }
+  .step {
+    padding: 16px;
   }
   .table-wrap {
     overflow-x: auto;
@@ -2441,10 +2459,6 @@ a.apify-actor:hover {
   }
   .table-footnote {
     padding: 14px 10px 2px;
-  }
-  .tool-card-ghost {
-    padding: 20px 18px;
-    border-radius: 22px;
   }
   .site-footer {
     padding: 36px 0 40px;

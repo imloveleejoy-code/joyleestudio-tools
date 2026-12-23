@@ -404,6 +404,47 @@
       </div>
     </section>
 
+    <!-- COMPATIBILITY -->
+    <section class="compat-section" id="compat" aria-labelledby="compat-title">
+      <div class="container">
+        <div class="compat-band">
+          <div class="compat-head">
+            <p class="eyebrow" data-i18n="compat.eyebrow">COMPATIBILITY</p>
+            <h2 id="compat-title" class="compat-title" data-i18n="compat.title">Works wherever your agents do</h2>
+            <p class="compat-sub" data-i18n="compat.sub">Any MCP-capable client can add a server from a URL. Pick a client to copy the standard Streamable HTTP config.</p>
+          </div>
+          <ul class="compat-clients" role="list" aria-label="Client wordmarks — standard MCP config" data-i18n-aria="compat.list_aria">
+            <li><button type="button" class="compat-client" data-compat-client="cursor" aria-expanded="false" aria-controls="compat-panel">Cursor</button></li>
+            <li><button type="button" class="compat-client" data-compat-client="claude" aria-expanded="false" aria-controls="compat-panel">Claude</button></li>
+            <li><button type="button" class="compat-client" data-compat-client="chatgpt" aria-expanded="false" aria-controls="compat-panel">ChatGPT</button></li>
+            <li><button type="button" class="compat-client" data-compat-client="codex" aria-expanded="false" aria-controls="compat-panel">Codex</button></li>
+            <li><button type="button" class="compat-client" data-compat-client="windsurf" aria-expanded="false" aria-controls="compat-panel">Windsurf</button></li>
+            <li><button type="button" class="compat-client" data-compat-client="n8n" aria-expanded="false" aria-controls="compat-panel">n8n</button></li>
+          </ul>
+          <div class="compat-panel" id="compat-panel" hidden>
+            <div class="compat-panel-head">
+              <p class="compat-panel-title"><span id="compat-panel-client">Cursor</span><span class="compat-panel-sep" aria-hidden="true">·</span><span data-i18n="compat.panel_label">Standard Streamable HTTP MCP config</span></p>
+              <button type="button" class="compat-close" id="compat-close" aria-label="Close" data-i18n-aria="compat.close">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 3l8 8M11 3l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+            <div class="compat-code-wrap">
+              <button type="button" class="copy-btn compat-copy" id="compat-copy" data-i18n="compat.copy">Copy config</button>
+              <pre class="compat-pre"><code id="compat-code">{
+  "mcpServers": {
+    "mcplix-invoice-receipt-qa": {
+      "type": "streamable-http",
+      "url": "https://invoice-receipt-qa-mcp.onrender.com/mcp"
+    }
+  }
+}</code></pre>
+            </div>
+            <p class="compat-note" data-i18n="compat.panel_note">Generic mcpServers entry — not a per-client certification. Paste it into your client's MCP or connector settings.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- TOOLS -->
     <section class="section tools-section" id="tools" aria-labelledby="tools-title">
       <div class="container">

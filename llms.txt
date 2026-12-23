@@ -21,6 +21,8 @@
 - Protocol version: `2025-03-26`. No authentication on direct Render endpoints.
 - Health check: `GET /health` on the same host.
 - First call after ~15 min idle may take up to ~50 s.
+- Works wherever your agents do — Cursor, Claude, ChatGPT, Codex, Windsurf and n8n can all add a server from a URL using the standard Streamable HTTP `mcpServers` config (not a per-client certification). Example for Invoice & Receipt QA (`https://invoice-receipt-qa-mcp.onrender.com/mcp`):
+  {"mcpServers": {"mcplix-invoice-receipt-qa": {"type": "streamable-http", "url": "https://invoice-receipt-qa-mcp.onrender.com/mcp"}}}
 - Every tool returns a compact JSON receipt with `verdict` (pass | needs_fix | unverified), a 0–100 `score` where applicable, `error_code`s instead of guesses, and an explicit `unverified` / `studio_unverified` list for what cannot be proven.
 
 ## Tools

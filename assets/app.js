@@ -16,6 +16,7 @@
     meta: null,
     activeTool: null,
     connectTab: "claude",
+    compatClient: null,
     lastFocus: null
   };
 
@@ -176,6 +177,16 @@
       "connect.apify_hint": "Apify Actor endpoint (requires an Apify API token):",
       "toast.copied_config": "Client config copied",
       "toast.copied_endpoint": "Endpoint copied",
+      "toast.copied_compat": "MCP config copied",
+      "compat.eyebrow": "COMPATIBILITY",
+      "compat.title": "Works wherever your agents do",
+      "compat.sub": "Any MCP-capable client can add a server from a URL. Pick a client to copy the standard Streamable HTTP config.",
+      "compat.list_aria": "Client wordmarks — standard MCP config",
+      "compat.panel_label": "Standard Streamable HTTP MCP config",
+      "compat.panel_note": "Generic mcpServers entry — not a per-client certification. Paste it into your client's MCP or connector settings.",
+      "compat.copy": "Copy config",
+      "compat.copied": "Copied ✓",
+      "compat.close": "Close",
       "toast.lang_ko": "한국어로 전환했습니다",
       "toast.lang_en": "Switched to English",
       "result.showing": "Showing {n} of {total} tools",
@@ -352,6 +363,16 @@
       "connect.apify_hint": "Apify Actor 엔드포인트 (Apify API 토큰 필요):",
       "toast.copied_config": "클라이언트 설정을 복사했습니다",
       "toast.copied_endpoint": "엔드포인트를 복사했습니다",
+      "toast.copied_compat": "MCP 설정을 복사했습니다",
+      "compat.eyebrow": "호환성",
+      "compat.title": "어떤 AI 에이전트에서든 바로 연결",
+      "compat.sub": "MCP를 지원하는 어떤 클라이언트든 URL로 서버를 추가할 수 있습니다. 클라이언트를 고르면 표준 Streamable HTTP 설정을 복사할 수 있습니다.",
+      "compat.list_aria": "클라이언트 워드마크 — 표준 MCP 설정",
+      "compat.panel_label": "표준 MCP 연결 설정",
+      "compat.panel_note": "일반적인 mcpServers 항목입니다 — 클라이언트별 공식 인증은 아닙니다. 사용하는 클라이언트의 MCP(또는 커넥터) 설정에 붙여넣으세요.",
+      "compat.copy": "설정 복사",
+      "compat.copied": "복사됨 ✓",
+      "compat.close": "닫기",
       "toast.lang_ko": "한국어로 전환했습니다",
       "toast.lang_en": "Switched to English",
       "result.showing": "전체 {total}개 중 {n}개 도구 표시",
@@ -435,6 +456,12 @@
     els.drawerLimits = $("#drawer-limits");
     els.drawerLinks = $("#drawer-links");
     els.toast = $("#toast");
+    els.compatClients = $$("[data-compat-client]");
+    els.compatPanel = $("#compat-panel");
+    els.compatPanelClient = $("#compat-panel-client");
+    els.compatClose = $("#compat-close");
+    els.compatCopy = $("#compat-copy");
+    els.compatCode = $("#compat-code");
   }
 
   /* ---------- Helpers ---------- */
@@ -1003,6 +1030,52 @@
           els.copyConfig.classList.remove("is-copied");
         }, 1700);
       });
+    });
+
+    // compatibility banner: client wordmark -> inline standard MCP config panel
+    function closeCompat() {
+      state.compatClient = null;
+      if (!els.compatPanel) return;
+      els.compatPanel.hidden = true;
+      els.compatClients.forEach(function (b) {
+        b.setAttribute("aria-expanded", "false");
+        b.classList.remove("is-active");
+      });
+    }
+    function openCompat(btn) {
+      if (!els.compatPanel) return;
+      state.compatClient = btn.getAttribute("data-compat-client");
+      els.compatClients.forEach(function (b) {
+        var on = b === btn;
+        b.setAttribute("aria-expanded", on ? "true" : "false");
+        b.classList.toggle("is-active", on);
+      });
+      if (els.compatPanelClient) els.compatPanelClient.textContent = btn.textContent.trim();
+      els.compatPanel.hidden = false;
+    }
+    els.compatClients.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        if (state.compatClient === btn.getAttribute("data-compat-client")) closeCompat();
+        else openCompat(btn);
+      });
+    });
+    if (els.compatClose) els.compatClose.addEventListener("click", closeCompat);
+    if (els.compatCopy) els.compatCopy.addEventListener("click", function () {
+      if (!els.compatCode) return;
+      var text = els.compatCode.textContent;
+      if (!text) return;
+      copyText(text, function () {
+        els.compatCopy.textContent = t("compat.copied");
+        els.compatCopy.classList.add("is-copied");
+        showToast(t("toast.copied_compat"));
+        setTimeout(function () {
+          els.compatCopy.textContent = t("compat.copy");
+          els.compatCopy.classList.remove("is-copied");
+        }, 1700);
+      });
+    });
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape" && state.compatClient) closeCompat();
     });
 
     // language toggle

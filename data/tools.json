@@ -1,7 +1,7 @@
 {
   "meta": {
-    "site_name": "MCPlix Tool Hub",
-    "brand": "MCPlix",
+    "site_name": "MCPLIX Tool Hub",
+    "brand": "MCPLIX",
     "base_url": "https://imloveleejoy-code.github.io/joyleestudio-tools/",
     "repo": "imloveleejoy-code/joyleestudio-tools",
     "updated_at": "2026-12-22",
@@ -188,8 +188,8 @@
           "ko": "하루 무료 단건 3회 → 이미지당 $0.90 · 5장 묶음 $4.50"
         },
         "note": {
-          "en": "3 free calls a day. Paid per-check checkout for this tool is coming soon.",
-          "ko": "하루 3회 무료. 이 도구의 유료 건당 결제는 곧 열립니다."
+          "en": "3 free single-image checks a day. Per-image pricing — $0.90 per image or $4.50 per 5-image bundle — not the $0.02 flat per-call rate. Listed on MCPize; paid checkout for this tool is coming soon.",
+          "ko": "하루 무료 단건 3회. 1회 $0.02 정액이 아닌 이미지 단위 요금(이미지당 $0.90 · 5장 묶음 $4.50)입니다. MCPize에 등록되어 있으며, 이 도구의 유료 결제는 곧 열립니다."
         }
       },
       "test_metrics": [

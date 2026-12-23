@@ -37,9 +37,9 @@
       "stats.registry.name": "Official MCP Registry",
       "stats.registry.value": "10/10 Active",
       "stats.glama.name": "Glama",
-      "stats.glama.value": "5 Healthy · TDQS A",
+      "stats.glama.value": "10/10 Healthy · TDQS A",
       "stats.mcpize.name": "MCPize",
-      "stats.mcpize.value": "3 Live",
+      "stats.mcpize.value": "5 Live · 3 Listed · 2 Review",
       "stats.apify.name": "Apify Store",
       "stats.apify.value": "1 Paid live",
       "stats.schema.name": "Schema",
@@ -66,8 +66,8 @@
       "registry.mcp.pill": "10/10 Active",
       "registry.mcp.body": "Namespace io.github.imloveleejoy-code/* · version 1.0.0 · Streamable HTTP remotes · published 2026-12-22 06:21 UTC (five tools), 22:11 UTC (TastefullyJOY Kitchen), 23:26 UTC (Invoice & Receipt QA, CS & Review Safety QA) & 23:37 UTC (Roblox UGC Policy QA, Grain by Joy Woodworking).",
       "registry.glama.ownership": "Ownership verified",
-      "registry.glama.pill": "5 Healthy",
-      "registry.glama.body": "Ownership verified on five connectors via GitHub. Every listing is Healthy with 100.0% uptime and 100% profile completion; Glama TDQS grade A on all five (3.9–4.4 / 5.0). Five more connectors are imported from the Official MCP Registry: TastefullyJOY Kitchen has Ownership verified with a test pending, and four are auto-import pending — Invoice & Receipt QA, CS & Review Safety QA, Roblox UGC Policy QA and Grain by Joy Woodworking.",
+      "registry.glama.pill": "10/10 Healthy",
+      "registry.glama.body": "Ownership verified on all ten connectors via GitHub. Every listing is Healthy with 100.0% uptime; Glama TDQS grade A on all ten (3.9–4.6 / 5.0). The five newest connectors finished their test and TDQS scoring on Dec 22 UTC — TastefullyJOY Kitchen 4.1 · Invoice & Receipt QA 4.6 · CS & Review Safety QA 4.6 · Roblox UGC Policy QA 4.5 · Grain by Joy Woodworking 4.6. No connectors are pending.",
       "registry.row.active": "Active · v1.0.0",
       "registry.row.glama_badge": "Glama · Healthy",
       "registry.row.tdqs": "TDQS",
@@ -84,7 +84,8 @@
       "registry.row.pending_glama": "Auto-import pending",
       "registry.row.glama_test_pending": "Ownership verified · test pending",
       "channel.mcpize.badge": "Free Community Catalog",
-      "channel.mcpize.body": "Three servers are live on MCPize, where agents discover and connect to them. The YouTube analyzer is scheduled for Dec 22 15:40 HST and Global Size Converter is pending. TastefullyJOY Kitchen, Invoice & Receipt QA, CS & Review Safety QA, Roblox UGC Policy QA and Grain by Joy Woodworking are live on their direct Render endpoints and not yet submitted to MCPize. The Free plan allows up to 3 new servers a day, matching the shipping pace.",
+      "channel.mcpize.body": "Five servers are live on MCPize: three are listed in the marketplace, and two (Invoice & Receipt QA, CS & Review Safety QA) work by direct link while marketplace review is pending. The Free plan holds up to 5 servers, so the 5/5 cap is now reached — TastefullyJOY Kitchen, YouTube & Shorts Hook Analyzer, Global Size Converter, Roblox UGC Policy QA and Grain by Joy Woodworking are served from their direct Render endpoints (also in the Official MCP Registry and on Glama).",
+      "channel.mcpize.review_short": "In review",
       "channel.mcpize.scheduled_short": "Dec 22 · 15:40 HST",
       "channel.mcpize.pending_short": "Pending",
       "status.live": "Live",
@@ -97,6 +98,7 @@
       "verify.live": "Live",
       "verify.scheduled": "Scheduled",
       "verify.pending": "Pending",
+      "verify.review_pending": "Marketplace review pending",
       "verify.paid_live": "Paid live",
       "verify.drawer_schema": "v1.1 · Schema & Annotations",
       "channel.hub.badge": "You are here",
@@ -170,6 +172,7 @@
       "card.deployment_queued": "Deployment queued",
       "card.mcpize_scheduled": "MCPize · scheduled",
       "card.mcpize_pending": "MCPize · pending",
+      "card.mcpize_review": "MCPize · in review",
       "card.direct": "Direct MCP",
       "card.mcpize": "MCPize",
       "card.bundle_short": "bundle",
@@ -179,7 +182,7 @@
       "status.built_short": "Built",
       "error.load": "Could not load data/tools.json. Serve this folder over HTTP (python3 -m http.server) and reload.",
       "doc.title": "Joyleestudio Tool Hub — Deterministic MCP Tools for AI Agents",
-      "doc.desc": "Deterministic MCP tools for AI agents — Official MCP Registry 10/10 active, Glama 5 connectors healthy (ownership verified · TDQS grade A; 5 pending). Pre-release image QA, Roblox GLB specs, Roblox UGC policy QA, SEO & WCAG audits, YouTube hook analysis, size conversion, a kitchen calculator, invoice & receipt QA, CS & review safety QA and a woodworking calculator with 3 free calls a day."
+      "doc.desc": "Deterministic MCP tools for AI agents — Official MCP Registry 10/10 active, Glama 10/10 connectors healthy (ownership verified · TDQS grade A), MCPize 5 live (3 listed · 2 in review). Pre-release image QA, Roblox GLB specs, Roblox UGC policy QA, SEO & WCAG audits, YouTube hook analysis, size conversion, a kitchen calculator, invoice & receipt QA, CS & review safety QA and a woodworking calculator with 3 free calls a day."
     },
     ko: {
       "a11y.skip": "본문으로 건너뛰기",
@@ -197,9 +200,9 @@
       "stats.registry.name": "공식 MCP Registry",
       "stats.registry.value": "10/10 활성",
       "stats.glama.name": "Glama",
-      "stats.glama.value": "5 정상 · TDQS A",
+      "stats.glama.value": "10/10 정상 · TDQS A",
       "stats.mcpize.name": "MCPize",
-      "stats.mcpize.value": "3 라이브",
+      "stats.mcpize.value": "5 라이브 · 등록 3 · 심사 2",
       "stats.apify.name": "Apify Store",
       "stats.apify.value": "1 유료 라이브",
       "stats.schema.name": "스키마",
@@ -226,8 +229,8 @@
       "registry.mcp.pill": "10/10 활성",
       "registry.mcp.body": "네임스페이스 io.github.imloveleejoy-code/* · 버전 1.0.0 · Streamable HTTP 원격 엔드포인트 · 게시 2026-12-22 06:21 UTC(5종) · 22:11 UTC(TastefullyJOY Kitchen) · 23:26 UTC(인보이스·영수증 QA, CS·리뷰 안전 QA) · 23:37 UTC(로블록스 UGC 정책 QA, Grain by Joy 목공).",
       "registry.glama.ownership": "소유권 인증",
-      "registry.glama.pill": "5 정상",
-      "registry.glama.body": "5개 커넥터 모두 GitHub 소유권 인증을 마쳤습니다. 전부 Healthy · 가동률 100.0% · 프로필 완성도 100%이며, Glama TDQS 등급은 다섯 개 모두 A(5.0점 만점에 3.9–4.4)입니다. 공식 MCP Registry에서 수입된 커넥터가 5개 더 있습니다: TastefullyJOY Kitchen은 소유권 인증을 마쳤고 테스트를 기다리며, 4개(인보이스·영수증 QA, CS·리뷰 안전 QA, 로블록스 UGC 정책 QA, Grain by Joy 목공)는 자동 수입 대기 상태입니다.",
+      "registry.glama.pill": "10/10 정상",
+      "registry.glama.body": "10개 커넥터 모두 GitHub 소유권 인증을 마쳤습니다. 전부 Healthy · 가동률 100.0%이며, Glama TDQS 등급은 열 개 모두 A(5.0점 만점에 3.9–4.6)입니다. 새 커넥터 5개는 12월 22일 UTC에 테스트와 TDQS 채점을 마쳤습니다 — TastefullyJOY 키친 4.1 · 인보이스·영수증 QA 4.6 · CS·리뷰 안전 QA 4.6 · 로블록스 UGC 정책 QA 4.5 · Grain by Joy 목공 4.6. 대기 중인 커넥터는 없습니다.",
       "registry.row.active": "활성 · v1.0.0",
       "registry.row.glama_badge": "Glama · 정상",
       "registry.row.tdqs": "TDQS",
@@ -244,7 +247,8 @@
       "registry.row.pending_glama": "자동 수입 대기",
       "registry.row.glama_test_pending": "소유권 인증 · 테스트 대기",
       "channel.mcpize.badge": "무료 Community Catalog",
-      "channel.mcpize.body": "MCPize에는 3개 서버가 라이브로 올라가 있어 에이전트가 발견하고 바로 연결할 수 있습니다. 유튜브 훅 분석기는 12월 22일 15:40 HST 예약, 글로벌 사이즈 변환기는 대기 중입니다. TastefullyJOY Kitchen·인보이스·영수증 QA·CS·리뷰 안전 QA·로블록스 UGC 정책 QA·Grain by Joy 목공은 Render 직접 엔드포인트에서 라이브이며 MCPize에는 아직 제출하지 않았습니다. Free 플랜은 하루 새 서버 3개까지 허용해 제작 속도와 맞습니다.",
+      "channel.mcpize.body": "MCPize에는 5개 서버가 라이브입니다: 3개는 마켓에 노출되어 있고, 2개(인보이스·영수증 QA, CS·리뷰 안전 QA)는 마켓 심사 대기 중이며 직접 링크로 동작합니다. Free 플랜은 서버 5개까지라 5/5 상한에 도달했습니다 — TastefullyJOY 키친, 유튜브·쇼츠 훅 분석기, 글로벌 사이즈 변환기, 로블록스 UGC 정책 QA, Grain by Joy 목공은 Render 직접 엔드포인트(Official MCP Registry·Glama에도 게시)로 제공됩니다.",
+      "channel.mcpize.review_short": "심사 중",
       "channel.mcpize.scheduled_short": "12/22 · 15:40 HST",
       "channel.mcpize.pending_short": "대기",
       "status.live": "라이브",
@@ -257,6 +261,7 @@
       "verify.live": "라이브",
       "verify.scheduled": "예약",
       "verify.pending": "대기",
+      "verify.review_pending": "마켓 심사 대기",
       "verify.paid_live": "유료 라이브",
       "verify.drawer_schema": "v1.1 · 스키마 & 애노테이션",
       "channel.hub.badge": "지금 이 사이트",
@@ -330,6 +335,7 @@
       "card.deployment_queued": "배포 대기",
       "card.mcpize_scheduled": "MCPize · 예약",
       "card.mcpize_pending": "MCPize · 대기",
+      "card.mcpize_review": "MCPize · 심사 중",
       "card.direct": "직접 MCP",
       "card.mcpize": "MCPize",
       "card.bundle_short": "묶음",
@@ -339,7 +345,7 @@
       "status.built_short": "빌드 완료",
       "error.load": "data/tools.json을 불러오지 못했습니다. 이 폴더를 HTTP로 서빙(python3 -m http.server)한 뒤 새로고침하세요.",
       "doc.title": "Joyleestudio Tool Hub — AI 에이전트를 위한 결정론적 MCP 도구",
-      "doc.desc": "AI 에이전트를 위한 결정론적 MCP 도구 — 공식 MCP Registry 10/10 활성, Glama 5개 커넥터 정상(소유권 인증 · TDQS A등급, 5개 대기). 출시 전 이미지 QA, 로블록스 GLB 규격, 로블록스 UGC 정책 QA, SEO·WCAG 감사, 유튜브 훅 분석, 사이즈 변환, 요리 계산기, 인보이스·영수증 QA, CS·리뷰 안전 QA, 목공 계산기. 매일 3회 무료."
+      "doc.desc": "AI 에이전트를 위한 결정론적 MCP 도구 — 공식 MCP Registry 10/10 활성, Glama 10/10 커넥터 정상(소유권 인증 · TDQS A등급), MCPize 5 라이브(등록 3 · 심사 2). 출시 전 이미지 QA, 로블록스 GLB 규격, 로블록스 UGC 정책 QA, SEO·WCAG 감사, 유튜브 훅 분석, 사이즈 변환, 요리 계산기, 인보이스·영수증 QA, CS·리뷰 안전 QA, 목공 계산기. 매일 3회 무료."
     }
   };
 
@@ -521,7 +527,10 @@
   function channelBadges(tool) {
     var out = [];
     var ch = tool.channels || [];
-    if (ch.indexOf("mcpize") !== -1) out.push('<span class="chan-badge">' + esc(t("card.mcpize")) + "</span>");
+    if (ch.indexOf("mcpize") !== -1) {
+      var inReview = tool.mcpize_listing === "review_pending";
+      out.push('<span class="chan-badge' + (inReview ? " chan-pending" : "") + '">' + esc(t(inReview ? "card.mcpize_review" : "card.mcpize")) + "</span>");
+    }
     if (ch.indexOf("direct") !== -1) out.push('<span class="chan-badge">' + esc(t("card.direct")) + "</span>");
     if (ch.indexOf("mcpize_scheduled") !== -1) out.push('<span class="chan-badge chan-scheduled">' + esc(t("card.mcpize_scheduled")) + "</span>");
     if (ch.indexOf("mcpize_pending") !== -1) out.push('<span class="chan-badge chan-pending">' + esc(t("card.mcpize_pending")) + "</span>");
@@ -744,7 +753,8 @@
       out.push('<span class="verify-pill verify-pill-live"><img class="glama-mark" src="assets/brand/glama-mark.svg" width="9" height="12" alt="">' + glamaParts.join(" · ") + "</span>");
     }
     if (ch.indexOf("mcpize") !== -1) {
-      out.push('<span class="verify-pill verify-pill-live"><span class="dot dot-live" aria-hidden="true"></span>MCPize · ' + esc(t("verify.live")) + "</span>");
+      var mcpizeReview = tool.mcpize_listing === "review_pending";
+      out.push('<span class="verify-pill ' + (mcpizeReview ? "verify-pill-pending" : "verify-pill-live") + '"><span class="dot ' + (mcpizeReview ? "dot-built" : "dot-live") + '" aria-hidden="true"></span>MCPize · ' + esc(t(mcpizeReview ? "verify.review_pending" : "verify.live")) + "</span>");
     } else if (ch.indexOf("mcpize_scheduled") !== -1) {
       out.push('<span class="verify-pill verify-pill-scheduled"><span class="dot dot-scheduled" aria-hidden="true"></span>MCPize · ' + esc(t("verify.scheduled")) + "</span>");
     } else if (ch.indexOf("mcpize_pending") !== -1) {

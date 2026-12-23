@@ -8,7 +8,7 @@
   <meta name="keywords" content="MCP server, Model Context Protocol, Official MCP Registry, Glama, AI agent tools, Streamable HTTP, Roblox GLB validator, image QA, SEO audit, WCAG contrast, YouTube hook analyzer, size converter, kitchen calculator, recipe scaling, cooking unit converter, allergen decoder, kimchi salt, invoice QA, receipt audit, duplicate charge detection, invoice fraud screening, margin breakeven, CS reply QA, spam review detection, refund eligibility, PII redaction, tone check, Roblox UGC policy, UGC metadata audit, attachment name validation, texture policy, rejection triage, Robux net earnings, woodworking calculator, board feet, lumber sizes, wood glossary, screw pilot hole, sandpaper grit, MCPLIX">
   <meta name="author" content="MCPLIX">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#07090d">
+  <meta name="theme-color" content="#141236">
   <link rel="canonical" href="https://imloveleejoy-code.github.io/joyleestudio-tools/">
 
   <!-- Open Graph -->
@@ -38,6 +38,7 @@
 
   <!-- Fonts + styles -->
   <link rel="preload" href="assets/fonts/Inter-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/Silkscreen-Bold.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="assets/styles.css">
 
   <!-- Structured data: Organization + WebSite + ItemList of SoftwareApplication -->
@@ -327,8 +328,8 @@
   <main id="main">
     <!-- HERO -->
     <section class="hero" aria-labelledby="hero-title">
-      <div class="container hero-grid">
-        <div class="hero-copy">
+      <div class="container">
+        <div class="hero-top">
           <p class="eyebrow-pill">
             <span class="pulse-dot" aria-hidden="true"></span>
             <span data-i18n="hero.badge">MCPLIX · AI Agent Tool Hub</span>
@@ -345,6 +346,17 @@
             </a>
             <a class="btn btn-ghost" href="#pricing" data-i18n="hero.cta2">See pricing &amp; checkout</a>
           </div>
+
+          <form class="command-bar-wrap" id="command-bar" role="search" action="#tools">
+            <div class="command-bar">
+              <label class="command-prompt" for="tool-search" aria-hidden="true">&gt;</label>
+              <input id="tool-search" class="command-input" type="search" name="q" autocomplete="off" spellcheck="false" placeholder="Search MCP tools, functions or categories..." aria-label="Search MCP tools" data-i18n-placeholder="search.placeholder" data-i18n-aria="search.aria">
+              <button type="button" class="command-clear" id="search-clear" hidden aria-label="Clear search" data-i18n-aria="search.clear">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 2l8 8M10 2L2 10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </button>
+              <span class="command-hint" aria-hidden="true"><kbd>/</kbd> <span data-i18n="search.hint_short">to filter</span></span>
+            </div>
+          </form>
 
           <ul class="hero-signals" role="list" aria-label="Registry, distribution and schema verification status">
             <li class="signal" role="listitem">
@@ -376,13 +388,14 @@
           <p class="hero-verify-note" data-i18n="stats.note">10 live MCP endpoints · 3 free calls a day on every tool · 4 tools with live pay-per-check checkout on Apify Store ($0.02 per check · $0.08 per 5) · Completion Receipt QA $0.90 per image · Status verified Dec 22, 2026 HST</p>
         </div>
 
-        <div class="hero-terminal" aria-label="Example MCP request">
-          <div class="terminal-chrome">
-            <span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-            <span class="terminal-title">POST /mcp · web-seo-a11y</span>
-            <span class="terminal-badge">LIVE</span>
-          </div>
-          <pre class="terminal-body"><code><span class="c-dim">{</span>
+        <div class="hero-stage">
+          <div class="hero-terminal" aria-label="Example MCP request">
+            <div class="terminal-chrome">
+              <span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="terminal-title">POST /mcp · web-seo-a11y</span>
+              <span class="terminal-badge">LIVE</span>
+            </div>
+            <pre class="terminal-body"><code><span class="c-dim">{</span>
   <span class="c-key">"jsonrpc"</span>: <span class="c-str">"2.0"</span>, <span class="c-key">"id"</span>: <span class="c-num">1</span>,
   <span class="c-key">"method"</span>: <span class="c-str">"tools/call"</span>,
   <span class="c-key">"params"</span>: {
@@ -397,10 +410,32 @@
 <span class="c-dim">{</span> <span class="c-key">"verdict"</span>: <span class="c-str">"needs_fix"</span>, <span class="c-key">"score"</span>: <span class="c-num">60</span>,
   <span class="c-key">"issues_total"</span>: <span class="c-num">10</span>, <span class="c-key">"fixes"</span>: [<span class="c-str">…</span>],
   <span class="c-key">"unverified"</span>: [<span class="c-str">"computed_css_contrast"</span>] <span class="c-dim">}</span></code></pre>
-          <div class="terminal-caption">
-            <span class="terminal-live-dot" aria-hidden="true"></span>
-            <span data-i18n="hero.terminal_caption">Real response from the live Web SEO &amp; WCAG server · deterministic, no LLM</span>
+            <div class="terminal-caption">
+              <span class="terminal-live-dot" aria-hidden="true"></span>
+              <span data-i18n="hero.terminal_caption">Real response from the live Web SEO &amp; WCAG server · deterministic, no LLM</span>
+            </div>
           </div>
+
+          <aside class="hero-crew-card" aria-label="Meet the pixel helpers">
+            <div class="crew-head">
+              <p class="crew-eyebrow"><span class="crew-spark" aria-hidden="true">✦</span> <span data-i18n="hero.crew_eyebrow">THE PIXEL CREW</span></p>
+              <h2 class="crew-title" data-i18n="hero.crew_title">Meet the crew</h2>
+              <p class="crew-sub" data-i18n="hero.crew_sub">10 collectible pixel helpers — one for every job. 3 free calls a day, no signup or card.</p>
+            </div>
+            <div class="crew-grid" id="crew-grid">
+              <button type="button" class="crew-item" data-crew-tool="completion-receipt-qa" aria-label="Completion Receipt QA"><img src="assets/icons/completion-receipt-qa.png" width="52" height="52" alt="" loading="lazy"></button>
+              <button type="button" class="crew-item" data-crew-tool="roblox-glb-spec-qa" aria-label="Roblox GLB Spec QA"><img src="assets/icons/roblox-glb-spec-qa.png" width="52" height="52" alt="" loading="lazy"></button>
+              <button type="button" class="crew-item" data-crew-tool="web-seo-a11y" aria-label="Web SEO, OG &amp; WCAG Audit"><img src="assets/icons/web-seo-a11y.png" width="52" height="52" alt="" loading="lazy"></button>
+              <button type="button" class="crew-item" data-crew-tool="youtube-hook-analyzer" aria-label="YouTube &amp; Shorts Hook Analyzer"><img src="assets/icons/youtube-hook-analyzer.png" width="52" height="52" alt="" loading="lazy"></button>
+              <button type="button" class="crew-item" data-crew-tool="global-size-converter" aria-label="Global Size Converter"><img src="assets/icons/global-size-converter.png" width="52" height="52" alt="" loading="lazy"></button>
+              <button type="button" class="crew-item" data-crew-tool="tastefullyjoy-kitchen" aria-label="TastefullyJOY Kitchen MCP"><img src="assets/icons/tastefullyjoy-kitchen.png" width="52" height="52" alt="" loading="lazy"></button>
+              <button type="button" class="crew-item" data-crew-tool="invoice-receipt-qa" aria-label="Invoice &amp; Receipt QA MCP"><img src="assets/icons/invoice-receipt-qa.png" width="52" height="52" alt="" loading="lazy"></button>
+              <button type="button" class="crew-item" data-crew-tool="cs-review-qa" aria-label="CS &amp; Review Safety QA MCP"><img src="assets/icons/cs-review-qa.png" width="52" height="52" alt="" loading="lazy"></button>
+              <button type="button" class="crew-item" data-crew-tool="roblox-ugc-policy" aria-label="Roblox UGC Policy QA MCP"><img src="assets/icons/roblox-ugc-policy.png" width="52" height="52" alt="" loading="lazy"></button>
+              <button type="button" class="crew-item" data-crew-tool="grain-woodworking" aria-label="Grain by Joy Woodworking MCP"><img src="assets/icons/grain-woodworking.png" width="52" height="52" alt="" loading="lazy"></button>
+            </div>
+            <p class="crew-note" data-i18n="hero.crew_note">Tap any helper — or any card below — to peek inside and copy its setup.</p>
+          </aside>
         </div>
       </div>
     </section>
@@ -482,6 +517,9 @@
             </button>
             <button type="button" class="filter-tab" data-filter="apify" aria-pressed="false">
               <span data-i18n="filter.apify">Apify Store</span><span class="tab-count" data-count="apify">4</span>
+            </button>
+            <button type="button" class="filter-tab" data-filter="direct" aria-pressed="false">
+              <span data-i18n="filter.direct">Direct MCP</span><span class="tab-count" data-count="direct">10</span>
             </button>
           </div>
           <p class="filter-result" id="filter-result" aria-live="polite">Showing 10 of 10 tools</p>

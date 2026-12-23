@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Joyleestudio Tool Hub — client logic
+   MCPlix Tool Hub — client logic
    - Loads the tool catalog (data/tools.json)
    - Renders cards, filters, pricing table and the connect drawer
    - EN / KO toggle (EN default), persisted in localStorage
@@ -26,7 +26,7 @@
       "nav.tools": "Tools",
       "nav.distribution": "Distribution",
       "nav.pricing": "Pricing",
-      "hero.badge": "Joyleestudio · AI Agent Tool Hub",
+      "hero.badge": "MCPlix · AI Agent Tool Hub",
       "hero.h1a": "Deterministic MCP tools",
       "hero.h1b": "for AI agents.",
       "hero.sub": "Handy QA tools for AI agents that return compact JSON receipts. Every tool gives you 3 free calls a day — and you can pay per check on Apify Store when you need more. Works with Claude, Cursor and any MCP agent.",
@@ -56,7 +56,7 @@
       "cat.kitchen": "Kitchen",
       "cat.woodworking": "Woodworking",
       "distribution.eyebrow": "DISTRIBUTION",
-      "distribution.title": "Where Joyleestudio tools live.",
+      "distribution.title": "Where MCPlix tools live.",
       "distribution.sub": "Ten MCP tools, listed on the Official MCP Registry, Glama and MCPize. Four are also live on Apify Store with instant pay-per-check checkout.",
       "registry.eyebrow": "REGISTRY & VERIFICATION",
       "registry.title": "Published in the Official MCP Registry. Verified on Glama.",
@@ -101,7 +101,7 @@
       "verify.paid_live": "Paid live",
       "verify.drawer_schema": "v1.1 · Schema & Annotations",
       "channel.hub.badge": "You are here",
-      "channel.hub.body": "The home for every Joyleestudio tool — plain pricing, live status and one-click connect configs for Claude Desktop, Cursor and any MCP client.",
+      "channel.hub.body": "The home for every MCPlix tool — plain pricing, live status and one-click connect configs for Claude Desktop, Cursor and any MCP client.",
       "channel.hub.li1": "3 free calls a day on every tool — no account needed",
       "channel.hub.li2": "Pay per check on Apify Store for live paid tools",
       "channel.hub.li3": "EN / KO bilingual catalog",
@@ -144,7 +144,7 @@
       "steps.3.body": "Copy one config for Claude Desktop, Cursor or any MCP client.",
       "footer.tagline": "Deterministic tools for AI agents.",
       "footer.verified": "Status verified from live records on Dec 22, 2026",
-      "footer.fine": "Roblox is a trademark of Roblox Corporation; Joyleestudio is not affiliated with or endorsed by Roblox Corporation. No user counts, reviews or revenue are claimed.",
+      "footer.fine": "Roblox is a trademark of Roblox Corporation; MCPlix is not affiliated with or endorsed by Roblox Corporation. No user counts, reviews or revenue are claimed.",
       "drawer.tools": "Tools in this server",
       "drawer.connect": "Connect",
       "drawer.copy": "Copy",
@@ -194,7 +194,7 @@
       "status.scheduled_short": "Scheduled",
       "status.built_short": "Built",
       "error.load": "Could not load the tool catalog. Please reload the page.",
-      "doc.title": "Joyleestudio Tool Hub — Deterministic MCP Tools for AI Agents",
+      "doc.title": "MCPlix Tool Hub — Deterministic MCP Tools for AI Agents",
       "doc.desc": "Handy QA tools for AI agents — 3 free calls a day on every tool, and instant pay-per-check checkout on Apify Store ($0.02 per check · $0.08 per 5-check batch). Invoice & receipt QA, customer-reply & review safety QA, web SEO & WCAG audits, Roblox GLB spec QA, image QA, size conversion, kitchen and woodworking calculators. Official MCP Registry 10/10 active · Glama 10/10 healthy (TDQS grade A)."
     },
     ko: {
@@ -202,7 +202,7 @@
       "nav.tools": "도구",
       "nav.distribution": "배포 채널",
       "nav.pricing": "요금",
-      "hero.badge": "Joyleestudio · AI 에이전트 툴 허브",
+      "hero.badge": "MCPlix · AI 에이전트 툴 허브",
       "hero.h1a": "AI 에이전트를 위한",
       "hero.h1b": "결정론적 MCP 도구.",
       "hero.sub": "간결한 JSON 영수증을 돌려주는 AI 에이전트용 QA 도구. 모든 도구를 하루 3회 무료로 써 보고, 더 필요하면 Apify Store에서 건당 결제하세요. Claude·Cursor·모든 MCP 에이전트에서 동작합니다.",
@@ -232,7 +232,7 @@
       "cat.kitchen": "주방·요리",
       "cat.woodworking": "목공",
       "distribution.eyebrow": "배포 채널",
-      "distribution.title": "Joyleestudio 도구가 사는 곳.",
+      "distribution.title": "MCPlix 도구가 사는 곳.",
       "distribution.sub": "공식 MCP Registry·Glama·MCPize에 등록된 MCP 도구 10개. 이 중 4개는 Apify Store에서 바로 건당 결제할 수 있습니다.",
       "registry.eyebrow": "레지스트리 & 검증",
       "registry.title": "공식 MCP Registry에 게시, Glama 소유권 인증을 마쳤습니다.",
@@ -277,7 +277,7 @@
       "verify.paid_live": "유료 라이브",
       "verify.drawer_schema": "v1.1 · 스키마 & 애노테이션",
       "channel.hub.badge": "지금 이 사이트",
-      "channel.hub.body": "Joyleestudio의 모든 도구를 모은 홈입니다 — 쉬운 가격 안내, 라이브 상태, Claude Desktop·Cursor·모든 MCP 클라이언트용 연결 설정을 한곳에서.",
+      "channel.hub.body": "MCPlix의 모든 도구를 모은 홈입니다 — 쉬운 가격 안내, 라이브 상태, Claude Desktop·Cursor·모든 MCP 클라이언트용 연결 설정을 한곳에서.",
       "channel.hub.li1": "모든 도구 하루 3회 무료 — 계정 불필요",
       "channel.hub.li2": "라이브 유료 도구는 Apify Store에서 건당 결제",
       "channel.hub.li3": "EN / KO 이중 언어 카탈로그",
@@ -320,7 +320,7 @@
       "steps.3.body": "Claude Desktop·Cursor 등 어떤 MCP 클라이언트든 설정 하나만 복사하면 끝.",
       "footer.tagline": "AI 에이전트를 위한 결정론적 도구.",
       "footer.verified": "상태는 2026년 12월 22일 라이브 기록에서 확인",
-      "footer.fine": "Roblox는 Roblox Corporation의 상표이며 Joyleestudio는 Roblox Corporation과 제휴하거나 보증받지 않았습니다. 사용자 수·리뷰·수익을 주장하지 않습니다.",
+      "footer.fine": "Roblox는 Roblox Corporation의 상표이며 MCPlix는 Roblox Corporation과 제휴하거나 보증받지 않았습니다. 사용자 수·리뷰·수익을 주장하지 않습니다.",
       "drawer.tools": "이 서버의 도구",
       "drawer.connect": "연결",
       "drawer.copy": "복사",
@@ -370,7 +370,7 @@
       "status.scheduled_short": "예약",
       "status.built_short": "빌드 완료",
       "error.load": "도구 목록을 불러오지 못했습니다. 페이지를 새로고침해 주세요.",
-      "doc.title": "Joyleestudio Tool Hub — AI 에이전트를 위한 결정론적 MCP 도구",
+      "doc.title": "MCPlix Tool Hub — AI 에이전트를 위한 결정론적 MCP 도구",
       "doc.desc": "AI 에이전트를 위한 QA 도구 — 모든 도구 하루 3회 무료, Apify Store에서 바로 건당 결제(1회 $0.02 · 5회 묶음 $0.08). 인보이스·영수증 QA, CS·리뷰 안전 QA, 웹 SEO·WCAG 감사, 로블록스 GLB 규격 QA, 이미지 QA, 사이즈 변환, 요리·목공 계산기. 공식 MCP Registry 10/10 활성 · Glama 10/10 정상(TDQS A등급)."
     }
   };

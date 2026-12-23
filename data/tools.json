@@ -5,22 +5,89 @@
     "base_url": "https://imloveleejoy-code.github.io/joyleestudio-tools/",
     "repo": "imloveleejoy-code/joyleestudio-tools",
     "updated_at": "2026-12-22",
-    "target_total": 100,
-    "target_date": "2027-01-31",
     "verification": {
       "verified_at": "2026-12-22",
       "verified_at_hst": "2026-12-22 15:15 HST",
-      "mcp_registry": { "total": 10, "active": 10, "version": "1.0.0", "published_at": "2026-12-22T06:21:08Z", "kitchen_published_at": "2026-12-22T22:11:59.781974Z", "invoice_receipt_published_at": "2026-12-22T23:26:49.803208Z", "cs_review_published_at": "2026-12-22T23:26:49.975185Z", "roblox_ugc_published_at": "2026-12-22T23:37:36.69376Z", "grain_woodworking_published_at": "2026-12-22T23:37:36.847631Z" },
-      "glama": { "total": 10, "healthy": 10, "pending": 0, "ownership": "verified", "ownership_verified": 10, "uptime": "100.0%", "tdqs_scored": 10, "tdqs_grade": "A" },
-      "mcpize": { "total": 10, "live": 5, "listed": 3, "review_pending": 2, "free_plan_cap": 5 },
-      "schema": { "version": "1.1", "annotations": true, "output_schema": true }
+      "mcp_registry": {
+        "total": 10,
+        "active": 10,
+        "version": "1.0.0",
+        "published_at": "2026-12-22T06:21:08Z",
+        "kitchen_published_at": "2026-12-22T22:11:59.781974Z",
+        "invoice_receipt_published_at": "2026-12-22T23:26:49.803208Z",
+        "cs_review_published_at": "2026-12-22T23:26:49.975185Z",
+        "roblox_ugc_published_at": "2026-12-22T23:37:36.69376Z",
+        "grain_woodworking_published_at": "2026-12-22T23:37:36.847631Z"
+      },
+      "glama": {
+        "total": 10,
+        "healthy": 10,
+        "pending": 0,
+        "ownership": "verified",
+        "ownership_verified": 10,
+        "uptime": "100.0%",
+        "tdqs_scored": 10,
+        "tdqs_grade": "A"
+      },
+      "mcpize": {
+        "total": 10,
+        "live": 5,
+        "listed": 3,
+        "review_pending": 2
+      },
+      "schema": {
+        "version": "1.1",
+        "annotations": true,
+        "output_schema": true
+      },
+      "apify": {
+        "live": 4,
+        "single_usd": "0.02",
+        "bundle_usd": "0.08",
+        "urls": [
+          "https://apify.com/joyleestudio/invoice-receipt-qa",
+          "https://apify.com/joyleestudio/cs-review-qa",
+          "https://apify.com/joyleestudio/web-seo-a11y",
+          "https://apify.com/joyleestudio/roblox-glb-spec-qa"
+        ]
+      }
     },
     "categories": [
-      { "id": "qa-dev", "label": { "en": "QA & Dev", "ko": "QA & 개발" } },
-      { "id": "creator", "label": { "en": "Creator", "ko": "크리에이터" } },
-      { "id": "commerce", "label": { "en": "Commerce", "ko": "커머스" } },
-      { "id": "kitchen", "label": { "en": "Kitchen", "ko": "주방·요리" } },
-      { "id": "woodworking", "label": { "en": "Woodworking", "ko": "목공" } }
+      {
+        "id": "qa-dev",
+        "label": {
+          "en": "QA & Dev",
+          "ko": "QA & 개발"
+        }
+      },
+      {
+        "id": "creator",
+        "label": {
+          "en": "Creator",
+          "ko": "크리에이터"
+        }
+      },
+      {
+        "id": "commerce",
+        "label": {
+          "en": "Commerce",
+          "ko": "커머스"
+        }
+      },
+      {
+        "id": "kitchen",
+        "label": {
+          "en": "Kitchen",
+          "ko": "주방·요리"
+        }
+      },
+      {
+        "id": "woodworking",
+        "label": {
+          "en": "Woodworking",
+          "ko": "목공"
+        }
+      }
     ]
   },
   "tools": [
@@ -28,7 +95,10 @@
       "id": "completion-receipt-qa",
       "order": 1,
       "slug": "completionreceiptqa",
-      "name": { "en": "Completion Receipt QA", "ko": "완료 영수증 QA" },
+      "name": {
+        "en": "Completion Receipt QA",
+        "ko": "완료 영수증 QA"
+      },
       "short_name": "Completion Receipt",
       "tagline": {
         "en": "Pre-release image & asset QA with a 100-point deterministic receipt.",
@@ -40,11 +110,14 @@
       },
       "status": "live",
       "status_note": {
-        "en": "Live on Render + MCPize",
-        "ko": "Render + MCPize 라이브"
+        "en": "Live MCP endpoint · 3 free calls a day",
+        "ko": "MCP 엔드포인트 라이브 · 하루 3회 무료"
       },
       "category": "qa-dev",
-      "channels": ["mcpize", "direct"],
+      "channels": [
+        "mcpize",
+        "direct"
+      ],
       "mcpize_url": "https://mcpize.com/mcp/completionreceiptqa",
       "mcp_endpoint": "https://completion-receipt-mcp.onrender.com/mcp",
       "health_url": "https://completion-receipt-mcp.onrender.com/health",
@@ -65,7 +138,11 @@
           "status": "healthy",
           "ownership": "verified",
           "uptime": "100.0%",
-          "tdqs": { "grade": "A", "score": 3.9, "scale": 5.0 },
+          "tdqs": {
+            "grade": "A",
+            "score": 3.9,
+            "scale": 5.0
+          },
           "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/completion-receipt-qa",
           "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/completion-receipt-qa/badges/score.svg"
         }
@@ -96,29 +173,59 @@
         "free_per_day": 3,
         "currency": "USD",
         "single_usd": "0.90",
-        "single_unit": { "en": "per image", "ko": "이미지당" },
+        "single_unit": {
+          "en": "per image",
+          "ko": "이미지당"
+        },
         "bundle_usd": "4.50",
         "bundle_items": 5,
-        "bundle_label": { "en": "5-image bundle", "ko": "5장 묶음" },
+        "bundle_label": {
+          "en": "5-image bundle",
+          "ko": "5장 묶음"
+        },
         "summary": {
           "en": "3 free single-image checks / day → $0.90 per image · $4.50 per 5-image bundle",
           "ko": "하루 무료 단건 3회 → 이미지당 $0.90 · 5장 묶음 $4.50"
         },
         "note": {
-          "en": "Prices live in the server's upgrade envelope on the free MCPize Community Catalog; payment enforcement belongs to the gateway layer and is not wired yet.",
-          "ko": "가격은 MCPize 무료 Community Catalog 서버 응답의 upgrade 블록에 담깁니다. 실제 결제 집행은 아직 연결되지 않은 게이트웨이 몫입니다."
+          "en": "3 free calls a day. Paid per-check checkout for this tool is coming soon.",
+          "ko": "하루 3회 무료. 이 도구의 유료 건당 결제는 곧 열립니다."
         }
       },
       "test_metrics": [
-        { "value": "v2.4", "label": { "en": "check_assets.py engine", "ko": "check_assets.py 엔진" } },
-        { "value": "53/53", "label": { "en": "MCP server tests passed", "ko": "MCP 서버 테스트 통과" } },
-        { "value": "5/5 · 0/5", "label": { "en": "synthetic defects caught · false positives", "ko": "합성 결함 검출 · 정상 오탐" } },
-        { "value": "0.50 s", "label": { "en": "for a 10-image set (local, $0.00)", "ko": "10장 세트 처리 (로컬, $0.00)" } }
+        {
+          "value": "v2.4",
+          "label": {
+            "en": "check_assets.py engine",
+            "ko": "check_assets.py 엔진"
+          }
+        },
+        {
+          "value": "53/53",
+          "label": {
+            "en": "MCP server tests passed",
+            "ko": "MCP 서버 테스트 통과"
+          }
+        },
+        {
+          "value": "5/5 · 0/5",
+          "label": {
+            "en": "synthetic defects caught · false positives",
+            "ko": "합성 결함 검출 · 정상 오탐"
+          }
+        },
+        {
+          "value": "0.50 s",
+          "label": {
+            "en": "for a 10-image set (local, $0.00)",
+            "ko": "10장 세트 처리 (로컬, $0.00)"
+          }
+        }
       ],
       "limits": [
         {
-          "en": "Render Free sleeps after ~15 min idle; the first call can take ~50 s to wake.",
-          "ko": "Render Free는 약 15분 유휴 후 잠들고, 첫 호출이 깨어나는 데 ~50초 걸릴 수 있습니다."
+          "en": "First call after ~15 min idle can take up to ~50 s to wake.",
+          "ko": "약 15분 유휴 후 첫 호출은 깨어나는 데 최대 ~50초 걸릴 수 있습니다."
         },
         {
           "en": "Deterministic pixel heuristics: it validates technical/visual completion, not artistic quality or brand fit.",
@@ -139,7 +246,10 @@
       "id": "roblox-glb-spec-qa",
       "order": 2,
       "slug": "robloxglbqamcp",
-      "name": { "en": "Roblox GLB Spec QA", "ko": "로블록스 GLB 규격 QA" },
+      "name": {
+        "en": "Roblox GLB Spec QA",
+        "ko": "로블록스 GLB 규격 QA"
+      },
       "short_name": "Roblox GLB Spec QA",
       "tagline": {
         "en": "Validates any .glb against documented Roblox UGC & prop specs in ~3 ms.",
@@ -151,11 +261,15 @@
       },
       "status": "live",
       "status_note": {
-        "en": "Live on Render + MCPize · Apify Store published (slot #1 of 5, pay per event)",
-        "ko": "Render + MCPize 라이브 · Apify Store 공개 (5개 중 슬롯 #1, 건당 과금)"
+        "en": "Live MCP endpoint · Paid checkout on Apify Store",
+        "ko": "MCP 엔드포인트 라이브 · Apify Store 결제 가능"
       },
       "category": "qa-dev",
-      "channels": ["mcpize", "direct", "apify"],
+      "channels": [
+        "mcpize",
+        "direct",
+        "apify"
+      ],
       "mcpize_url": "https://mcpize.com/mcp/robloxglbqamcp",
       "mcp_endpoint": "https://roblox-glb-qa-mcp.onrender.com/mcp",
       "health_url": "https://roblox-glb-qa-mcp.onrender.com/health",
@@ -176,7 +290,11 @@
           "status": "healthy",
           "ownership": "verified",
           "uptime": "100.0%",
-          "tdqs": { "grade": "A", "score": 4.3, "scale": 5.0 },
+          "tdqs": {
+            "grade": "A",
+            "score": 4.3,
+            "scale": 5.0
+          },
           "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/roblox-glb-spec-qa",
           "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/roblox-glb-spec-qa/badges/score.svg"
         }
@@ -190,20 +308,19 @@
         "actor": "joyleestudio/roblox-glb-spec-qa",
         "actor_id": "g2emshkbBzppLhIbs",
         "slot": 1,
-        "slots_total": 5,
         "status": "published",
         "status_label": {
-          "en": "Apify Store slot #1 · published (Store search indexing up to 3 days)",
-          "ko": "Apify Store 슬롯 #1 · 공개됨 (Store 검색 노출 최대 3일)"
+          "en": "Live on Apify Store · pay per check",
+          "ko": "Apify Store 라이브 · 건당 결제"
         },
         "url": "https://apify.com/joyleestudio/roblox-glb-spec-qa",
         "build": "0.0.3",
         "build_status": "Succeeded",
-        "verified_run": "100/100 pass in 292.9 ms",
+        "verified_run": "Test run succeeded",
         "endpoint": "https://joyleestudio--roblox-glb-spec-qa.apify.actor/mcp",
         "note": {
-          "en": "Published on the Apify Store with pay-per-event monetization ($0.02 per single check · $0.08 per batch of up to 5), KYC verified and PayPal payout set. Store search indexing can take up to 3 days. Direct endpoint calls require an Apify API token.",
-          "ko": "건당 과금($0.02 단건 · $0.08 최대 5개 배치)으로 Apify Store에 공개됐고 KYC·PayPal 정산이 설정됐습니다. Store 검색 노출은 최대 3일 걸릴 수 있습니다. 직접 엔드포인트 호출에는 Apify API 토큰이 필요합니다."
+          "en": "Pay-per-event pricing: $0.02 per single check · $0.08 per 5-check batch. Payment and billing are handled by Apify Store. Direct endpoint calls require an Apify API token.",
+          "ko": "건당 결제: 단건 점검 $0.02 · 5회 배치 $0.08. 결제·청구는 Apify Store가 처리합니다. 엔드포인트 직접 호출에는 Apify API 토큰이 필요합니다."
         }
       },
       "tools": [
@@ -226,24 +343,54 @@
         "free_per_day": 3,
         "currency": "USD",
         "single_usd": "0.02",
-        "single_unit": { "en": "per GLB", "ko": "GLB당" },
+        "single_unit": {
+          "en": "per GLB",
+          "ko": "GLB당"
+        },
         "bundle_usd": "0.08",
         "bundle_items": 5,
-        "bundle_label": { "en": "5-GLB batch", "ko": "5개 배치" },
+        "bundle_label": {
+          "en": "5-GLB batch",
+          "ko": "5개 배치"
+        },
         "summary": {
           "en": "3 free single checks / day → $0.02 per GLB · $0.08 per 5-GLB batch ($0.016 each)",
           "ko": "하루 무료 단건 3회 → GLB당 $0.02 · 5개 배치 $0.08 (개당 $0.016)"
         },
         "note": {
-          "en": "Pricing envelope is shown in the MCPize server responses; the Apify Store Actor is live with pay-per-event pricing ($0.02 per GLB · $0.08 per 5-GLB batch).",
-          "ko": "가격 안내는 MCPize 서버 응답에 담깁니다. Apify Store Actor는 건당 과금($0.02 / $0.08)으로 라이브 중입니다."
+          "en": "3 free calls a day. Need more? Pay per check on Apify Store — $0.02 single · $0.08 per 5-check batch. Billing is handled by Apify.",
+          "ko": "하루 3회 무료. 더 필요하면 Apify Store에서 건당 결제 — 단건 $0.02 · 5회 배치 $0.08. 결제는 Apify가 처리합니다."
         }
       },
       "test_metrics": [
-        { "value": "191/191", "label": { "en": "server checks passed (~0.5 s)", "ko": "서버 체크 통과 (~0.5초)" } },
-        { "value": "~2.5 ms", "label": { "en": "per 4,000-triangle GLB", "ko": "4,000 삼각형 GLB당" } },
-        { "value": "24.5 MB", "label": { "en": "measured idle RSS", "ko": "측정 유휴 메모리(RSS)" } },
-        { "value": "100/100", "label": { "en": "Apify run verdict · build 0.0.3 · 292.9 ms", "ko": "Apify 실행 판정 · 빌드 0.0.3 · 292.9 ms" } }
+        {
+          "value": "191/191",
+          "label": {
+            "en": "server checks passed (~0.5 s)",
+            "ko": "서버 체크 통과 (~0.5초)"
+          }
+        },
+        {
+          "value": "~2.5 ms",
+          "label": {
+            "en": "per 4,000-triangle GLB",
+            "ko": "4,000 삼각형 GLB당"
+          }
+        },
+        {
+          "value": "24.5 MB",
+          "label": {
+            "en": "measured idle RSS",
+            "ko": "측정 유휴 메모리(RSS)"
+          }
+        },
+        {
+          "value": "100/100",
+          "label": {
+            "en": "Apify run verdict · build 0.0.3 · 292.9 ms",
+            "ko": "Apify 실행 판정 · 빌드 0.0.3 · 292.9 ms"
+          }
+        }
       ],
       "limits": [
         {
@@ -259,8 +406,8 @@
           "ko": "바운딩 박스는 메시 로컬 기준이며 최종 업로드 적격 여부는 Roblox가 결정합니다. Roblox Corporation과 제휴·보증 관계가 없습니다."
         },
         {
-          "en": "Render Free cold start ~50 s; the Apify Store listing is public, but Store search indexing can take up to 3 days. Direct Apify endpoint calls require an Apify API token.",
-          "ko": "Render Free 콜드 스타트 ~50초. Apify Store 목록은 공개됐지만 검색 노출까지 최대 3일 걸릴 수 있습니다. Apify 엔드포인트 직접 호출에는 API 토큰이 필요합니다."
+          "en": "First call after ~15 min idle can take up to ~50 s. Direct Apify endpoint calls require an Apify API token.",
+          "ko": "약 15분 유휴 후 첫 호출은 최대 ~50초 걸릴 수 있습니다. Apify 엔드포인트 직접 호출에는 Apify API 토큰이 필요합니다."
         }
       ],
       "updated_at": "2026-12-21"
@@ -269,7 +416,10 @@
       "id": "web-seo-a11y",
       "order": 3,
       "slug": "webseoa11y",
-      "name": { "en": "Web SEO, OG & WCAG Audit", "ko": "웹 SEO·OG·WCAG 감사" },
+      "name": {
+        "en": "Web SEO, OG & WCAG Audit",
+        "ko": "웹 SEO·OG·WCAG 감사"
+      },
       "short_name": "Web SEO & WCAG Audit",
       "tagline": {
         "en": "Zero-browser audit for any public URL: SEO meta, Open Graph, WCAG contrast, broken links.",
@@ -281,11 +431,15 @@
       },
       "status": "live",
       "status_note": {
-        "en": "Live on Render + MCPize",
-        "ko": "Render + MCPize 라이브"
+        "en": "Live MCP endpoint · Paid checkout on Apify Store",
+        "ko": "MCP 엔드포인트 라이브 · Apify Store 결제 가능"
       },
       "category": "qa-dev",
-      "channels": ["mcpize", "direct"],
+      "channels": [
+        "mcpize",
+        "direct",
+        "apify"
+      ],
       "mcpize_url": "https://mcpize.com/mcp/webseoa11y",
       "mcp_endpoint": "https://web-seo-a11y-mcp.onrender.com/mcp",
       "health_url": "https://web-seo-a11y-mcp.onrender.com/health",
@@ -306,7 +460,11 @@
           "status": "healthy",
           "ownership": "verified",
           "uptime": "100.0%",
-          "tdqs": { "grade": "A", "score": 4.4, "scale": 5.0 },
+          "tdqs": {
+            "grade": "A",
+            "score": 4.4,
+            "scale": 5.0
+          },
           "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/web-seo-a11y",
           "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/web-seo-a11y/badges/score.svg"
         }
@@ -315,8 +473,26 @@
       "icon": "assets/brand/icon-web-seo-wcag-256.webp",
       "icon_96": "assets/brand/icon-web-seo-wcag-96.webp",
       "accent": "#38BDF8",
-      "apify_slot": null,
-      "apify": null,
+      "apify_slot": 4,
+      "apify": {
+        "actor": "joyleestudio/web-seo-a11y",
+        "actor_id": "H5m8LiuyHo3jSAhD9",
+        "slot": 4,
+        "status": "published",
+        "status_label": {
+          "en": "Live on Apify Store · pay per check",
+          "ko": "Apify Store 라이브 · 건당 결제"
+        },
+        "url": "https://apify.com/joyleestudio/web-seo-a11y",
+        "build": "0.0.3",
+        "build_status": "Succeeded",
+        "verified_run": "Test run succeeded",
+        "endpoint": "https://joyleestudio--web-seo-a11y.apify.actor/mcp",
+        "note": {
+          "en": "Pay-per-event pricing: $0.02 per single check · $0.08 per 5-check batch. Payment and billing are handled by Apify Store. Direct endpoint calls require an Apify API token.",
+          "ko": "건당 결제: 단건 점검 $0.02 · 5회 배치 $0.08. 결제·청구는 Apify Store가 처리합니다. 엔드포인트 직접 호출에는 Apify API 토큰이 필요합니다."
+        }
+      },
       "tools": [
         {
           "name": "audit_web_page",
@@ -337,25 +513,55 @@
         "free_per_day": 3,
         "currency": "USD",
         "single_usd": "0.02",
-        "single_unit": { "en": "per page", "ko": "페이지당" },
+        "single_unit": {
+          "en": "per page",
+          "ko": "페이지당"
+        },
         "bundle_usd": "0.08",
         "bundle_items": 5,
-        "bundle_label": { "en": "5-URL batch", "ko": "5개 URL 배치" },
+        "bundle_label": {
+          "en": "5-URL batch",
+          "ko": "5개 URL 배치"
+        },
         "free_utility": "check_color_contrast",
         "summary": {
           "en": "3 free page audits / day → $0.02 per page · $0.08 per 5-page batch · check_color_contrast is always free",
           "ko": "하루 무료 페이지 감사 3회 → 페이지당 $0.02 · 5페이지 배치 $0.08 · check_color_contrast는 항상 무료"
         },
         "note": {
-          "en": "The server returns its free-quota and price envelope; billing is enforced by the gateway layer (not wired to a payment provider yet).",
-          "ko": "서버가 무료 할당량과 가격 안내를 반환합니다. 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다."
+          "en": "3 free calls a day. Need more? Pay per check on Apify Store — $0.02 single · $0.08 per 5-check batch. Billing is handled by Apify.",
+          "ko": "하루 3회 무료. 더 필요하면 Apify Store에서 건당 결제 — 단건 $0.02 · 5회 배치 $0.08. 결제는 Apify가 처리합니다."
         }
       },
       "test_metrics": [
-        { "value": "230/230", "label": { "en": "mocked unit + E2E tests passed (+4/4 live)", "ko": "모의 단위·E2E 테스트 통과 (+라이브 4/4)" } },
-        { "value": "0.09 s", "label": { "en": "live fetch of example.com", "ko": "example.com 라이브 조회" } },
-        { "value": "~24 MB", "label": { "en": "measured idle RSS", "ko": "측정 유휴 메모리(RSS)" } },
-        { "value": "3.3 KB", "label": { "en": "receipt for a clean page", "ko": "정상 페이지 영수증 크기" } }
+        {
+          "value": "230/230",
+          "label": {
+            "en": "mocked unit + E2E tests passed (+4/4 live)",
+            "ko": "모의 단위·E2E 테스트 통과 (+라이브 4/4)"
+          }
+        },
+        {
+          "value": "0.09 s",
+          "label": {
+            "en": "live fetch of example.com",
+            "ko": "example.com 라이브 조회"
+          }
+        },
+        {
+          "value": "~24 MB",
+          "label": {
+            "en": "measured idle RSS",
+            "ko": "측정 유휴 메모리(RSS)"
+          }
+        },
+        {
+          "value": "3.3 KB",
+          "label": {
+            "en": "receipt for a clean page",
+            "ko": "정상 페이지 영수증 크기"
+          }
+        }
       ],
       "limits": [
         {
@@ -371,8 +577,8 @@
           "ko": "링크 점검은 페이지당 고유 링크 20개까지이며, 일부 사이트는 비브라우저 클라이언트에 403/429를 반환합니다."
         },
         {
-          "en": "Render Free cold start ~50 s; only public http(s) URLs on ports 80/443 are accepted.",
-          "ko": "Render Free 콜드 스타트 ~50초. 공개 http(s) URL의 80/443 포트만 허용합니다."
+          "en": "First call after ~15 min idle can take up to ~50 s; only public http(s) URLs on ports 80/443 are accepted.",
+          "ko": "약 15분 유휴 후 첫 호출은 최대 ~50초 걸릴 수 있습니다. 공개 http(s) URL의 80/443 포트만 허용합니다."
         }
       ],
       "updated_at": "2026-12-21"
@@ -381,7 +587,10 @@
       "id": "youtube-hook-analyzer",
       "order": 4,
       "slug": "youtube-transcript-hook-analyzer",
-      "name": { "en": "YouTube & Shorts Hook Analyzer", "ko": "유튜브·쇼츠 훅 분석기" },
+      "name": {
+        "en": "YouTube & Shorts Hook Analyzer",
+        "ko": "유튜브·쇼츠 훅 분석기"
+      },
       "short_name": "YouTube Hook Analyzer",
       "tagline": {
         "en": "Transcript + first-3-second hook analysis for any YouTube video or Short, as structured JSON.",
@@ -393,11 +602,13 @@
       },
       "status": "live",
       "status_note": {
-        "en": "Live on Render · MCPize Free 5-server cap reached (direct endpoint)",
-        "ko": "Render 라이브 · MCPize Free 5개 서버 상한 도달 (직접 엔드포인트)"
+        "en": "Live MCP endpoint · 3 free calls a day",
+        "ko": "MCP 엔드포인트 라이브 · 하루 3회 무료"
       },
       "category": "creator",
-      "channels": ["direct"],
+      "channels": [
+        "direct"
+      ],
       "mcpize_url": null,
       "mcp_endpoint": "https://youtube-transcript-hook-mcp.onrender.com/mcp",
       "health_url": "https://youtube-transcript-hook-mcp.onrender.com/health",
@@ -418,7 +629,11 @@
           "status": "healthy",
           "ownership": "verified",
           "uptime": "100.0%",
-          "tdqs": { "grade": "A", "score": 4.0, "scale": 5.0 },
+          "tdqs": {
+            "grade": "A",
+            "score": 4.0,
+            "scale": 5.0
+          },
           "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/youtube-transcript-hook",
           "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/youtube-transcript-hook/badges/score.svg"
         }
@@ -449,28 +664,58 @@
         "free_per_day": 3,
         "currency": "USD",
         "single_usd": "0.02",
-        "single_unit": { "en": "per video", "ko": "영상당" },
+        "single_unit": {
+          "en": "per video",
+          "ko": "영상당"
+        },
         "bundle_usd": "0.08",
         "bundle_items": 5,
-        "bundle_label": { "en": "5-video batch", "ko": "5개 영상 배치" },
+        "bundle_label": {
+          "en": "5-video batch",
+          "ko": "5개 영상 배치"
+        },
         "summary": {
           "en": "3 free single calls / day → $0.02 per video · $0.08 per 5-video batch ($0.016 each)",
           "ko": "하루 무료 단건 3회 → 영상당 $0.02 · 5개 배치 $0.08 (개당 $0.016)"
         },
         "subscription_note": {
-          "en": "A $4.99–$9/mo bundle pack is suggested for heavy users; the subscription is not implemented in this $0 server.",
-          "ko": "자주 쓰는 사용자에게는 월 $4.99–$9 번들 요금제를 제안합니다. 구독 자체는 이 $0 서버에 구현되어 있지 않습니다."
+          "en": "3 free calls a day. Paid per-check checkout on Apify Store is coming soon.",
+          "ko": "하루 3회 무료. Apify Store 건당 결제는 곧 열립니다."
         },
         "note": {
-          "en": "MCPize Free plan holds 5 servers and all 5 slots are used (3 listed · 2 in marketplace review), so this server is direct Render endpoint only — plus the Official MCP Registry and Glama.",
-          "ko": "MCPize Free 플랜은 서버 5개까지이며 5개 슬롯이 모두 사용 중입니다(마켓 노출 3 · 심사 대기 2). 이 서버는 Render 직접 엔드포인트로만 제공되며 Official MCP Registry·Glama에는 게시되어 있습니다."
+          "en": "3 free calls a day. Paid per-check checkout for this tool is coming soon.",
+          "ko": "하루 3회 무료. 이 도구의 유료 건당 결제는 곧 열립니다."
         }
       },
       "test_metrics": [
-        { "value": "230/230", "label": { "en": "hermetic tests passed (~0.8 s)", "ko": "자체 완결 테스트 통과 (~0.8초)" } },
-        { "value": "0.5–1.3 s", "label": { "en": "live transcript fetch when YouTube allows", "ko": "YouTube가 허용할 때 라이브 자막 조회" } },
-        { "value": "28.3 MB", "label": { "en": "measured idle RSS", "ko": "측정 유휴 메모리(RSS)" } },
-        { "value": "11", "label": { "en": "EN/KO hook pattern tags", "ko": "EN/KO 훅 패턴 태그" } }
+        {
+          "value": "230/230",
+          "label": {
+            "en": "hermetic tests passed (~0.8 s)",
+            "ko": "자체 완결 테스트 통과 (~0.8초)"
+          }
+        },
+        {
+          "value": "0.5–1.3 s",
+          "label": {
+            "en": "live transcript fetch when YouTube allows",
+            "ko": "YouTube가 허용할 때 라이브 자막 조회"
+          }
+        },
+        {
+          "value": "28.3 MB",
+          "label": {
+            "en": "measured idle RSS",
+            "ko": "측정 유휴 메모리(RSS)"
+          }
+        },
+        {
+          "value": "11",
+          "label": {
+            "en": "EN/KO hook pattern tags",
+            "ko": "EN/KO 훅 패턴 태그"
+          }
+        }
       ],
       "limits": [
         {
@@ -482,12 +727,12 @@
           "ko": "자막이 있는 공개 영상만 지원하며 라이브 스트림은 자막 트랙이 있어야 합니다. 훅 점수는 결정론적 휴리스틱이며 의미 이해가 아니고 자막 번역도 하지 않습니다."
         },
         {
-          "en": "In-memory free quota resets on restart and is per instance; real billing belongs to the gateway.",
-          "ko": "무료 할당량은 메모리 기반이라 재시작 시 초기화되고 인스턴스별로 계산됩니다. 실제 과금은 게이트웨이 몫입니다."
+          "en": "Free quota is tracked in memory and resets when the instance restarts.",
+          "ko": "무료 할당량은 메모리에서 계산되며 인스턴스가 재시작되면 초기화됩니다."
         },
         {
-          "en": "Render Free cold start ~50 s; direct Render endpoint only — MCPize Free 5-server cap reached (5/5).",
-          "ko": "Render Free 콜드 스타트 ~50초. Render 직접 엔드포인트만 제공 — MCPize Free 5개 서버 상한 도달(5/5)."
+          "en": "First call after ~15 min idle can take up to ~50 s.",
+          "ko": "약 15분 유휴 후 첫 호출은 최대 ~50초 걸릴 수 있습니다."
         }
       ],
       "updated_at": "2026-12-21"
@@ -496,7 +741,10 @@
       "id": "global-size-converter",
       "order": 5,
       "slug": "global-size-converter",
-      "name": { "en": "Global Size Converter", "ko": "글로벌 사이즈 변환기" },
+      "name": {
+        "en": "Global Size Converter",
+        "ko": "글로벌 사이즈 변환기"
+      },
       "short_name": "Global Size Converter",
       "tagline": {
         "en": "Source-cited clothing, shoe, ring, belt, hat and pet size conversions across 11 tables.",
@@ -508,11 +756,13 @@
       },
       "status": "live",
       "status_note": {
-        "en": "Live on Render Free (direct MCP)",
-        "ko": "Render Free 라이브 (직접 MCP)"
+        "en": "Live MCP endpoint · 3 free calls a day",
+        "ko": "MCP 엔드포인트 라이브 · 하루 3회 무료"
       },
       "category": "commerce",
-      "channels": ["direct"],
+      "channels": [
+        "direct"
+      ],
       "mcpize_url": null,
       "mcp_endpoint": "https://global-size-converter-mcp.onrender.com/mcp",
       "health_url": "https://global-size-converter-mcp.onrender.com/health",
@@ -533,7 +783,11 @@
           "status": "healthy",
           "ownership": "verified",
           "uptime": "100.0%",
-          "tdqs": { "grade": "A", "score": 4.2, "scale": 5.0 },
+          "tdqs": {
+            "grade": "A",
+            "score": 4.2,
+            "scale": 5.0
+          },
           "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/global-size-converter",
           "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/global-size-converter/badges/score.svg"
         }
@@ -571,29 +825,59 @@
         "free_per_day": 3,
         "currency": "USD",
         "single_usd": "0.02",
-        "single_unit": { "en": "per lookup", "ko": "조회당" },
+        "single_unit": {
+          "en": "per lookup",
+          "ko": "조회당"
+        },
         "bundle_usd": "0.08",
         "bundle_items": 50,
-        "bundle_label": { "en": "50-SKU bundle", "ko": "50 SKU 번들" },
+        "bundle_label": {
+          "en": "50-SKU bundle",
+          "ko": "50 SKU 번들"
+        },
         "summary": {
           "en": "3 free lookups / day → $0.02 per lookup · $0.08 per 50-SKU bundle",
           "ko": "하루 무료 3회 → 조회당 $0.02 · 50 SKU 번들 $0.08"
         },
         "note": {
-          "en": "Prices come from the live server's upgrade envelope (verified 2026-12-21 HST: $0.02 single · $0.08 50-SKU bundle · 3 free calls per day per UTC day). Billing is enforced by the gateway layer and is not wired to a payment provider yet. Direct Render endpoint only — MCPize Free 5-server cap reached (5/5).",
-          "ko": "가격은 라이브 서버의 upgrade 응답 기준입니다(2026-12-21 HST 확인: 단건 $0.02 · 50 SKU 번들 $0.08 · UTC 기준 하루 3회 무료). 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다. Render 직접 엔드포인트만 제공 — MCPize Free 5개 서버 상한 도달(5/5)."
+          "en": "3 free calls a day. Paid per-check checkout for this tool is coming soon.",
+          "ko": "하루 3회 무료. 이 도구의 유료 건당 결제는 곧 열립니다."
         }
       },
       "test_metrics": [
-        { "value": "109/109", "label": { "en": "tests passed (2026-12-21)", "ko": "테스트 통과 (2026-12-21)" } },
-        { "value": "11 · 150", "label": { "en": "tables · rows", "ko": "표 · 행" } },
-        { "value": "30", "label": { "en": "cited sources", "ko": "인용 출처" } },
-        { "value": "US 7 → 240", "label": { "en": "women's shoe → UK 4.5 · EU 38 · KR 240", "ko": "여성 신발 → UK 4.5 · EU 38 · KR 240" } }
+        {
+          "value": "109/109",
+          "label": {
+            "en": "tests passed (2026-12-21)",
+            "ko": "테스트 통과 (2026-12-21)"
+          }
+        },
+        {
+          "value": "11 · 150",
+          "label": {
+            "en": "tables · rows",
+            "ko": "표 · 행"
+          }
+        },
+        {
+          "value": "30",
+          "label": {
+            "en": "cited sources",
+            "ko": "인용 출처"
+          }
+        },
+        {
+          "value": "US 7 → 240",
+          "label": {
+            "en": "women's shoe → UK 4.5 · EU 38 · KR 240",
+            "ko": "여성 신발 → UK 4.5 · EU 38 · KR 240"
+          }
+        }
       ],
       "limits": [
         {
-          "en": "Render Free cold start ~50 s after ~15 min idle; direct Render endpoint only — MCPize Free 5-server cap reached (5/5).",
-          "ko": "Render Free는 약 15분 유휴 후 잠들고 첫 호출이 깨어나는 데 ~50초 걸릴 수 있습니다. Render 직접 엔드포인트만 제공 — MCPize Free 5개 서버 상한 도달(5/5)."
+          "en": "First call after ~15 min idle can take up to ~50 s.",
+          "ko": "약 15분 유휴 후 첫 호출은 최대 ~50초 걸릴 수 있습니다."
         },
         {
           "en": "Exact rows only: unknown values return status unverified with nearest rows, never interpolated sizes.",
@@ -614,7 +898,10 @@
       "id": "tastefullyjoy-kitchen",
       "order": 6,
       "slug": "tastefullyjoy-kitchen",
-      "name": { "en": "TastefullyJOY Kitchen MCP", "ko": "TastefullyJOY 키친 MCP" },
+      "name": {
+        "en": "TastefullyJOY Kitchen MCP",
+        "ko": "TastefullyJOY 키친 MCP"
+      },
       "short_name": "TastefullyJOY Kitchen",
       "tagline": {
         "en": "Deterministic kitchen calculator: non-linear recipe scaling, 5-country cups, appliances, allergens and kimchi salt %.",
@@ -626,11 +913,13 @@
       },
       "status": "live",
       "status_note": {
-        "en": "Live on Render Free (direct MCP)",
-        "ko": "Render Free 라이브 (직접 MCP)"
+        "en": "Live MCP endpoint · 3 free calls a day",
+        "ko": "MCP 엔드포인트 라이브 · 하루 3회 무료"
       },
       "category": "kitchen",
-      "channels": ["direct"],
+      "channels": [
+        "direct"
+      ],
       "mcpize_url": null,
       "mcp_endpoint": "https://tastefullyjoy-kitchen-mcp.onrender.com/mcp",
       "health_url": "https://tastefullyjoy-kitchen-mcp.onrender.com/health",
@@ -651,7 +940,11 @@
           "status": "healthy",
           "ownership": "verified",
           "uptime": "100.0%",
-          "tdqs": { "grade": "A", "score": 4.1, "scale": 5.0 },
+          "tdqs": {
+            "grade": "A",
+            "score": 4.1,
+            "scale": 5.0
+          },
           "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/tastefullyjoy-kitchen",
           "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/tastefullyjoy-kitchen/badges/score.svg"
         }
@@ -703,24 +996,54 @@
         "free_per_day": 3,
         "currency": "USD",
         "single_usd": "0.02",
-        "single_unit": { "en": "per call", "ko": "호출당" },
+        "single_unit": {
+          "en": "per call",
+          "ko": "호출당"
+        },
         "bundle_usd": "0.08",
         "bundle_items": 5,
-        "bundle_label": { "en": "5-call kitchen bundle", "ko": "5회 키친 번들" },
+        "bundle_label": {
+          "en": "5-call kitchen bundle",
+          "ko": "5회 키친 번들"
+        },
         "summary": {
           "en": "3 free calls / day → $0.02 per call · $0.08 per 5-call kitchen bundle",
           "ko": "하루 무료 3회 → 호출당 $0.02 · 5회 키친 번들 $0.08"
         },
         "note": {
-          "en": "Prices come from the live server's upgrade envelope (verified 2026-12-22 HST: $0.02 per call · $0.08 per 5-tool-call kitchen bundle · 3 free calls per account per UTC day). Billing is enforced by the gateway layer and is not wired to a payment provider yet. Direct Render endpoint only — MCPize Free 5-server cap reached (5/5).",
-          "ko": "가격은 라이브 서버의 upgrade 응답 기준입니다(2026-12-22 HST 확인: 호출당 $0.02 · 5회 도구 호출 키친 번들 $0.08 · UTC 기준 계정당 하루 3회 무료). 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다. Render 직접 엔드포인트만 제공 — MCPize Free 5개 서버 상한 도달(5/5)."
+          "en": "3 free calls a day. Paid per-check checkout for this tool is coming soon.",
+          "ko": "하루 3회 무료. 이 도구의 유료 건당 결제는 곧 열립니다."
         }
       },
       "test_metrics": [
-        { "value": "110", "label": { "en": "server tests passed (incl. 27 engine + 18 golden vectors)", "ko": "서버 테스트 통과 (엔진 27 + 골든 벡터 18 포함)" } },
-        { "value": "3 · 31", "label": { "en": "recipes · ingredients", "ko": "레시피 · 재료" } },
-        { "value": "5", "label": { "en": "country cup systems (US · UK · AU · KR · JP)", "ko": "국가별 컵 체계 (US · UK · AU · KR · JP)" } },
-        { "value": "9 · 19 · 14", "label": { "en": "US · KR · EU allergens", "ko": "US · KR · EU 알레르겐" } }
+        {
+          "value": "110",
+          "label": {
+            "en": "server tests passed (incl. 27 engine + 18 golden vectors)",
+            "ko": "서버 테스트 통과 (엔진 27 + 골든 벡터 18 포함)"
+          }
+        },
+        {
+          "value": "3 · 31",
+          "label": {
+            "en": "recipes · ingredients",
+            "ko": "레시피 · 재료"
+          }
+        },
+        {
+          "value": "5",
+          "label": {
+            "en": "country cup systems (US · UK · AU · KR · JP)",
+            "ko": "국가별 컵 체계 (US · UK · AU · KR · JP)"
+          }
+        },
+        {
+          "value": "9 · 19 · 14",
+          "label": {
+            "en": "US · KR · EU allergens",
+            "ko": "US · KR · EU 알레르겐"
+          }
+        }
       ],
       "limits": [
         {
@@ -736,8 +1059,8 @@
           "ko": "에어프라이어 시간(×0.77)은 추정값이고 전자레인지·스토브 결과는 근사값입니다. strict=true면 구조화된 오류로 바뀝니다."
         },
         {
-          "en": "Render Free cold start ~50 s after ~15 min idle; direct Render endpoint only — MCPize Free 5-server cap reached (5/5).",
-          "ko": "Render Free는 약 15분 유휴 후 잠들고 첫 호출이 깨어나는 데 ~50초 걸릴 수 있습니다. Render 직접 엔드포인트만 제공 — MCPize Free 5개 서버 상한 도달(5/5)."
+          "en": "First call after ~15 min idle can take up to ~50 s.",
+          "ko": "약 15분 유휴 후 첫 호출은 최대 ~50초 걸릴 수 있습니다."
         }
       ],
       "updated_at": "2026-12-22"
@@ -746,7 +1069,10 @@
       "id": "invoice-receipt-qa",
       "order": 7,
       "slug": "invoice-receipt-qa",
-      "name": { "en": "Invoice & Receipt QA MCP", "ko": "인보이스·영수증 QA MCP" },
+      "name": {
+        "en": "Invoice & Receipt QA MCP",
+        "ko": "인보이스·영수증 QA MCP"
+      },
       "short_name": "Invoice & Receipt QA",
       "tagline": {
         "en": "Deterministic invoice & receipt QA: Decimal-exact math audit, duplicate charges, fraud screening, field normalization and margin.",
@@ -758,11 +1084,15 @@
       },
       "status": "live",
       "status_note": {
-        "en": "Live on Render + MCPize (direct link · marketplace review pending)",
-        "ko": "Render + MCPize 라이브 (직접 링크 · 마켓 심사 대기)"
+        "en": "Live MCP endpoint · Paid checkout on Apify Store",
+        "ko": "MCP 엔드포인트 라이브 · Apify Store 결제 가능"
       },
       "category": "commerce",
-      "channels": ["mcpize", "direct"],
+      "channels": [
+        "mcpize",
+        "direct",
+        "apify"
+      ],
       "mcpize_url": "https://mcpize.com/mcp/invoicereceiptqa",
       "mcpize_listing": "review_pending",
       "mcp_endpoint": "https://invoice-receipt-qa-mcp.onrender.com/mcp",
@@ -784,7 +1114,11 @@
           "status": "healthy",
           "ownership": "verified",
           "uptime": "100.0%",
-          "tdqs": { "grade": "A", "score": 4.6, "scale": 5.0 },
+          "tdqs": {
+            "grade": "A",
+            "score": 4.6,
+            "scale": 5.0
+          },
           "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/invoice-receipt-qa",
           "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/invoice-receipt-qa/badges/score.svg"
         }
@@ -793,8 +1127,26 @@
       "icon": "assets/brand/icon-invoice-receipt-256.webp",
       "icon_96": "assets/brand/icon-invoice-receipt-96.webp",
       "accent": "#4ADE80",
-      "apify_slot": null,
-      "apify": null,
+      "apify_slot": 2,
+      "apify": {
+        "actor": "joyleestudio/invoice-receipt-qa",
+        "actor_id": "hUJFAgEYmDM8wa3sP",
+        "slot": 2,
+        "status": "published",
+        "status_label": {
+          "en": "Live on Apify Store · pay per check",
+          "ko": "Apify Store 라이브 · 건당 결제"
+        },
+        "url": "https://apify.com/joyleestudio/invoice-receipt-qa",
+        "build": "0.0.2",
+        "build_status": "Succeeded",
+        "verified_run": "Test run succeeded",
+        "endpoint": "https://joyleestudio--invoice-receipt-qa.apify.actor/mcp",
+        "note": {
+          "en": "Pay-per-event pricing: $0.02 per single check · $0.08 per 5-check batch. Payment and billing are handled by Apify Store. Direct endpoint calls require an Apify API token.",
+          "ko": "건당 결제: 단건 점검 $0.02 · 5회 배치 $0.08. 결제·청구는 Apify Store가 처리합니다. 엔드포인트 직접 호출에는 Apify API 토큰이 필요합니다."
+        }
+      },
       "tools": [
         {
           "name": "audit_invoice_math",
@@ -836,24 +1188,54 @@
         "free_per_day": 3,
         "currency": "USD",
         "single_usd": "0.02",
-        "single_unit": { "en": "per call", "ko": "호출당" },
+        "single_unit": {
+          "en": "per call",
+          "ko": "호출당"
+        },
         "bundle_usd": "0.08",
         "bundle_items": 5,
-        "bundle_label": { "en": "5-call invoice bundle", "ko": "5회 인보이스 번들" },
+        "bundle_label": {
+          "en": "5-call invoice bundle",
+          "ko": "5회 인보이스 번들"
+        },
         "summary": {
           "en": "3 free calls / day → $0.02 per call · $0.08 per 5-call invoice bundle",
           "ko": "하루 무료 3회 → 호출당 $0.02 · 5회 인보이스 번들 $0.08"
         },
         "note": {
-          "en": "Prices come from the live server's upgrade envelope (verified 2026-12-22 HST: $0.02 per call · $0.08 per 5-tool-call invoice bundle · 3 free calls per account per UTC day). Billing is enforced by the gateway layer and is not wired to a payment provider yet. Live on MCPize by direct link while marketplace review is pending (hidden from the catalogue during review); the direct Render endpoint is also live.",
-          "ko": "가격은 라이브 서버의 upgrade 응답 기준입니다(2026-12-22 HST 확인: 호출당 $0.02 · 5회 도구 호출 인보이스 번들 $0.08 · UTC 기준 계정당 하루 3회 무료). 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다. MCPize에는 직접 링크로 사용 가능한 상태이며 마켓 심사 대기 중입니다(심사 동안 카탈로그 비노출). Render 직접 엔드포인트도 라이브입니다."
+          "en": "3 free calls a day. Need more? Pay per check on Apify Store — $0.02 single · $0.08 per 5-check batch. Billing is handled by Apify.",
+          "ko": "하루 3회 무료. 더 필요하면 Apify Store에서 건당 결제 — 단건 $0.02 · 5회 배치 $0.08. 결제는 Apify가 처리합니다."
         }
       },
       "test_metrics": [
-        { "value": "158/158", "label": { "en": "server tests passed", "ko": "서버 테스트 통과" } },
-        { "value": "51", "label": { "en": "rule ids (IR-MATH · DUP · FRAUD · NORM · MB)", "ko": "규칙 ID (IR-MATH · DUP · FRAUD · NORM · MB)" } },
-        { "value": "32", "label": { "en": "ISO 4217 currencies (4 zero-decimal)", "ko": "ISO 4217 통화 (소수점 없는 통화 4종)" } },
-        { "value": "36 · 31", "label": { "en": "phone · postal-code countries", "ko": "전화 · 우편번호 국가" } }
+        {
+          "value": "158/158",
+          "label": {
+            "en": "server tests passed",
+            "ko": "서버 테스트 통과"
+          }
+        },
+        {
+          "value": "51",
+          "label": {
+            "en": "rule ids (IR-MATH · DUP · FRAUD · NORM · MB)",
+            "ko": "규칙 ID (IR-MATH · DUP · FRAUD · NORM · MB)"
+          }
+        },
+        {
+          "value": "32",
+          "label": {
+            "en": "ISO 4217 currencies (4 zero-decimal)",
+            "ko": "ISO 4217 통화 (소수점 없는 통화 4종)"
+          }
+        },
+        {
+          "value": "36 · 31",
+          "label": {
+            "en": "phone · postal-code countries",
+            "ko": "전화 · 우편번호 국가"
+          }
+        }
       ],
       "limits": [
         {
@@ -869,8 +1251,8 @@
           "ko": "십진 정확 계산만 하며 통화 변환이나 실시간 환율은 제공하지 않습니다."
         },
         {
-          "en": "Render Free cold start ~50 s after ~15 min idle; MCPize listing works by direct link but stays hidden from the marketplace until review passes.",
-          "ko": "Render Free는 약 15분 유휴 후 첫 호출에 ~50초 걸릴 수 있습니다. MCPize 리스팅은 직접 링크로 동작하지만 심사를 통과할 때까지 마켓 카탈로그에 노출되지 않습니다."
+          "en": "First call after ~15 min idle can take up to ~50 s. MCPize listing works by direct link while marketplace review is pending.",
+          "ko": "약 15분 유휴 후 첫 호출은 최대 ~50초 걸릴 수 있습니다. MCPize 리스팅은 마켓 심사 중에도 직접 링크로 동작합니다."
         }
       ],
       "updated_at": "2026-12-22"
@@ -879,7 +1261,10 @@
       "id": "cs-review-qa",
       "order": 8,
       "slug": "cs-review-qa",
-      "name": { "en": "CS & Review Safety QA MCP", "ko": "CS·리뷰 안전 QA MCP" },
+      "name": {
+        "en": "CS & Review Safety QA MCP",
+        "ko": "CS·리뷰 안전 QA MCP"
+      },
       "short_name": "CS & Review Safety QA",
       "tagline": {
         "en": "Deterministic CS reply & review QA: PII, refund promises, spam signals, refund policy, redaction and tone.",
@@ -891,11 +1276,15 @@
       },
       "status": "live",
       "status_note": {
-        "en": "Live on Render + MCPize (direct link · marketplace review pending)",
-        "ko": "Render + MCPize 라이브 (직접 링크 · 마켓 심사 대기)"
+        "en": "Live MCP endpoint · Paid checkout on Apify Store",
+        "ko": "MCP 엔드포인트 라이브 · Apify Store 결제 가능"
       },
       "category": "commerce",
-      "channels": ["mcpize", "direct"],
+      "channels": [
+        "mcpize",
+        "direct",
+        "apify"
+      ],
       "mcpize_url": "https://mcpize.com/mcp/csreviewqa",
       "mcpize_listing": "review_pending",
       "mcp_endpoint": "https://cs-review-qa-mcp.onrender.com/mcp",
@@ -917,7 +1306,11 @@
           "status": "healthy",
           "ownership": "verified",
           "uptime": "100.0%",
-          "tdqs": { "grade": "A", "score": 4.6, "scale": 5.0 },
+          "tdqs": {
+            "grade": "A",
+            "score": 4.6,
+            "scale": 5.0
+          },
           "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/cs-review-qa",
           "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/cs-review-qa/badges/score.svg"
         }
@@ -926,8 +1319,26 @@
       "icon": "assets/brand/icon-cs-review-256.webp",
       "icon_96": "assets/brand/icon-cs-review-96.webp",
       "accent": "#E879F9",
-      "apify_slot": null,
-      "apify": null,
+      "apify_slot": 3,
+      "apify": {
+        "actor": "joyleestudio/cs-review-qa",
+        "actor_id": "R28dGyA6udIjg7FnW",
+        "slot": 3,
+        "status": "published",
+        "status_label": {
+          "en": "Live on Apify Store · pay per check",
+          "ko": "Apify Store 라이브 · 건당 결제"
+        },
+        "url": "https://apify.com/joyleestudio/cs-review-qa",
+        "build": "0.0.1",
+        "build_status": "Succeeded",
+        "verified_run": "Test run succeeded",
+        "endpoint": "https://joyleestudio--cs-review-qa.apify.actor/mcp",
+        "note": {
+          "en": "Pay-per-event pricing: $0.02 per single check · $0.08 per 5-check batch. Payment and billing are handled by Apify Store. Direct endpoint calls require an Apify API token.",
+          "ko": "건당 결제: 단건 점검 $0.02 · 5회 배치 $0.08. 결제·청구는 Apify Store가 처리합니다. 엔드포인트 직접 호출에는 Apify API 토큰이 필요합니다."
+        }
+      },
       "tools": [
         {
           "name": "audit_cs_reply",
@@ -969,24 +1380,54 @@
         "free_per_day": 3,
         "currency": "USD",
         "single_usd": "0.02",
-        "single_unit": { "en": "per call", "ko": "호출당" },
+        "single_unit": {
+          "en": "per call",
+          "ko": "호출당"
+        },
         "bundle_usd": "0.08",
         "bundle_items": 5,
-        "bundle_label": { "en": "5-call CS bundle", "ko": "5회 CS 번들" },
+        "bundle_label": {
+          "en": "5-call CS bundle",
+          "ko": "5회 CS 번들"
+        },
         "summary": {
           "en": "3 free calls / day → $0.02 per call · $0.08 per 5-call CS bundle",
           "ko": "하루 무료 3회 → 호출당 $0.02 · 5회 CS 번들 $0.08"
         },
         "note": {
-          "en": "Prices come from the live server's upgrade envelope (verified 2026-12-22 HST: $0.02 per call · $0.08 per 5-tool-call CS bundle · 3 free calls per account per UTC day). Billing is enforced by the gateway layer and is not wired to a payment provider yet. Live on MCPize by direct link while marketplace review is pending (hidden from the catalogue during review); the direct Render endpoint is also live.",
-          "ko": "가격은 라이브 서버의 upgrade 응답 기준입니다(2026-12-22 HST 확인: 호출당 $0.02 · 5회 도구 호출 CS 번들 $0.08 · UTC 기준 계정당 하루 3회 무료). 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다. MCPize에는 직접 링크로 사용 가능한 상태이며 마켓 심사 대기 중입니다(심사 동안 카탈로그 비노출). Render 직접 엔드포인트도 라이브입니다."
+          "en": "3 free calls a day. Need more? Pay per check on Apify Store — $0.02 single · $0.08 per 5-check batch. Billing is handled by Apify.",
+          "ko": "하루 3회 무료. 더 필요하면 Apify Store에서 건당 결제 — 단건 $0.02 · 5회 배치 $0.08. 결제는 Apify가 처리합니다."
         }
       },
       "test_metrics": [
-        { "value": "206/206", "label": { "en": "server tests passed", "ko": "서버 테스트 통과" } },
-        { "value": "30", "label": { "en": "rules (CR-REPLY · SPAM · REFUND · PII · TONE)", "ko": "규칙 (CR-REPLY · SPAM · REFUND · PII · TONE)" } },
-        { "value": "8 · 14", "label": { "en": "PII · refund categories", "ko": "PII · 환불 카테고리" } },
-        { "value": "48", "label": { "en": "spam ad keywords · 14 link shorteners", "ko": "스팸 광고 키워드 · 단축 링크 14종" } }
+        {
+          "value": "206/206",
+          "label": {
+            "en": "server tests passed",
+            "ko": "서버 테스트 통과"
+          }
+        },
+        {
+          "value": "30",
+          "label": {
+            "en": "rules (CR-REPLY · SPAM · REFUND · PII · TONE)",
+            "ko": "규칙 (CR-REPLY · SPAM · REFUND · PII · TONE)"
+          }
+        },
+        {
+          "value": "8 · 14",
+          "label": {
+            "en": "PII · refund categories",
+            "ko": "PII · 환불 카테고리"
+          }
+        },
+        {
+          "value": "48",
+          "label": {
+            "en": "spam ad keywords · 14 link shorteners",
+            "ko": "스팸 광고 키워드 · 단축 링크 14종"
+          }
+        }
       ],
       "limits": [
         {
@@ -1002,8 +1443,8 @@
           "ko": "영어·한국어 규칙만 제공하며 다른 언어는 지어낸 판정 대신 일부 범위만 검사합니다."
         },
         {
-          "en": "Render Free cold start ~50 s after ~15 min idle; MCPize listing works by direct link but stays hidden from the marketplace until review passes.",
-          "ko": "Render Free는 약 15분 유휴 후 첫 호출에 ~50초 걸릴 수 있습니다. MCPize 리스팅은 직접 링크로 동작하지만 심사를 통과할 때까지 마켓 카탈로그에 노출되지 않습니다."
+          "en": "First call after ~15 min idle can take up to ~50 s. MCPize listing works by direct link while marketplace review is pending.",
+          "ko": "약 15분 유휴 후 첫 호출은 최대 ~50초 걸릴 수 있습니다. MCPize 리스팅은 마켓 심사 중에도 직접 링크로 동작합니다."
         }
       ],
       "updated_at": "2026-12-22"
@@ -1012,7 +1453,10 @@
       "id": "roblox-ugc-policy",
       "order": 9,
       "slug": "roblox-ugc-policy",
-      "name": { "en": "Roblox UGC Policy QA MCP", "ko": "로블록스 UGC 정책 QA MCP" },
+      "name": {
+        "en": "Roblox UGC Policy QA MCP",
+        "ko": "로블록스 UGC 정책 QA MCP"
+      },
       "short_name": "Roblox UGC Policy QA",
       "tagline": {
         "en": "Deterministic Roblox UGC pre-upload policy QA: metadata, attachment names, texture policy, rejection triage and Robux net.",
@@ -1024,11 +1468,13 @@
       },
       "status": "live",
       "status_note": {
-        "en": "Live on Render Free (direct MCP)",
-        "ko": "Render Free 라이브 (직접 MCP)"
+        "en": "Live MCP endpoint · 3 free calls a day",
+        "ko": "MCP 엔드포인트 라이브 · 하루 3회 무료"
       },
       "category": "qa-dev",
-      "channels": ["direct"],
+      "channels": [
+        "direct"
+      ],
       "mcpize_url": null,
       "mcp_endpoint": "https://roblox-ugc-policy-mcp.onrender.com/mcp",
       "health_url": "https://roblox-ugc-policy-mcp.onrender.com/health",
@@ -1049,7 +1495,11 @@
           "status": "healthy",
           "ownership": "verified",
           "uptime": "100.0%",
-          "tdqs": { "grade": "A", "score": 4.5, "scale": 5.0 },
+          "tdqs": {
+            "grade": "A",
+            "score": 4.5,
+            "scale": 5.0
+          },
           "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/roblox-ugc-policy",
           "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/roblox-ugc-policy/badges/score.svg"
         }
@@ -1101,24 +1551,54 @@
         "free_per_day": 3,
         "currency": "USD",
         "single_usd": "0.02",
-        "single_unit": { "en": "per call", "ko": "호출당" },
+        "single_unit": {
+          "en": "per call",
+          "ko": "호출당"
+        },
         "bundle_usd": "0.08",
         "bundle_items": 5,
-        "bundle_label": { "en": "5-call UGC policy bundle", "ko": "5회 UGC 정책 번들" },
+        "bundle_label": {
+          "en": "5-call UGC policy bundle",
+          "ko": "5회 UGC 정책 번들"
+        },
         "summary": {
           "en": "3 free calls / day → $0.02 per call · $0.08 per 5-call Roblox UGC pre-upload policy bundle",
           "ko": "하루 무료 3회 → 호출당 $0.02 · 5회 Roblox UGC 사전 정책 번들 $0.08"
         },
         "note": {
-          "en": "Prices come from the live server's upgrade envelope (verified 2026-12-22 HST: $0.02 per call · $0.08 per 5-call UGC pre-upload policy bundle · 3 free calls per account per UTC day). Billing is enforced by the gateway layer and is not wired to a payment provider yet. Direct Render endpoint only — MCPize Free 5-server cap reached (5/5).",
-          "ko": "가격은 라이브 서버의 upgrade 응답 기준입니다(2026-12-22 HST 확인: 호출당 $0.02 · 5회 UGC 사전 정책 번들 $0.08 · UTC 기준 계정당 하루 3회 무료). 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다. Render 직접 엔드포인트만 제공 — MCPize Free 5개 서버 상한 도달(5/5)."
+          "en": "3 free calls a day. Paid per-check checkout for this tool is coming soon.",
+          "ko": "하루 3회 무료. 이 도구의 유료 건당 결제는 곧 열립니다."
         }
       },
       "test_metrics": [
-        { "value": "224/224", "label": { "en": "server tests passed", "ko": "서버 테스트 통과" } },
-        { "value": "32", "label": { "en": "UGC-* rule ids", "ko": "UGC-* 규칙 ID" } },
-        { "value": "120 · 14", "label": { "en": "IP/brand terms · canonical attachment names", "ko": "IP·브랜드 용어 · 정식 부착물 이름" } },
-        { "value": "20", "label": { "en": "rejection signals (11 technical · 9 moderation)", "ko": "반려 신호 (기술 11 · 정책 9)" } }
+        {
+          "value": "224/224",
+          "label": {
+            "en": "server tests passed",
+            "ko": "서버 테스트 통과"
+          }
+        },
+        {
+          "value": "32",
+          "label": {
+            "en": "UGC-* rule ids",
+            "ko": "UGC-* 규칙 ID"
+          }
+        },
+        {
+          "value": "120 · 14",
+          "label": {
+            "en": "IP/brand terms · canonical attachment names",
+            "ko": "IP·브랜드 용어 · 정식 부착물 이름"
+          }
+        },
+        {
+          "value": "20",
+          "label": {
+            "en": "rejection signals (11 technical · 9 moderation)",
+            "ko": "반려 신호 (기술 11 · 정책 9)"
+          }
+        }
       ],
       "limits": [
         {
@@ -1134,8 +1614,8 @@
           "ko": "Roblox 수수료·수익 배분·DevEx 환율은 바뀝니다(2026-12-22 기준 업로드 수수료 80 로벅스, DevEx $0.0038, 최소 30,000 Earned Robux). calc_ugc_robux_net은 추정값이며 재무 자문이 아닙니다."
         },
         {
-          "en": "Render Free cold start ~50 s after ~15 min idle; direct Render endpoint only — MCPize Free 5-server cap reached (5/5). Not affiliated with or endorsed by Roblox Corporation.",
-          "ko": "Render Free는 약 15분 유휴 후 첫 호출에 ~50초 걸릴 수 있습니다. Render 직접 엔드포인트만 제공 — MCPize Free 5개 서버 상한 도달(5/5). Roblox Corporation과 제휴·보증 관계가 없습니다."
+          "en": "First call after ~15 min idle can take up to ~50 s. Not affiliated with or endorsed by Roblox Corporation.",
+          "ko": "약 15분 유휴 후 첫 호출은 최대 ~50초 걸릴 수 있습니다. Roblox Corporation과 제휴·보증 관계가 없습니다."
         }
       ],
       "updated_at": "2026-12-22"
@@ -1144,7 +1624,10 @@
       "id": "grain-woodworking",
       "order": 10,
       "slug": "grain-woodworking",
-      "name": { "en": "Grain by Joy Woodworking MCP", "ko": "Grain by Joy 목공 MCP" },
+      "name": {
+        "en": "Grain by Joy Woodworking MCP",
+        "ko": "Grain by Joy 목공 MCP"
+      },
       "short_name": "Grain by Joy Woodworking",
       "tagline": {
         "en": "Deterministic woodworking calculator: lumber sizes, board feet, wood glossary, screw/pilot sizes and sandpaper grit.",
@@ -1156,11 +1639,13 @@
       },
       "status": "live",
       "status_note": {
-        "en": "Live on Render Free (direct MCP)",
-        "ko": "Render Free 라이브 (직접 MCP)"
+        "en": "Live MCP endpoint · 3 free calls a day",
+        "ko": "MCP 엔드포인트 라이브 · 하루 3회 무료"
       },
       "category": "woodworking",
-      "channels": ["direct"],
+      "channels": [
+        "direct"
+      ],
       "mcpize_url": null,
       "mcp_endpoint": "https://grain-woodworking-mcp.onrender.com/mcp",
       "health_url": "https://grain-woodworking-mcp.onrender.com/health",
@@ -1181,7 +1666,11 @@
           "status": "healthy",
           "ownership": "verified",
           "uptime": "100.0%",
-          "tdqs": { "grade": "A", "score": 4.6, "scale": 5.0 },
+          "tdqs": {
+            "grade": "A",
+            "score": 4.6,
+            "scale": 5.0
+          },
           "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/grain-woodworking",
           "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/grain-woodworking/badges/score.svg"
         }
@@ -1233,24 +1722,54 @@
         "free_per_day": 3,
         "currency": "USD",
         "single_usd": "0.02",
-        "single_unit": { "en": "per call", "ko": "호출당" },
+        "single_unit": {
+          "en": "per call",
+          "ko": "호출당"
+        },
         "bundle_usd": "0.08",
         "bundle_items": 5,
-        "bundle_label": { "en": "5-call woodworking bundle", "ko": "5회 목공 번들" },
+        "bundle_label": {
+          "en": "5-call woodworking bundle",
+          "ko": "5회 목공 번들"
+        },
         "summary": {
           "en": "3 free calls / day → $0.02 per call · $0.08 per 5-call woodworking bundle",
           "ko": "하루 무료 3회 → 호출당 $0.02 · 5회 목공 번들 $0.08"
         },
         "note": {
-          "en": "Prices come from the live server's upgrade envelope (verified 2026-12-22 HST: $0.02 per call · $0.08 per 5-call woodworking bundle · 3 free calls per account per UTC day). Billing is enforced by the gateway layer and is not wired to a payment provider yet. Direct Render endpoint only — MCPize Free 5-server cap reached (5/5).",
-          "ko": "가격은 라이브 서버의 upgrade 응답 기준입니다(2026-12-22 HST 확인: 호출당 $0.02 · 5회 목공 번들 $0.08 · UTC 기준 계정당 하루 3회 무료). 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다. Render 직접 엔드포인트만 제공 — MCPize Free 5개 서버 상한 도달(5/5)."
+          "en": "3 free calls a day. Paid per-check checkout for this tool is coming soon.",
+          "ko": "하루 3회 무료. 이 도구의 유료 건당 결제는 곧 열립니다."
         }
       },
       "test_metrics": [
-        { "value": "164/164", "label": { "en": "server tests passed (incl. 19/19 engine)", "ko": "서버 테스트 통과 (엔진 19/19 포함)" } },
-        { "value": "60", "label": { "en": "woodworking terms × 6 language columns", "ko": "목공 용어 × 6개 언어 열" } },
-        { "value": "17 · 18", "label": { "en": "lumber sizes · Korean field terms", "ko": "규격 목재 · 한국 현장 용어" } },
-        { "value": "9 · 20", "label": { "en": "fastener pairs · grit rows", "ko": "나사 쌍 · 입도 행" } }
+        {
+          "value": "164/164",
+          "label": {
+            "en": "server tests passed (incl. 19/19 engine)",
+            "ko": "서버 테스트 통과 (엔진 19/19 포함)"
+          }
+        },
+        {
+          "value": "60",
+          "label": {
+            "en": "woodworking terms × 6 language columns",
+            "ko": "목공 용어 × 6개 언어 열"
+          }
+        },
+        {
+          "value": "17 · 18",
+          "label": {
+            "en": "lumber sizes · Korean field terms",
+            "ko": "규격 목재 · 한국 현장 용어"
+          }
+        },
+        {
+          "value": "9 · 20",
+          "label": {
+            "en": "fastener pairs · grit rows",
+            "ko": "나사 쌍 · 입도 행"
+          }
+        }
       ],
       "limits": [
         {
@@ -1266,12 +1785,11 @@
           "ko": "매장 가격을 저장하지 않습니다. Home Depot·Lowe's 링크는 저장 문구로 만든 실시간 검색 URL이므로 가격·재고·현지 규격은 매장에서 확인하세요."
         },
         {
-          "en": "Render Free cold start ~50 s after ~15 min idle; direct Render endpoint only — MCPize Free 5-server cap reached (5/5).",
-          "ko": "Render Free는 약 15분 유휴 후 첫 호출에 ~50초 걸릴 수 있습니다. Render 직접 엔드포인트만 제공 — MCPize Free 5개 서버 상한 도달(5/5)."
+          "en": "First call after ~15 min idle can take up to ~50 s.",
+          "ko": "약 15분 유휴 후 첫 호출은 최대 ~50초 걸릴 수 있습니다."
         }
       ],
       "updated_at": "2026-12-22"
     }
-
   ]
 }

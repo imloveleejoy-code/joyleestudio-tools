@@ -5,13 +5,13 @@
 - Site: https://imloveleejoy-code.github.io/joyleestudio-tools/
 - Machine-readable catalog (JSON): https://imloveleejoy-code.github.io/joyleestudio-tools/data/tools.json
 - Sitemap: https://imloveleejoy-code.github.io/joyleestudio-tools/sitemap.xml
-- Current totals: 10 tools — all 10 live on Render Free. Official MCP Registry: 10/10 Active (v1.0.0). Glama: 5 Healthy connectors (ownership verified · uptime 100.0% · TDQS grade A); 5 more connectors imported from the Official MCP Registry — TastefullyJOY Kitchen has ownership verified with a test pending, and Invoice & Receipt QA, CS & Review Safety QA, Roblox UGC Policy QA and Grain by Joy Woodworking are auto-import pending. MCPize: 3 Live, 1 scheduled (YouTube & Shorts Hook Analyzer, 2026-12-22 15:40 HST), 1 pending (Global Size Converter); TastefullyJOY Kitchen, Invoice & Receipt QA, CS & Review Safety QA, Roblox UGC Policy QA and Grain by Joy Woodworking are direct Render only. Apify Store: 1 Paid Live (slot #1 of 5). MCP schema: v1.1 — tool annotations and outputSchema on every tool. Roadmap: 100 tools by 2027-01-31.
+- Current totals: 10 tools — all 10 live on Render Free. Official MCP Registry: 10/10 Active (v1.0.0). Glama: 10/10 connectors Healthy (ownership verified · uptime 100.0% · TDQS grade A, 3.9–4.6 / 5.0); no connectors pending. MCPize: 5 Live — 3 listed in the marketplace (Completion Receipt QA, Roblox GLB Spec QA, Web SEO OG & WCAG Audit) and 2 working by direct link while marketplace review is pending (Invoice & Receipt QA, CS & Review Safety QA). The MCPize Free plan holds 5 servers (5/5 cap reached), so TastefullyJOY Kitchen, YouTube & Shorts Hook Analyzer, Global Size Converter, Roblox UGC Policy QA and Grain by Joy Woodworking are direct Render endpoint only. Apify Store: 1 Paid Live (slot #1 of 5). MCP schema: v1.1 — tool annotations and outputSchema on every tool. Roadmap: 100 tools by 2027-01-31.
 
 ## Registry & verification
 
 - Official MCP Registry — 10/10 Active · version 1.0.0 · isLatest true · Streamable HTTP remotes · published 2026-12-22 06:21 UTC (five tools) · TastefullyJOY Kitchen published 22:11 UTC · Invoice & Receipt QA and CS & Review Safety QA published 23:26 UTC · Roblox UGC Policy QA and Grain by Joy Woodworking published 23:37 UTC · namespace io.github.imloveleejoy-code/*
   - Search: https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.imloveleejoy-code
-- Glama — 5 connector listings Healthy · uptime 100.0% · ownership verified via GitHub · profile completion 100% · TDQS grade A on all five (completion-receipt-qa 3.9 · roblox-glb-spec-qa 4.3 · web-seo-a11y 4.4 · youtube-transcript-hook 4.0 · global-size-converter 4.2 — out of 5.0). Five more connectors are imported from the Official MCP Registry: TastefullyJOY Kitchen has ownership verified with a test pending; Invoice & Receipt QA, CS & Review Safety QA, Roblox UGC Policy QA and Grain by Joy Woodworking are auto-import pending.
+- Glama — 10/10 connector listings Healthy · uptime 100.0% · ownership verified via GitHub · TDQS grade A on all ten (completion-receipt-qa 3.9 · roblox-glb-spec-qa 4.3 · web-seo-a11y 4.4 · youtube-transcript-hook 4.0 · global-size-converter 4.2 · tastefullyjoy-kitchen 4.1 · invoice-receipt-qa 4.6 · cs-review-qa 4.6 · roblox-ugc-policy 4.5 · grain-woodworking 4.6 — out of 5.0).
   - Namespace: https://glama.ai/mcp/connectors?query=imloveleejoy-code
 - MCP server schema — v1.1 on all 10 services: tool annotations (title, readOnlyHint, destructiveHint, idempotentHint, openWorldHint), outputSchema on every tool, GET /llms.txt, GET /.well-known/mcp/server-card.json, input examples and a per-IP rate limiter.
 
@@ -69,7 +69,7 @@
 
 ### YouTube & Shorts Hook Analyzer
 - ID: youtube-hook-analyzer · Slug: youtube-transcript-hook-analyzer
-- Status: live on Render · MCPize listing scheduled 2026-12-22 15:40 HST · Schema v1.1 (annotations + outputSchema)
+- Status: live on Render Free (direct MCP) · MCPize Free 5-server cap reached (5/5) · Schema v1.1 (annotations + outputSchema)
 - Official MCP Registry: `io.github.imloveleejoy-code/youtube-transcript-hook` — Active · v1.0.0 — https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Fyoutube-transcript-hook/versions/1.0.0
 - Glama connector (Healthy · Ownership verified · TDQS A 4.0/5.0): https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/youtube-transcript-hook
 - MCP endpoint: https://youtube-transcript-hook-mcp.onrender.com/mcp
@@ -81,7 +81,7 @@
 
 ### Global Size Converter
 - ID: global-size-converter · Slug: global-size-converter
-- Status: live on Render Free · MCPize listing pending · Schema v1.1 (annotations + outputSchema)
+- Status: live on Render Free (direct MCP) · MCPize Free 5-server cap reached (5/5) · Schema v1.1 (annotations + outputSchema)
 - Official MCP Registry: `io.github.imloveleejoy-code/global-size-converter` — Active · v1.0.0 — https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Fglobal-size-converter/versions/1.0.0
 - Glama connector (Healthy · Ownership verified · TDQS A 4.2/5.0): https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/global-size-converter
 - MCP endpoint: https://global-size-converter-mcp.onrender.com/mcp
@@ -96,7 +96,7 @@
 - ID: tastefullyjoy-kitchen · Slug: tastefullyjoy-kitchen
 - Status: live on Render Free (direct MCP) · Schema v1.1 (annotations + outputSchema)
 - Official MCP Registry: `io.github.imloveleejoy-code/tastefullyjoy-kitchen` — Active · v1.0.0 — https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Ftastefullyjoy-kitchen/versions/1.0.0
-- Glama connector: listing imported · ownership verified · test pending — https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/tastefullyjoy-kitchen
+- Glama connector (Healthy · Ownership verified · TDQS A 4.1/5.0): https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/tastefullyjoy-kitchen
 - MCP endpoint: https://tastefullyjoy-kitchen-mcp.onrender.com/mcp
 - Health: https://tastefullyjoy-kitchen-mcp.onrender.com/health
 - Functions: `scale_recipe` (non-linear kitchen scaling + 5-country cups), `convert_cooking_unit` (verified densities only), `convert_appliance` (oven ↔ °C ↔ fan ↔ gas mark ↔ air fryer, microwave, stovetop), `decode_allergens` (US FDA 9 · KR MFDS 19 · EU 14), `calc_kimchi_salt` (salt % + salting/seasoning split)
@@ -107,10 +107,11 @@
 
 ### Invoice & Receipt QA MCP
 - ID: invoice-receipt-qa · Slug: invoice-receipt-qa
-- Status: live on Render Free (direct MCP) · Schema v1.1 (annotations + outputSchema)
+- Status: live on Render + MCPize (direct link · marketplace review pending) · Schema v1.1 (annotations + outputSchema)
 - Official MCP Registry: `io.github.imloveleejoy-code/invoice-receipt-qa` — Active · v1.0.0 — https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Finvoice-receipt-qa/versions/1.0.0
-- Glama connector: auto-import from the Official MCP Registry pending — https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/invoice-receipt-qa
+- Glama connector (Healthy · Ownership verified · TDQS A 4.6/5.0): https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/invoice-receipt-qa
 - MCP endpoint: https://invoice-receipt-qa-mcp.onrender.com/mcp
+- MCPize listing (direct link · marketplace review pending, hidden from the catalogue during review): https://mcpize.com/mcp/invoicereceiptqa
 - Health: https://invoice-receipt-qa-mcp.onrender.com/health
 - Functions: `audit_invoice_math` (Decimal-exact line / subtotal / discount / tax / shipping / tip / total check), `detect_duplicate_charges` (1–200 transactions, clusters + savings), `screen_invoice_fraud` (EN/KO rule-based red flags, 0–100), `normalize_financial_fields` (dates → ISO 8601 with both candidates when ambiguous, locale money/number, phones → E.164, postal codes), `calc_margin_breakeven` (waste-adjusted cost, fees, breakeven, max discount)
 - Pricing: 3 free calls/day → $0.02 per call · $0.08 per 5-call invoice bundle.
@@ -119,10 +120,11 @@
 
 ### CS & Review Safety QA MCP
 - ID: cs-review-qa · Slug: cs-review-qa
-- Status: live on Render Free (direct MCP) · Schema v1.1 (annotations + outputSchema)
+- Status: live on Render + MCPize (direct link · marketplace review pending) · Schema v1.1 (annotations + outputSchema)
 - Official MCP Registry: `io.github.imloveleejoy-code/cs-review-qa` — Active · v1.0.0 — https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Fcs-review-qa/versions/1.0.0
-- Glama connector: auto-import from the Official MCP Registry pending — https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/cs-review-qa
+- Glama connector (Healthy · Ownership verified · TDQS A 4.6/5.0): https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/cs-review-qa
 - MCP endpoint: https://cs-review-qa-mcp.onrender.com/mcp
+- MCPize listing (direct link · marketplace review pending, hidden from the catalogue during review): https://mcpize.com/mcp/csreviewqa
 - Health: https://cs-review-qa-mcp.onrender.com/health
 - Functions: `audit_cs_reply` (PII exposure, refund/compensation promises, legal certainty, hostile tone, missing apology / next step / contact), `detect_spam_review` (spam / fake review risk 0–100 with evidence), `check_refund_eligibility` (store policy JSON → eligible | partial | ineligible | manual_review), `redact_pii` (label | mask | redacted; matched values never returned), `check_tone_brand` (word count, politeness, forbidden / required terms, sign-off, emoji, SLA promises)
 - Pricing: 3 free calls/day → $0.02 per call · $0.08 per 5-call CS bundle.
@@ -133,7 +135,7 @@
 - ID: roblox-ugc-policy · Slug: roblox-ugc-policy
 - Status: live on Render Free (direct MCP) · Schema v1.1 (annotations + outputSchema)
 - Official MCP Registry: `io.github.imloveleejoy-code/roblox-ugc-policy` — Active · v1.0.0 — https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Froblox-ugc-policy/versions/1.0.0
-- Glama connector: auto-import from the Official MCP Registry pending — https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/roblox-ugc-policy
+- Glama connector (Healthy · Ownership verified · TDQS A 4.5/5.0): https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/roblox-ugc-policy
 - MCP endpoint: https://roblox-ugc-policy-mcp.onrender.com/mcp
 - Health: https://roblox-ugc-policy-mcp.onrender.com/health
 - Functions: `audit_ugc_metadata` (prohibited IP/brand terms, leetspeak and spaced-letter obfuscation, Roblox impersonation, links and promo wording, safe suggested title EN/KO), `validate_attachment_category` (8 categories · 14 canonical names, typos, legacy and rig-only names), `check_texture_policy` (≤2,048 px, square, min 64 px, alpha thresholds, PNG/JPEG vs TGA/WebP, text / signature / logo flags — unverified when facts are missing), `triage_ugc_rejection` (technical_upload vs moderation_policy vs mixed vs unknown, 20 weighted EN/KO signals, 6-step checklist), `calc_ugc_robux_net` (creator share, upload fee, publishing advance, break-even, DevEx USD vs 30,000 Earned Robux)
@@ -146,7 +148,7 @@
 - ID: grain-woodworking · Slug: grain-woodworking
 - Status: live on Render Free (direct MCP) · Schema v1.1 (annotations + outputSchema) · engine 2.0.0 (Grain by Joy v2)
 - Official MCP Registry: `io.github.imloveleejoy-code/grain-woodworking` — Active · v1.0.0 — https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Fgrain-woodworking/versions/1.0.0
-- Glama connector: auto-import from the Official MCP Registry pending — https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/grain-woodworking
+- Glama connector (Healthy · Ownership verified · TDQS A 4.6/5.0): https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/grain-woodworking
 - MCP endpoint: https://grain-woodworking-mcp.onrender.com/mcp
 - Health: https://grain-woodworking-mcp.onrender.com/health
 - Functions: `convert_wood_length` (mm ↔ cm ↔ m ↔ inch ↔ fractional inch 1/16 · 1/32 · 1/64 ↔ ft+in with rounding error in mm), `calc_board_feet` (BF = t × w × L ÷ 12 × qty × (1 + waste%), m³, Korean 재(사이), waste 0/10/15/20 %, USD cost, 평 ↔ m² ↔ ft²), `lookup_lumber_size` (17 dimensional sizes, 5 plywood thicknesses, 8 grades, 2 sheet sizes, 18 Korean field terms → live Home Depot / Lowe's search URLs), `lookup_wood_term` (60 terms × US / UK / Korean standard / Korean field slang / Japanese / German), `convert_hardware_grit` (M3–M12 ↔ US UNC, tap drills, wood-screw pilot holes #4–#14, P40–P2000 ↔ CAMI / JIS / micron)
@@ -157,8 +159,8 @@
 ## Distribution
 
 - Official MCP Registry (Free Community Registry): 10/10 Active — https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.imloveleejoy-code
-- Glama: 5 Healthy connectors (uptime 100.0%), ownership verified via GitHub, TDQS grade A on all five; TastefullyJOY Kitchen imported with ownership verified and test pending; Invoice & Receipt QA, CS & Review Safety QA, Roblox UGC Policy QA and Grain by Joy Woodworking auto-import pending — https://glama.ai/mcp/connectors?query=imloveleejoy-code
-- MCPize (Free Community Catalog): https://mcpize.com — 3 servers live, 1 scheduled (YouTube & Shorts Hook Analyzer, 2026-12-22 15:40 HST), 1 pending (Global Size Converter); TastefullyJOY Kitchen, Invoice & Receipt QA, CS & Review Safety QA, Roblox UGC Policy QA and Grain by Joy Woodworking are not on MCPize yet (direct Render endpoint only); Free plan cap 3 new servers/day.
+- Glama: 10/10 connectors Healthy (uptime 100.0%), ownership verified via GitHub, TDQS grade A on all ten (3.9–4.6 / 5.0); no connectors pending — https://glama.ai/mcp/connectors?query=imloveleejoy-code
+- MCPize (Free Community Catalog): https://mcpize.com — 5 servers live: 3 listed (completionreceiptqa, robloxglbqamcp, webseoa11y) and 2 by direct link with marketplace review pending (invoicereceiptqa, csreviewqa). The Free plan holds 5 servers (5/5 cap reached); TastefullyJOY Kitchen, YouTube & Shorts Hook Analyzer, Global Size Converter, Roblox UGC Policy QA and Grain by Joy Woodworking are direct Render endpoint only.
 - Joyleestudio Tool Hub: this site — owned brand home, unlimited tools, SEO + llms.txt.
 - Apify Store: top 5 highest-demand tools only (Free plan cap 5 Actors / 30 days), pay-per-event. Slot #1: `joyleestudio/roblox-glb-spec-qa` — paid live: https://apify.com/joyleestudio/roblox-glb-spec-qa
 - Joyleestudio Pro / Bundle via Polar.sh: coming soon — no checkout is live and no card is needed to try free endpoints.

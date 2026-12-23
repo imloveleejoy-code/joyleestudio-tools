@@ -12,6 +12,7 @@
   var state = {
     lang: "en",
     filter: "all",
+    query: "",
     tools: [],
     meta: null,
     activeTool: null,
@@ -19,6 +20,24 @@
     compatClient: null,
     lastFocus: null
   };
+
+  /* ---------- Collectible pixel-art icons (32x32 grids rendered at 256px) ---------- */
+  var ARCADE_ICONS = {
+    "completion-receipt-qa": "assets/icons/completion-receipt-qa.png",
+    "roblox-glb-spec-qa": "assets/icons/roblox-glb-spec-qa.png",
+    "web-seo-a11y": "assets/icons/web-seo-a11y.png",
+    "youtube-hook-analyzer": "assets/icons/youtube-hook-analyzer.png",
+    "global-size-converter": "assets/icons/global-size-converter.png",
+    "tastefullyjoy-kitchen": "assets/icons/tastefullyjoy-kitchen.png",
+    "invoice-receipt-qa": "assets/icons/invoice-receipt-qa.png",
+    "cs-review-qa": "assets/icons/cs-review-qa.png",
+    "roblox-ugc-policy": "assets/icons/roblox-ugc-policy.png",
+    "grain-woodworking": "assets/icons/grain-woodworking.png"
+  };
+
+  function arcadeIcon(tool) {
+    return ARCADE_ICONS[tool.id] || tool.icon;
+  }
 
   /* ---------- Static UI strings ---------- */
   var I18N = {
@@ -34,6 +53,18 @@
       "hero.cta1": "Explore the tools",
       "hero.cta2": "See pricing & checkout",
       "hero.terminal_caption": "Real response from the live Web SEO & WCAG server · deterministic, no LLM",
+      "hero.crew_eyebrow": "THE PIXEL CREW",
+      "hero.crew_title": "Meet the crew",
+      "hero.crew_sub": "10 collectible pixel helpers — one for every job. 3 free calls a day, no signup or card.",
+      "hero.crew_note": "Tap any helper — or any card below — to peek inside and copy its setup.",
+      "search.placeholder": "Search MCP tools...",
+      "search.aria": "Search MCP tools",
+      "search.clear": "Clear search",
+      "search.hint_short": "to filter",
+      "search.empty_title": "No pixel helper matched that search",
+      "search.empty_body": "Try a shorter word, or reset the filters and browse all 10 tools.",
+      "search.reset": "Reset filters",
+      "card.free_tag": "FREE 3/DAY",
       "stats.registry.name": "Official MCP Registry",
       "stats.registry.value": "10/10 Active",
       "stats.glama.name": "Glama",
@@ -51,6 +82,7 @@
       "filter.all": "All",
       "filter.mcpize": "MCPize",
       "filter.apify": "Apify Store",
+      "filter.direct": "Direct MCP",
       "cat.qa-dev": "QA & Dev",
       "cat.creator": "Creator",
       "cat.commerce": "Commerce",
@@ -220,6 +252,18 @@
       "hero.cta1": "도구 둘러보기",
       "hero.cta2": "요금·결제 보기",
       "hero.terminal_caption": "라이브 Web SEO·WCAG 서버의 실제 응답 · 결정론적, LLM 없음",
+      "hero.crew_eyebrow": "픽셀 크루",
+      "hero.crew_title": "픽셀 헬퍼 구경하기",
+      "hero.crew_sub": "일마다 하나씩, 수집하고 싶은 픽셀 헬퍼 10종. 하루 3회 무료, 가입·카드 없이 써요.",
+      "hero.crew_note": "헬퍼를 누르거나 아래 카드를 열면 연결 설정을 바로 복사할 수 있어요.",
+      "search.placeholder": "MCP 도구 검색...",
+      "search.aria": "MCP 도구 검색",
+      "search.clear": "검색어 지우기",
+      "search.hint_short": "검색",
+      "search.empty_title": "일치하는 픽셀 헬퍼가 없어요",
+      "search.empty_body": "더 짧은 검색어를 쓰거나 필터를 초기화해 도구 10개를 모두 둘러보세요.",
+      "search.reset": "필터 초기화",
+      "card.free_tag": "무료 3/일",
       "stats.registry.name": "공식 MCP Registry",
       "stats.registry.value": "10/10 활성",
       "stats.glama.name": "Glama",
@@ -237,6 +281,7 @@
       "filter.all": "전체",
       "filter.mcpize": "MCPize",
       "filter.apify": "Apify Store",
+      "filter.direct": "직접 MCP",
       "cat.qa-dev": "QA & 개발",
       "cat.creator": "크리에이터",
       "cat.commerce": "커머스",
@@ -433,6 +478,10 @@
     els.grid = $("#tool-grid");
     els.tabs = $("#filter-tabs");
     els.result = $("#filter-result");
+    els.searchInput = $("#tool-search");
+    els.searchClear = $("#search-clear");
+    els.commandBar = $("#command-bar");
+    els.crewGrid = $("#crew-grid");
     els.pricingTbody = $("#pricing-tbody");
     els.drawerRoot = $("#drawer-root");
     els.drawer = $("#drawer");
@@ -529,6 +578,11 @@
       var val = t(key);
       if (val && val !== key) el.setAttribute("aria-label", val);
     });
+    $$("[data-i18n-placeholder]").forEach(function (el) {
+      var key = el.getAttribute("data-i18n-placeholder");
+      var val = t(key);
+      if (val && val !== key) el.setAttribute("placeholder", val);
+    });
     // document title + description follow the toggle
     document.title = t("doc.title");
     var desc = document.querySelector('meta[name="description"]');
@@ -552,14 +606,36 @@
       commerce: function (x) { return x.category === "commerce"; },
       kitchen: function (x) { return x.category === "kitchen"; },
       woodworking: function (x) { return x.category === "woodworking"; },
-      apify: function (x) { return !!(x.apify && x.apify.url); }
+      apify: function (x) { return !!(x.apify && x.apify.url); },
+      direct: function (x) { return (x.channels || []).indexOf("direct") !== -1; }
     };
+  }
+
+  function matchesQuery(tool, q) {
+    if (!q) return true;
+    var hay = [
+      tool.id,
+      tool.slug || "",
+      loc(tool.name),
+      tool.short_name || "",
+      loc(tool.tagline),
+      loc(tool.description),
+      categoryLabel(tool),
+      (tool.tools || []).map(function (fn) { return fn.name + " " + loc(fn.desc); }).join(" "),
+      (tool.channels || []).join(" "),
+      (tool.accent || "")
+    ].join(" ").toLowerCase();
+    var terms = String(q).toLowerCase().trim().split(/\s+/).filter(Boolean);
+    return terms.every(function (term) { return hay.indexOf(term) !== -1; });
   }
 
   function visibleTools() {
     var preds = filterPredicates();
     var pred = preds[state.filter] || preds.all;
-    return state.tools.filter(pred);
+    var q = (state.query || "").trim();
+    return state.tools.filter(function (tool) {
+      return pred(tool) && matchesQuery(tool, q);
+    });
   }
 
   function renderCounts() {
@@ -632,6 +708,17 @@
   function renderCards() {
     if (!els.grid) return;
     var list = visibleTools();
+    if (!list.length) {
+      els.grid.innerHTML =
+        '<div class="empty-state">' +
+          '<img class="empty-icon" src="assets/icons/cs-review-qa.png" width="64" height="64" alt="">' +
+          '<p class="empty-title">' + esc(t("search.empty_title")) + "</p>" +
+          '<p class="empty-body">' + esc(t("search.empty_body")) + "</p>" +
+          '<button type="button" class="btn btn-ghost empty-reset" id="empty-reset">' + esc(t("search.reset")) + "</button>" +
+        "</div>";
+      renderFilterResult();
+      return;
+    }
     var html = list.map(function (tool, idx) {
       var rgb = hexToRgb(tool.accent);
       var fns = (tool.tools || []).slice(0, 3).map(function (fn) {
@@ -643,19 +730,26 @@
       var metric = (tool.test_metrics && tool.test_metrics[0]) || { value: "", label: "" };
       var price = cardPrice(tool);
       var index = toolNumber(tool) + " · " + categoryLabel(tool);
+      var hasApify = !!(tool.apify && tool.apify.url);
+      var priceTag = hasApify
+        ? '<span class="price-tag price-tag-apify">APIFY $' + esc((tool.pricing || {}).single_usd || "0.02") + "</span>"
+        : '<span class="price-tag price-tag-free">' + esc(t("card.free_tag")) + "</span>";
       return (
         '<article class="tool-card" style="--card-accent:' + esc(tool.accent) + ";--card-accent-rgb:" + rgb + ";--i:" + idx + '"' +
           ' tabindex="0" role="button" aria-haspopup="dialog" data-tool-id="' + esc(tool.id) + '"' +
           ' aria-label="' + esc(loc(tool.name)) + " — " + esc(t("card.connect")) + '">' +
           '<header class="card-top">' +
-            '<div class="card-id">' +
-              '<span class="card-icon-wrap"><img class="card-icon" src="' + esc(tool.icon) + '" width="58" height="58" alt="" loading="lazy"></span>' +
-              '<div class="card-id-text">' +
+            '<span class="card-icon-wrap"><img class="card-icon" src="' + esc(arcadeIcon(tool)) + '" width="54" height="54" alt="" loading="lazy"></span>' +
+            '<div class="card-id-text">' +
+              '<div class="card-top-row">' +
                 '<span class="card-index">' + esc(index) + "</span>" +
-                '<h3 class="card-title">' + esc(loc(tool.name)) + "</h3>" +
+                '<div class="card-badges-top">' +
+                  '<span class="status-pill status-' + esc(tool.status) + '"><i aria-hidden="true"></i>' + esc(statusLabel(tool.status)) + "</span>" +
+                  priceTag +
+                "</div>" +
               "</div>" +
+              '<h3 class="card-title">' + esc(loc(tool.name)) + "</h3>" +
             "</div>" +
-            '<span class="status-pill status-' + esc(tool.status) + '"><i aria-hidden="true"></i>' + esc(statusLabel(tool.status)) + "</span>" +
           "</header>" +
           '<p class="card-tagline">' + esc(loc(tool.tagline)) + "</p>" +
           '<div class="card-fns">' + fns + "</div>" +
@@ -674,7 +768,7 @@
           '<footer class="card-foot">' +
             '<div class="card-badges">' + channelBadges(tool) + "</div>" +
             '<div class="card-actions">' +
-              (tool.apify && tool.apify.url
+              (hasApify
                 ? '<a class="card-buy" href="' + esc(tool.apify.url) + '" target="_blank" rel="noopener">' +
                     esc(t("card.pay_apify")) + " ($" + esc((tool.pricing || {}).single_usd || "0.02") + ')' +
                     ' <span aria-hidden="true">\u2197</span></a>'
@@ -688,7 +782,7 @@
       );
     }).join("");
 
-    els.grid.innerHTML = html || '<p class="noscript-note">No tools match this filter yet.</p>';
+    els.grid.innerHTML = html;
     renderFilterResult();
   }
 
@@ -822,7 +916,7 @@
     var tool = state.activeTool;
     if (!tool) return;
 
-    els.drawerIcon.src = tool.icon;
+    els.drawerIcon.src = arcadeIcon(tool);
     els.drawerIcon.alt = "";
     els.drawerKicker.textContent = toolNumber(tool) + " · " + categoryLabel(tool) + " · " + tool.slug;
     els.drawerTitle.textContent = loc(tool.name);
@@ -946,6 +1040,21 @@
   }
 
   /* ---------- Events ---------- */
+  function resetFilters() {
+    state.query = "";
+    state.filter = "all";
+    if (els.searchInput) els.searchInput.value = "";
+    if (els.searchClear) els.searchClear.hidden = true;
+    if (els.tabs) {
+      $$(".filter-tab", els.tabs).forEach(function (b) {
+        var active = b.getAttribute("data-filter") === "all";
+        b.classList.toggle("is-active", active);
+        b.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+    }
+    renderCards();
+  }
+
   function bindEvents() {
     // filters
     els.tabs.addEventListener("click", function (ev) {
@@ -962,8 +1071,63 @@
       renderCards();
     });
 
-    // cards (click + keyboard)
+    // live search (terminal command bar)
+    if (els.searchInput) {
+      els.searchInput.addEventListener("input", function () {
+        state.query = els.searchInput.value;
+        if (els.searchClear) els.searchClear.hidden = !state.query.length;
+        renderCards();
+      });
+    }
+    if (els.searchClear) {
+      els.searchClear.addEventListener("click", function () {
+        state.query = "";
+        if (els.searchInput) {
+          els.searchInput.value = "";
+          els.searchInput.focus();
+        }
+        els.searchClear.hidden = true;
+        renderCards();
+      });
+    }
+    if (els.commandBar) {
+      els.commandBar.addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        var toolsSec = document.getElementById("tools");
+        if (toolsSec) toolsSec.scrollIntoView({ behavior: "smooth", block: "start" });
+        renderCards();
+      });
+    }
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key === "/" || ((ev.metaKey || ev.ctrlKey) && ev.key.toLowerCase() === "k")) {
+        var t = ev.target;
+        var tag = t && t.tagName ? t.tagName.toLowerCase() : "";
+        if (tag === "input" || tag === "textarea" || (t && t.isContentEditable)) return;
+        if (!els.drawerRoot.hidden) return;
+        if (els.searchInput) {
+          ev.preventDefault();
+          els.searchInput.focus();
+          if (typeof els.searchInput.scrollIntoView === "function") {
+            els.searchInput.scrollIntoView({ behavior: "smooth", block: "center" });
+          }
+        }
+      }
+    });
+
+    // pixel crew quick-open
+    if (els.crewGrid) {
+      els.crewGrid.addEventListener("click", function (ev) {
+        var btn = ev.target.closest("[data-crew-tool]");
+        if (btn) openDrawer(btn.getAttribute("data-crew-tool"));
+      });
+    }
+
+    // cards (click + keyboard) + empty-state reset
     els.grid.addEventListener("click", function (ev) {
+      if (ev.target.closest("#empty-reset")) {
+        resetFilters();
+        return;
+      }
       if (ev.target.closest("a")) return;
       var card = ev.target.closest(".tool-card");
       if (card) openDrawer(card.getAttribute("data-tool-id"));

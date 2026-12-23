@@ -1,5 +1,5 @@
 /* ==========================================================================
-   MCPlix Tool Hub — dark-tech storefront
+   MCPLIX Tool Hub — dark-tech storefront
    Zero build step. Pure CSS. No external requests.
    ========================================================================== */
 
@@ -169,16 +169,16 @@ button {
   flex-shrink: 0;
 }
 .brand-mark {
-  width: 34px;
-  height: 34px;
-  border-radius: 10px;
-  box-shadow: 0 0 0 1px var(--border-2), 0 8px 24px -10px rgba(167, 139, 250, 0.55);
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.45));
 }
 .brand-name {
   font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 15.5px;
-  letter-spacing: -0.01em;
+  font-weight: 800;
+  font-size: 17px;
+  letter-spacing: 0.035em;
   color: var(--text);
 }
 .brand-sep {
@@ -1757,16 +1757,17 @@ button {
   gap: 12px;
 }
 .footer-mark {
-  width: 38px;
-  height: 38px;
-  border-radius: 11px;
-  box-shadow: 0 0 0 1px var(--border-2);
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.45));
 }
 .footer-name {
   margin: 0;
   font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 15px;
+  font-weight: 800;
+  font-size: 15.5px;
+  letter-spacing: 0.035em;
   color: var(--text);
 }
 .footer-tag {
@@ -2541,8 +2542,8 @@ button {
     gap: 14px;
   }
   .brand-mark {
-    width: 30px;
-    height: 30px;
+    width: 32px;
+    height: 32px;
   }
   .brand-name {
     font-size: 14.5px;

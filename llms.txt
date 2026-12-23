@@ -51,7 +51,8 @@
 - Apify Actor endpoint (requires Apify API token): https://joyleestudio--roblox-glb-spec-qa.apify.actor/mcp
 - Functions: `validate_roblox_glb` (file_url or base64 → full receipt), `validate_roblox_glb_batch` (1–5 GLBs)
 - Asset types (9): ugc_hat, ugc_hair, ugc_face, ugc_back, ugc_waist, ugc_shoulder, ugc_front, ugc_neck, generic_prop
-- Checks: 4,000-triangle rigid accessory budget (20,000 props), single mesh & material, embedded textures ≤1024, UVs, normals, bounding-box reference sizes, GLB integrity. Draco/meshopt GLBs are rejected as `unsupported_version`.
+- Checks: 4,000-triangle rigid accessory budget (20,000 props), single mesh & material, embedded textures ≤1024×1024 MCPlix optimization target (Roblox official max 2048×2048), UVs, normals, bounding-box reference sizes, GLB integrity. Draco/meshopt GLBs are rejected as `unsupported_version`.
+- Note: the ≤1024×1024 embedded-texture ceiling is MCPlix's optimization target / recommendation, not a Roblox hard limit — Roblox's official maximum texture size is 2048×2048. Textures above 1024 are flagged as needs_fix against the MCPlix target; above 2048 they also exceed Roblox's official maximum.
 - Pricing: 3 free single checks/day → $0.02 per GLB · $0.08 per 5-GLB batch.
 - Verified: 191/191 server checks; ~2.5 ms per 4,000-triangle GLB; 24.5 MB idle RSS.
 - Limits: studio_unverified (avatar clipping, lighting, upload eligibility, watertightness, attachment points) must be checked in Roblox Studio. Not affiliated with or endorsed by Roblox Corporation.

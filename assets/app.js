@@ -39,6 +39,16 @@
     return ARCADE_ICONS[tool.id] || tool.icon;
   }
 
+  /* ---------- Flat vector badge icons (sprite in index.html) ---------- */
+  function badgeIcon(name, size) {
+    var cls = "badge-ic" + (size ? " badge-ic-" + size : "");
+    return '<svg class="' + cls + '" aria-hidden="true"><use href="#ic-' + name + '"></use></svg>';
+  }
+
+  function statusIcon(status) {
+    return badgeIcon(status === "scheduled" ? "clock" : "check-circle", "xs");
+  }
+
   /* ---------- Static UI strings ---------- */
   var I18N = {
     en: {
@@ -658,13 +668,13 @@
     var ch = tool.channels || [];
     if (ch.indexOf("mcpize") !== -1) {
       var inReview = tool.mcpize_listing === "review_pending";
-      out.push('<span class="chan-badge' + (inReview ? " chan-pending" : "") + '">' + esc(t(inReview ? "card.mcpize_review" : "card.mcpize")) + "</span>");
+      out.push('<span class="chan-badge' + (inReview ? " chan-pending" : "") + '">' + badgeIcon(inReview ? "clock" : "store", "xs") + esc(t(inReview ? "card.mcpize_review" : "card.mcpize")) + "</span>");
     }
-    if (ch.indexOf("direct") !== -1) out.push('<span class="chan-badge">' + esc(t("card.direct")) + "</span>");
-    if (ch.indexOf("mcpize_scheduled") !== -1) out.push('<span class="chan-badge chan-scheduled">' + esc(t("card.mcpize_scheduled")) + "</span>");
-    if (ch.indexOf("mcpize_pending") !== -1) out.push('<span class="chan-badge chan-pending">' + esc(t("card.mcpize_pending")) + "</span>");
-    if (tool.apify && tool.apify.url) out.push('<span class="chan-badge chan-apify"><b>Apify Store</b> \u00b7 ' + esc(t("verify.paid_live")) + "</span>");
-    if (!ch.length && tool.apify_slot == null) out.push('<span class="chan-badge chan-pending">' + esc(t("card.deployment_queued")) + "</span>");
+    if (ch.indexOf("direct") !== -1) out.push('<span class="chan-badge">' + badgeIcon("link", "xs") + esc(t("card.direct")) + "</span>");
+    if (ch.indexOf("mcpize_scheduled") !== -1) out.push('<span class="chan-badge chan-scheduled">' + badgeIcon("clock", "xs") + esc(t("card.mcpize_scheduled")) + "</span>");
+    if (ch.indexOf("mcpize_pending") !== -1) out.push('<span class="chan-badge chan-pending">' + badgeIcon("clock", "xs") + esc(t("card.mcpize_pending")) + "</span>");
+    if (tool.apify && tool.apify.url) out.push('<span class="chan-badge chan-apify">' + badgeIcon("bag", "xs") + "<b>Apify Store</b> \u00b7 " + esc(t("verify.paid_live")) + "</span>");
+    if (!ch.length && tool.apify_slot == null) out.push('<span class="chan-badge chan-pending">' + badgeIcon("clock", "xs") + esc(t("card.deployment_queued")) + "</span>");
     return out.join("");
   }
 
@@ -691,16 +701,16 @@
     var glama = v.glama || {};
     var out = [];
     if (reg.status === "active") {
-      out.push('<span class="verify-chip"><span class="dot dot-live" aria-hidden="true"></span>' + esc(t("verify.registry")) + " · " + esc(t("verify.active")) + "</span>");
+      out.push('<span class="verify-chip verify-chip-registry">' + badgeIcon("seal", "xs") + esc(t("verify.registry")) + " · " + esc(t("verify.active")) + "</span>");
     }
     if (glama.status === "healthy") {
       var glamaChip = esc(t("verify.glama")) + " · " + esc(t("verify.healthy"));
       var tdqs = tdqsLabel(glama);
       if (tdqs) glamaChip += " · " + esc(tdqs);
-      out.push('<span class="verify-chip"><img class="glama-mark" src="assets/brand/glama-mark.svg" width="8" height="11" alt="">' + glamaChip + "</span>");
+      out.push('<span class="verify-chip verify-chip-glama"><img class="glama-mark" src="assets/brand/glama-mark.svg" width="10" height="13" alt="">' + glamaChip + "</span>");
     }
     if (v.schema) {
-      out.push('<span class="verify-chip verify-chip-schema">' + esc(t("verify.schema")) + "</span>");
+      out.push('<span class="verify-chip verify-chip-schema">' + badgeIcon("code", "xs") + esc(t("verify.schema")) + "</span>");
     }
     return out.join("");
   }
@@ -739,12 +749,12 @@
           ' tabindex="0" role="button" aria-haspopup="dialog" data-tool-id="' + esc(tool.id) + '"' +
           ' aria-label="' + esc(loc(tool.name)) + " — " + esc(t("card.connect")) + '">' +
           '<header class="card-top">' +
-            '<span class="card-icon-wrap"><img class="card-icon" src="' + esc(arcadeIcon(tool)) + '" width="54" height="54" alt="" loading="lazy"></span>' +
+            '<span class="card-icon-wrap"><img class="card-icon" src="' + esc(arcadeIcon(tool)) + '" width="64" height="64" alt="" loading="lazy"></span>' +
             '<div class="card-id-text">' +
               '<div class="card-top-row">' +
                 '<span class="card-index">' + esc(index) + "</span>" +
                 '<div class="card-badges-top">' +
-                  '<span class="status-pill status-' + esc(tool.status) + '"><i aria-hidden="true"></i>' + esc(statusLabel(tool.status)) + "</span>" +
+                  '<span class="status-pill status-' + esc(tool.status) + '">' + statusIcon(tool.status) + esc(statusLabel(tool.status)) + "</span>" +
                   priceTag +
                 "</div>" +
               "</div>" +
@@ -884,7 +894,7 @@
     var ch = tool.channels || [];
     var out = [];
     if (reg.status === "active") {
-      out.push('<span class="verify-pill verify-pill-live"><span class="dot dot-live" aria-hidden="true"></span>' + esc(t("verify.official_registry")) + " · " + esc(t("verify.active")) + "</span>");
+      out.push('<span class="verify-pill verify-pill-live">' + badgeIcon("seal", "xs") + esc(t("verify.official_registry")) + " · " + esc(t("verify.active")) + "</span>");
     }
     if (glama.status === "healthy" || glama.ownership === "verified") {
       var glamaParts = [esc(t("verify.glama"))];
@@ -892,21 +902,21 @@
       if (glama.status === "healthy") glamaParts.push(esc(t("verify.healthy")));
       var glamaTdqs = tdqsLabel(glama);
       if (glamaTdqs) glamaParts.push(esc(glamaTdqs));
-      out.push('<span class="verify-pill verify-pill-live"><img class="glama-mark" src="assets/brand/glama-mark.svg" width="9" height="12" alt="">' + glamaParts.join(" · ") + "</span>");
+      out.push('<span class="verify-pill verify-pill-live"><img class="glama-mark" src="assets/brand/glama-mark.svg" width="11" height="14" alt="">' + glamaParts.join(" · ") + "</span>");
     }
     if (ch.indexOf("mcpize") !== -1) {
       var mcpizeReview = tool.mcpize_listing === "review_pending";
-      out.push('<span class="verify-pill ' + (mcpizeReview ? "verify-pill-pending" : "verify-pill-live") + '"><span class="dot ' + (mcpizeReview ? "dot-built" : "dot-live") + '" aria-hidden="true"></span>MCPize · ' + esc(t(mcpizeReview ? "verify.review_pending" : "verify.live")) + "</span>");
+      out.push('<span class="verify-pill ' + (mcpizeReview ? "verify-pill-pending" : "verify-pill-live") + '">' + badgeIcon(mcpizeReview ? "clock" : "store", "xs") + "MCPize · " + esc(t(mcpizeReview ? "verify.review_pending" : "verify.live")) + "</span>");
     } else if (ch.indexOf("mcpize_scheduled") !== -1) {
-      out.push('<span class="verify-pill verify-pill-scheduled"><span class="dot dot-scheduled" aria-hidden="true"></span>MCPize · ' + esc(t("verify.scheduled")) + "</span>");
+      out.push('<span class="verify-pill verify-pill-scheduled">' + badgeIcon("clock", "xs") + "MCPize · " + esc(t("verify.scheduled")) + "</span>");
     } else if (ch.indexOf("mcpize_pending") !== -1) {
-      out.push('<span class="verify-pill verify-pill-pending"><span class="dot dot-built" aria-hidden="true"></span>MCPize · ' + esc(t("verify.pending")) + "</span>");
+      out.push('<span class="verify-pill verify-pill-pending">' + badgeIcon("clock", "xs") + "MCPize · " + esc(t("verify.pending")) + "</span>");
     }
     if (tool.apify && tool.apify.url) {
-      out.push('<span class="verify-pill verify-pill-live"><span class="dot dot-live" aria-hidden="true"></span>Apify Store · ' + esc(t("verify.paid_live")) + "</span>");
+      out.push('<span class="verify-pill verify-pill-live">' + badgeIcon("bag", "xs") + "Apify Store · " + esc(t("verify.paid_live")) + "</span>");
     }
     if (v.schema) {
-      out.push('<span class="verify-pill verify-pill-accent">' + esc(t("verify.drawer_schema")) + "</span>");
+      out.push('<span class="verify-pill verify-pill-accent">' + badgeIcon("code", "xs") + esc(t("verify.drawer_schema")) + "</span>");
     }
     els.drawerSignals.innerHTML = out.join("");
   }
@@ -923,7 +933,7 @@
 
     // status row
     var statusHtml =
-      '<span class="status-pill status-' + esc(tool.status) + '"><i aria-hidden="true"></i>' + esc(statusLabel(tool.status)) + "</span>" +
+      '<span class="status-pill status-' + esc(tool.status) + '">' + statusIcon(tool.status) + esc(statusLabel(tool.status)) + "</span>" +
       '<span class="drawer-status-note">' + esc(loc(tool.status_note)) + "</span>";
     if (tool.apify && tool.apify.status_label && loc(tool.status_note).toLowerCase().indexOf("apify") === -1) {
       statusHtml += '<span class="drawer-status-note">· ' + esc(loc(tool.apify.status_label)) + "</span>";

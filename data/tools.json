@@ -9,9 +9,10 @@
     "target_date": "2027-01-31",
     "verification": {
       "verified_at": "2026-12-22",
-      "verified_at_hst": "2026-12-22 13:44 HST",
+      "verified_at_hst": "2026-12-22 15:15 HST",
       "mcp_registry": { "total": 10, "active": 10, "version": "1.0.0", "published_at": "2026-12-22T06:21:08Z", "kitchen_published_at": "2026-12-22T22:11:59.781974Z", "invoice_receipt_published_at": "2026-12-22T23:26:49.803208Z", "cs_review_published_at": "2026-12-22T23:26:49.975185Z", "roblox_ugc_published_at": "2026-12-22T23:37:36.69376Z", "grain_woodworking_published_at": "2026-12-22T23:37:36.847631Z" },
-      "glama": { "total": 10, "healthy": 5, "pending": 5, "ownership": "verified", "ownership_verified": 6, "uptime": "100.0%", "profile_completion": 100, "tdqs_scored": 5, "tdqs_grade": "A" },
+      "glama": { "total": 10, "healthy": 10, "pending": 0, "ownership": "verified", "ownership_verified": 10, "uptime": "100.0%", "tdqs_scored": 10, "tdqs_grade": "A" },
+      "mcpize": { "total": 10, "live": 5, "listed": 3, "review_pending": 2, "free_plan_cap": 5 },
       "schema": { "version": "1.1", "annotations": true, "output_schema": true }
     },
     "categories": [
@@ -392,13 +393,12 @@
       },
       "status": "live",
       "status_note": {
-        "en": "Live on Render · MCPize listing scheduled 2026-12-22 15:40 HST",
-        "ko": "Render 라이브 · MCPize 등록 예약 2026-12-22 15:40 HST"
+        "en": "Live on Render · MCPize Free 5-server cap reached (direct endpoint)",
+        "ko": "Render 라이브 · MCPize Free 5개 서버 상한 도달 (직접 엔드포인트)"
       },
       "category": "creator",
-      "channels": ["direct", "mcpize_scheduled"],
+      "channels": ["direct"],
       "mcpize_url": null,
-      "mcpize_scheduled_at": "2026-12-22T15:40:00-10:00",
       "mcp_endpoint": "https://youtube-transcript-hook-mcp.onrender.com/mcp",
       "health_url": "https://youtube-transcript-hook-mcp.onrender.com/health",
       "verification": {
@@ -462,8 +462,8 @@
           "ko": "자주 쓰는 사용자에게는 월 $4.99–$9 번들 요금제를 제안합니다. 구독 자체는 이 $0 서버에 구현되어 있지 않습니다."
         },
         "note": {
-          "en": "MCPize listing opens 2026-12-22 15:40 HST (Free plan: 3 new servers/day). Until then use the direct endpoint.",
-          "ko": "MCPize 등록은 2026-12-22 15:40 HST에 열립니다 (Free 플랜: 하루 신규 서버 3개). 그 전까지는 직접 엔드포인트를 사용하세요."
+          "en": "MCPize Free plan holds 5 servers and all 5 slots are used (3 listed · 2 in marketplace review), so this server is direct Render endpoint only — plus the Official MCP Registry and Glama.",
+          "ko": "MCPize Free 플랜은 서버 5개까지이며 5개 슬롯이 모두 사용 중입니다(마켓 노출 3 · 심사 대기 2). 이 서버는 Render 직접 엔드포인트로만 제공되며 Official MCP Registry·Glama에는 게시되어 있습니다."
         }
       },
       "test_metrics": [
@@ -486,8 +486,8 @@
           "ko": "무료 할당량은 메모리 기반이라 재시작 시 초기화되고 인스턴스별로 계산됩니다. 실제 과금은 게이트웨이 몫입니다."
         },
         {
-          "en": "Render Free cold start ~50 s; MCPize listing is scheduled for 2026-12-22 15:40 HST.",
-          "ko": "Render Free 콜드 스타트 ~50초. MCPize 등록은 2026-12-22 15:40 HST 예약입니다."
+          "en": "Render Free cold start ~50 s; direct Render endpoint only — MCPize Free 5-server cap reached (5/5).",
+          "ko": "Render Free 콜드 스타트 ~50초. Render 직접 엔드포인트만 제공 — MCPize Free 5개 서버 상한 도달(5/5)."
         }
       ],
       "updated_at": "2026-12-21"
@@ -508,11 +508,11 @@
       },
       "status": "live",
       "status_note": {
-        "en": "Live on Render · MCPize listing pending",
-        "ko": "Render 라이브 · MCPize 등록 대기"
+        "en": "Live on Render Free (direct MCP)",
+        "ko": "Render Free 라이브 (직접 MCP)"
       },
       "category": "commerce",
-      "channels": ["direct", "mcpize_pending"],
+      "channels": ["direct"],
       "mcpize_url": null,
       "mcp_endpoint": "https://global-size-converter-mcp.onrender.com/mcp",
       "health_url": "https://global-size-converter-mcp.onrender.com/health",
@@ -580,8 +580,8 @@
           "ko": "하루 무료 3회 → 조회당 $0.02 · 50 SKU 번들 $0.08"
         },
         "note": {
-          "en": "Prices come from the live server's upgrade envelope (verified 2026-12-21 HST: $0.02 single · $0.08 50-SKU bundle · 3 free calls per day per UTC day). Billing is enforced by the gateway layer and is not wired to a payment provider yet. MCPize listing is pending; use the direct Render endpoint.",
-          "ko": "가격은 라이브 서버의 upgrade 응답 기준입니다(2026-12-21 HST 확인: 단건 $0.02 · 50 SKU 번들 $0.08 · UTC 기준 하루 3회 무료). 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다. MCPize 등록은 대기 중이므로 Render 직접 엔드포인트를 사용하세요."
+          "en": "Prices come from the live server's upgrade envelope (verified 2026-12-21 HST: $0.02 single · $0.08 50-SKU bundle · 3 free calls per day per UTC day). Billing is enforced by the gateway layer and is not wired to a payment provider yet. Direct Render endpoint only — MCPize Free 5-server cap reached (5/5).",
+          "ko": "가격은 라이브 서버의 upgrade 응답 기준입니다(2026-12-21 HST 확인: 단건 $0.02 · 50 SKU 번들 $0.08 · UTC 기준 하루 3회 무료). 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다. Render 직접 엔드포인트만 제공 — MCPize Free 5개 서버 상한 도달(5/5)."
         }
       },
       "test_metrics": [
@@ -592,8 +592,8 @@
       ],
       "limits": [
         {
-          "en": "Render Free cold start ~50 s after ~15 min idle; the MCPize listing is pending, so use the direct Render endpoint for now.",
-          "ko": "Render Free는 약 15분 유휴 후 잠들고 첫 호출이 깨어나는 데 ~50초 걸릴 수 있습니다. MCPize 등록은 대기 중이므로 지금은 Render 직접 엔드포인트를 사용하세요."
+          "en": "Render Free cold start ~50 s after ~15 min idle; direct Render endpoint only — MCPize Free 5-server cap reached (5/5).",
+          "ko": "Render Free는 약 15분 유휴 후 잠들고 첫 호출이 깨어나는 데 ~50초 걸릴 수 있습니다. Render 직접 엔드포인트만 제공 — MCPize Free 5개 서버 상한 도달(5/5)."
         },
         {
           "en": "Exact rows only: unknown values return status unverified with nearest rows, never interpolated sizes.",
@@ -648,12 +648,10 @@
         },
         "glama": {
           "id": "io.github.imloveleejoy-code/tastefullyjoy-kitchen",
-          "status": "pending",
+          "status": "healthy",
           "ownership": "verified",
-          "listing": "imported",
-          "test_status": "not_tested",
-          "uptime": null,
-          "tdqs": null,
+          "uptime": "100.0%",
+          "tdqs": { "grade": "A", "score": 4.1, "scale": 5.0 },
           "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/tastefullyjoy-kitchen",
           "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/tastefullyjoy-kitchen/badges/score.svg"
         }
@@ -714,8 +712,8 @@
           "ko": "하루 무료 3회 → 호출당 $0.02 · 5회 키친 번들 $0.08"
         },
         "note": {
-          "en": "Prices come from the live server's upgrade envelope (verified 2026-12-22 HST: $0.02 per call · $0.08 per 5-tool-call kitchen bundle · 3 free calls per account per UTC day). Billing is enforced by the gateway layer and is not wired to a payment provider yet. Direct Render endpoint only; no MCPize listing yet.",
-          "ko": "가격은 라이브 서버의 upgrade 응답 기준입니다(2026-12-22 HST 확인: 호출당 $0.02 · 5회 도구 호출 키친 번들 $0.08 · UTC 기준 계정당 하루 3회 무료). 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다. Render 직접 엔드포인트만 제공하며 MCPize 등록은 아직 없습니다."
+          "en": "Prices come from the live server's upgrade envelope (verified 2026-12-22 HST: $0.02 per call · $0.08 per 5-tool-call kitchen bundle · 3 free calls per account per UTC day). Billing is enforced by the gateway layer and is not wired to a payment provider yet. Direct Render endpoint only — MCPize Free 5-server cap reached (5/5).",
+          "ko": "가격은 라이브 서버의 upgrade 응답 기준입니다(2026-12-22 HST 확인: 호출당 $0.02 · 5회 도구 호출 키친 번들 $0.08 · UTC 기준 계정당 하루 3회 무료). 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다. Render 직접 엔드포인트만 제공 — MCPize Free 5개 서버 상한 도달(5/5)."
         }
       },
       "test_metrics": [
@@ -738,8 +736,8 @@
           "ko": "에어프라이어 시간(×0.77)은 추정값이고 전자레인지·스토브 결과는 근사값입니다. strict=true면 구조화된 오류로 바뀝니다."
         },
         {
-          "en": "Render Free cold start ~50 s after ~15 min idle; direct Render endpoint only (no MCPize listing yet).",
-          "ko": "Render Free는 약 15분 유휴 후 잠들고 첫 호출이 깨어나는 데 ~50초 걸릴 수 있습니다. Render 직접 엔드포인트만 제공합니다(MCPize 등록 없음)."
+          "en": "Render Free cold start ~50 s after ~15 min idle; direct Render endpoint only — MCPize Free 5-server cap reached (5/5).",
+          "ko": "Render Free는 약 15분 유휴 후 잠들고 첫 호출이 깨어나는 데 ~50초 걸릴 수 있습니다. Render 직접 엔드포인트만 제공 — MCPize Free 5개 서버 상한 도달(5/5)."
         }
       ],
       "updated_at": "2026-12-22"
@@ -760,12 +758,13 @@
       },
       "status": "live",
       "status_note": {
-        "en": "Live on Render Free (direct MCP)",
-        "ko": "Render Free 라이브 (직접 MCP)"
+        "en": "Live on Render + MCPize (direct link · marketplace review pending)",
+        "ko": "Render + MCPize 라이브 (직접 링크 · 마켓 심사 대기)"
       },
       "category": "commerce",
-      "channels": ["direct"],
-      "mcpize_url": null,
+      "channels": ["mcpize", "direct"],
+      "mcpize_url": "https://mcpize.com/mcp/invoicereceiptqa",
+      "mcpize_listing": "review_pending",
       "mcp_endpoint": "https://invoice-receipt-qa-mcp.onrender.com/mcp",
       "health_url": "https://invoice-receipt-qa-mcp.onrender.com/health",
       "verification": {
@@ -782,10 +781,10 @@
         },
         "glama": {
           "id": "io.github.imloveleejoy-code/invoice-receipt-qa",
-          "status": "pending",
-          "ownership": "pending",
-          "uptime": null,
-          "tdqs": null,
+          "status": "healthy",
+          "ownership": "verified",
+          "uptime": "100.0%",
+          "tdqs": { "grade": "A", "score": 4.6, "scale": 5.0 },
           "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/invoice-receipt-qa",
           "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/invoice-receipt-qa/badges/score.svg"
         }
@@ -846,8 +845,8 @@
           "ko": "하루 무료 3회 → 호출당 $0.02 · 5회 인보이스 번들 $0.08"
         },
         "note": {
-          "en": "Prices come from the live server's upgrade envelope (verified 2026-12-22 HST: $0.02 per call · $0.08 per 5-tool-call invoice bundle · 3 free calls per account per UTC day). Billing is enforced by the gateway layer and is not wired to a payment provider yet. Direct Render endpoint only; no MCPize listing yet.",
-          "ko": "가격은 라이브 서버의 upgrade 응답 기준입니다(2026-12-22 HST 확인: 호출당 $0.02 · 5회 도구 호출 인보이스 번들 $0.08 · UTC 기준 계정당 하루 3회 무료). 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다. Render 직접 엔드포인트만 제공하며 MCPize 등록은 아직 없습니다."
+          "en": "Prices come from the live server's upgrade envelope (verified 2026-12-22 HST: $0.02 per call · $0.08 per 5-tool-call invoice bundle · 3 free calls per account per UTC day). Billing is enforced by the gateway layer and is not wired to a payment provider yet. Live on MCPize by direct link while marketplace review is pending (hidden from the catalogue during review); the direct Render endpoint is also live.",
+          "ko": "가격은 라이브 서버의 upgrade 응답 기준입니다(2026-12-22 HST 확인: 호출당 $0.02 · 5회 도구 호출 인보이스 번들 $0.08 · UTC 기준 계정당 하루 3회 무료). 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다. MCPize에는 직접 링크로 사용 가능한 상태이며 마켓 심사 대기 중입니다(심사 동안 카탈로그 비노출). Render 직접 엔드포인트도 라이브입니다."
         }
       },
       "test_metrics": [
@@ -870,8 +869,8 @@
           "ko": "십진 정확 계산만 하며 통화 변환이나 실시간 환율은 제공하지 않습니다."
         },
         {
-          "en": "Render Free cold start ~50 s after ~15 min idle; direct Render endpoint only (no MCPize listing yet).",
-          "ko": "Render Free는 약 15분 유휴 후 첫 호출에 ~50초 걸릴 수 있습니다. Render 직접 엔드포인트만 제공합니다(MCPize 등록 없음)."
+          "en": "Render Free cold start ~50 s after ~15 min idle; MCPize listing works by direct link but stays hidden from the marketplace until review passes.",
+          "ko": "Render Free는 약 15분 유휴 후 첫 호출에 ~50초 걸릴 수 있습니다. MCPize 리스팅은 직접 링크로 동작하지만 심사를 통과할 때까지 마켓 카탈로그에 노출되지 않습니다."
         }
       ],
       "updated_at": "2026-12-22"
@@ -892,12 +891,13 @@
       },
       "status": "live",
       "status_note": {
-        "en": "Live on Render Free (direct MCP)",
-        "ko": "Render Free 라이브 (직접 MCP)"
+        "en": "Live on Render + MCPize (direct link · marketplace review pending)",
+        "ko": "Render + MCPize 라이브 (직접 링크 · 마켓 심사 대기)"
       },
       "category": "commerce",
-      "channels": ["direct"],
-      "mcpize_url": null,
+      "channels": ["mcpize", "direct"],
+      "mcpize_url": "https://mcpize.com/mcp/csreviewqa",
+      "mcpize_listing": "review_pending",
       "mcp_endpoint": "https://cs-review-qa-mcp.onrender.com/mcp",
       "health_url": "https://cs-review-qa-mcp.onrender.com/health",
       "verification": {
@@ -914,10 +914,10 @@
         },
         "glama": {
           "id": "io.github.imloveleejoy-code/cs-review-qa",
-          "status": "pending",
-          "ownership": "pending",
-          "uptime": null,
-          "tdqs": null,
+          "status": "healthy",
+          "ownership": "verified",
+          "uptime": "100.0%",
+          "tdqs": { "grade": "A", "score": 4.6, "scale": 5.0 },
           "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/cs-review-qa",
           "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/cs-review-qa/badges/score.svg"
         }
@@ -978,8 +978,8 @@
           "ko": "하루 무료 3회 → 호출당 $0.02 · 5회 CS 번들 $0.08"
         },
         "note": {
-          "en": "Prices come from the live server's upgrade envelope (verified 2026-12-22 HST: $0.02 per call · $0.08 per 5-tool-call CS bundle · 3 free calls per account per UTC day). Billing is enforced by the gateway layer and is not wired to a payment provider yet. Direct Render endpoint only; no MCPize listing yet.",
-          "ko": "가격은 라이브 서버의 upgrade 응답 기준입니다(2026-12-22 HST 확인: 호출당 $0.02 · 5회 도구 호출 CS 번들 $0.08 · UTC 기준 계정당 하루 3회 무료). 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다. Render 직접 엔드포인트만 제공하며 MCPize 등록은 아직 없습니다."
+          "en": "Prices come from the live server's upgrade envelope (verified 2026-12-22 HST: $0.02 per call · $0.08 per 5-tool-call CS bundle · 3 free calls per account per UTC day). Billing is enforced by the gateway layer and is not wired to a payment provider yet. Live on MCPize by direct link while marketplace review is pending (hidden from the catalogue during review); the direct Render endpoint is also live.",
+          "ko": "가격은 라이브 서버의 upgrade 응답 기준입니다(2026-12-22 HST 확인: 호출당 $0.02 · 5회 도구 호출 CS 번들 $0.08 · UTC 기준 계정당 하루 3회 무료). 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다. MCPize에는 직접 링크로 사용 가능한 상태이며 마켓 심사 대기 중입니다(심사 동안 카탈로그 비노출). Render 직접 엔드포인트도 라이브입니다."
         }
       },
       "test_metrics": [
@@ -1002,8 +1002,8 @@
           "ko": "영어·한국어 규칙만 제공하며 다른 언어는 지어낸 판정 대신 일부 범위만 검사합니다."
         },
         {
-          "en": "Render Free cold start ~50 s after ~15 min idle; direct Render endpoint only (no MCPize listing yet).",
-          "ko": "Render Free는 약 15분 유휴 후 첫 호출에 ~50초 걸릴 수 있습니다. Render 직접 엔드포인트만 제공합니다(MCPize 등록 없음)."
+          "en": "Render Free cold start ~50 s after ~15 min idle; MCPize listing works by direct link but stays hidden from the marketplace until review passes.",
+          "ko": "Render Free는 약 15분 유휴 후 첫 호출에 ~50초 걸릴 수 있습니다. MCPize 리스팅은 직접 링크로 동작하지만 심사를 통과할 때까지 마켓 카탈로그에 노출되지 않습니다."
         }
       ],
       "updated_at": "2026-12-22"
@@ -1046,10 +1046,10 @@
         },
         "glama": {
           "id": "io.github.imloveleejoy-code/roblox-ugc-policy",
-          "status": "pending",
-          "ownership": "pending",
-          "uptime": null,
-          "tdqs": null,
+          "status": "healthy",
+          "ownership": "verified",
+          "uptime": "100.0%",
+          "tdqs": { "grade": "A", "score": 4.5, "scale": 5.0 },
           "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/roblox-ugc-policy",
           "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/roblox-ugc-policy/badges/score.svg"
         }
@@ -1110,8 +1110,8 @@
           "ko": "하루 무료 3회 → 호출당 $0.02 · 5회 Roblox UGC 사전 정책 번들 $0.08"
         },
         "note": {
-          "en": "Prices come from the live server's upgrade envelope (verified 2026-12-22 HST: $0.02 per call · $0.08 per 5-call UGC pre-upload policy bundle · 3 free calls per account per UTC day). Billing is enforced by the gateway layer and is not wired to a payment provider yet. Direct Render endpoint only; no MCPize listing yet.",
-          "ko": "가격은 라이브 서버의 upgrade 응답 기준입니다(2026-12-22 HST 확인: 호출당 $0.02 · 5회 UGC 사전 정책 번들 $0.08 · UTC 기준 계정당 하루 3회 무료). 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다. Render 직접 엔드포인트만 제공하며 MCPize 등록은 아직 없습니다."
+          "en": "Prices come from the live server's upgrade envelope (verified 2026-12-22 HST: $0.02 per call · $0.08 per 5-call UGC pre-upload policy bundle · 3 free calls per account per UTC day). Billing is enforced by the gateway layer and is not wired to a payment provider yet. Direct Render endpoint only — MCPize Free 5-server cap reached (5/5).",
+          "ko": "가격은 라이브 서버의 upgrade 응답 기준입니다(2026-12-22 HST 확인: 호출당 $0.02 · 5회 UGC 사전 정책 번들 $0.08 · UTC 기준 계정당 하루 3회 무료). 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다. Render 직접 엔드포인트만 제공 — MCPize Free 5개 서버 상한 도달(5/5)."
         }
       },
       "test_metrics": [
@@ -1134,8 +1134,8 @@
           "ko": "Roblox 수수료·수익 배분·DevEx 환율은 바뀝니다(2026-12-22 기준 업로드 수수료 80 로벅스, DevEx $0.0038, 최소 30,000 Earned Robux). calc_ugc_robux_net은 추정값이며 재무 자문이 아닙니다."
         },
         {
-          "en": "Render Free cold start ~50 s after ~15 min idle; direct Render endpoint only (no MCPize listing yet). Not affiliated with or endorsed by Roblox Corporation.",
-          "ko": "Render Free는 약 15분 유휴 후 첫 호출에 ~50초 걸릴 수 있습니다. Render 직접 엔드포인트만 제공합니다(MCPize 등록 없음). Roblox Corporation과 제휴·보증 관계가 없습니다."
+          "en": "Render Free cold start ~50 s after ~15 min idle; direct Render endpoint only — MCPize Free 5-server cap reached (5/5). Not affiliated with or endorsed by Roblox Corporation.",
+          "ko": "Render Free는 약 15분 유휴 후 첫 호출에 ~50초 걸릴 수 있습니다. Render 직접 엔드포인트만 제공 — MCPize Free 5개 서버 상한 도달(5/5). Roblox Corporation과 제휴·보증 관계가 없습니다."
         }
       ],
       "updated_at": "2026-12-22"
@@ -1178,10 +1178,10 @@
         },
         "glama": {
           "id": "io.github.imloveleejoy-code/grain-woodworking",
-          "status": "pending",
-          "ownership": "pending",
-          "uptime": null,
-          "tdqs": null,
+          "status": "healthy",
+          "ownership": "verified",
+          "uptime": "100.0%",
+          "tdqs": { "grade": "A", "score": 4.6, "scale": 5.0 },
           "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/grain-woodworking",
           "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/grain-woodworking/badges/score.svg"
         }
@@ -1242,8 +1242,8 @@
           "ko": "하루 무료 3회 → 호출당 $0.02 · 5회 목공 번들 $0.08"
         },
         "note": {
-          "en": "Prices come from the live server's upgrade envelope (verified 2026-12-22 HST: $0.02 per call · $0.08 per 5-call woodworking bundle · 3 free calls per account per UTC day). Billing is enforced by the gateway layer and is not wired to a payment provider yet. Direct Render endpoint only; no MCPize listing yet.",
-          "ko": "가격은 라이브 서버의 upgrade 응답 기준입니다(2026-12-22 HST 확인: 호출당 $0.02 · 5회 목공 번들 $0.08 · UTC 기준 계정당 하루 3회 무료). 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다. Render 직접 엔드포인트만 제공하며 MCPize 등록은 아직 없습니다."
+          "en": "Prices come from the live server's upgrade envelope (verified 2026-12-22 HST: $0.02 per call · $0.08 per 5-call woodworking bundle · 3 free calls per account per UTC day). Billing is enforced by the gateway layer and is not wired to a payment provider yet. Direct Render endpoint only — MCPize Free 5-server cap reached (5/5).",
+          "ko": "가격은 라이브 서버의 upgrade 응답 기준입니다(2026-12-22 HST 확인: 호출당 $0.02 · 5회 목공 번들 $0.08 · UTC 기준 계정당 하루 3회 무료). 과금 집행은 게이트웨이 몫이며 아직 결제사와 연결되지 않았습니다. Render 직접 엔드포인트만 제공 — MCPize Free 5개 서버 상한 도달(5/5)."
         }
       },
       "test_metrics": [
@@ -1266,8 +1266,8 @@
           "ko": "매장 가격을 저장하지 않습니다. Home Depot·Lowe's 링크는 저장 문구로 만든 실시간 검색 URL이므로 가격·재고·현지 규격은 매장에서 확인하세요."
         },
         {
-          "en": "Render Free cold start ~50 s after ~15 min idle; direct Render endpoint only (no MCPize listing yet).",
-          "ko": "Render Free는 약 15분 유휴 후 첫 호출에 ~50초 걸릴 수 있습니다. Render 직접 엔드포인트만 제공합니다(MCPize 등록 없음)."
+          "en": "Render Free cold start ~50 s after ~15 min idle; direct Render endpoint only — MCPize Free 5-server cap reached (5/5).",
+          "ko": "Render Free는 약 15분 유휴 후 첫 호출에 ~50초 걸릴 수 있습니다. Render 직접 엔드포인트만 제공 — MCPize Free 5개 서버 상한 도달(5/5)."
         }
       ],
       "updated_at": "2026-12-22"

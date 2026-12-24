@@ -4,6 +4,12 @@
 
 - Site: https://imloveleejoy-code.github.io/joyleestudio-tools/
 - Machine-readable catalog (JSON): https://imloveleejoy-code.github.io/joyleestudio-tools/data/tools.json
+- Full specification (10 servers, 36 tools, schemas, examples): https://imloveleejoy-code.github.io/joyleestudio-tools/llms-full.txt
+- Hub MCP Server Card: https://imloveleejoy-code.github.io/joyleestudio-tools/.well-known/mcp/server-card.json
+- Connect in 30 seconds (Claude, ChatGPT, Gemini, Grok, Cursor, Windsurf, Gemini CLI): https://imloveleejoy-code.github.io/joyleestudio-tools/connect/
+- Free 1-click SEO / OG / WCAG audit card (browser → /mcp, no login): https://imloveleejoy-code.github.io/joyleestudio-tools/?audit=<url>#audit
+- Gemini CLI extension (all 10 servers in one install): https://github.com/imloveleejoy-code/mcplix-gemini-extension
+- Privacy: https://imloveleejoy-code.github.io/joyleestudio-tools/privacy/ · Support: https://imloveleejoy-code.github.io/joyleestudio-tools/support/ · Terms: https://imloveleejoy-code.github.io/joyleestudio-tools/terms/
 - Sitemap: https://imloveleejoy-code.github.io/joyleestudio-tools/sitemap.xml
 - Current totals: 10 tools — all 10 live. Every tool gives 3 free calls a day, no card required. Official MCP Registry: 10/10 Active (v1.0.0). Glama: 10/10 connectors Healthy (ownership verified · uptime 100.0% · TDQS grade A, 3.9–4.6 / 5.0); no connectors pending. MCPize: 5 Live — 3 listed in the marketplace (Completion Receipt QA, Roblox GLB Spec QA, Web SEO OG & WCAG Audit) and 2 working by direct link while marketplace review is pending (Invoice & Receipt QA, CS & Review Safety QA). Apify Store: 4 Paid Live — Invoice & Receipt QA, CS & Review Safety QA, Web SEO OG & WCAG Audit and Roblox GLB Spec QA at $0.02 per single check · $0.08 per 5-check batch (billed by Apify). Pricing has two tiers: the 9 standard tools are $0.02 per single check · $0.08 per 5-check batch, while Completion Receipt QA is priced per image at $0.90 per image · $4.50 per 5-image bundle (MCPize listing) — not the $0.02 per-call rate. MCP schema: v1.1 — tool annotations and outputSchema on every tool.
 
@@ -161,6 +167,21 @@
 - Pricing: 3 free calls/day → $0.02 per call · $0.08 per 5-call woodworking bundle.
 - Verified: 164/164 server tests (incl. 19/19 source engine); 60 glossary terms × 6 language columns; 17 lumber sizes · 18 Korean field terms; 9 fastener pairs · 20 grit rows; every number carries a WG-* rule id.
 - Limits: woodworking reference only — not a substitute for measuring your actual stock; dimensional lumber values are standard NIST PS 20 / SFPA table sizes and plywood varies by mill, moisture and panel; Korean field names are slang (nearest US product, not equivalence); no stored store prices; Render cold start ~50 s.
+
+## Question-shaped tool guides (one page per tool)
+
+- How do I check a page's SEO, Open Graph and WCAG contrast for free? — https://imloveleejoy-code.github.io/joyleestudio-tools/tools/web-seo-a11y/
+- How do I check a game thumbnail or app screenshot before releasing it? — https://imloveleejoy-code.github.io/joyleestudio-tools/tools/completion-receipt-qa/
+- How do I check a Roblox .glb against the UGC and prop specs before uploading? — https://imloveleejoy-code.github.io/joyleestudio-tools/tools/roblox-glb-spec-qa/
+- How do I check a Roblox UGC item name, description and attachments before uploading? — https://imloveleejoy-code.github.io/joyleestudio-tools/tools/roblox-ugc-policy/
+- How do I check an invoice's math and duplicate charges before paying? — https://imloveleejoy-code.github.io/joyleestudio-tools/tools/invoice-receipt-qa/
+- How do I check a customer reply for PII and refund promises before sending it? — https://imloveleejoy-code.github.io/joyleestudio-tools/tools/cs-review-qa/
+- How do I get a YouTube or Shorts transcript and analyze the first 3-second hook? — https://imloveleejoy-code.github.io/joyleestudio-tools/tools/youtube-hook-analyzer/
+- How do I convert clothing, shoe and ring sizes between US, UK, EU, JP and KR? — https://imloveleejoy-code.github.io/joyleestudio-tools/tools/global-size-converter/
+- How do I scale a recipe and convert cups, oven temperatures and allergens? — https://imloveleejoy-code.github.io/joyleestudio-tools/tools/tastefullyjoy-kitchen/
+- How do I convert wood lengths, board feet, screw sizes and sandpaper grit? — https://imloveleejoy-code.github.io/joyleestudio-tools/tools/grain-woodworking/
+
+Each guide carries the direct answer, the tool list, a real trimmed JSON receipt, a curl example, the standard mcpServers config, honest limits and pricing.
 
 ## Distribution
 

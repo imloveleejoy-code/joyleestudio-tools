@@ -357,8 +357,10 @@
 
       <nav class="site-nav" aria-label="Primary">
         <a href="#tools" data-i18n="nav.tools">Tools</a>
+        <a href="#audit" data-i18n="nav.audit">Free audit</a>
         <a href="#distribution" data-i18n="nav.distribution">Distribution</a>
         <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+        <a href="connect/" data-i18n="nav.connect">30-sec connect</a>
       </nav>
 
       <div class="header-actions">
@@ -390,6 +392,7 @@
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
             <a class="btn btn-ghost" href="#pricing" data-i18n="hero.cta2">See pricing &amp; checkout</a>
+            <a class="btn btn-ghost" href="#audit" data-i18n="hero.cta3">Free URL audit</a>
           </div>
 
           <form class="command-bar-wrap" id="command-bar" role="search" action="#tools">
@@ -481,6 +484,45 @@
             </div>
             <p class="crew-note" data-i18n="hero.crew_note">Tap any helper — or any card below — to peek inside and copy its setup.</p>
           </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FREE 1-CLICK AUDIT (live JSON-RPC from the browser, no login) -->
+    <section class="section audit-section" id="audit" aria-labelledby="audit-title">
+      <div class="container">
+        <div class="audit-shell">
+          <div class="audit-head">
+            <p class="eyebrow audit-eyebrow"><span class="pulse-dot" aria-hidden="true"></span> <span data-audit-i18n="eyebrow">FREE · NO LOGIN · NO INSTALL</span></p>
+            <h2 id="audit-title" class="audit-title" data-audit-i18n="title">Check any URL: SEO, Open Graph &amp; WCAG in one click.</h2>
+            <p class="audit-sub" data-audit-i18n="sub">Paste a public page. This page calls the live MCPLIX Web SEO &amp; WCAG MCP server straight from your browser and returns a 0–100 receipt card — issues, fixes and what a static check cannot verify.</p>
+          </div>
+
+          <form class="audit-form" id="audit-form" novalidate>
+            <label class="audit-label" id="audit-url-label" for="audit-url" data-audit-i18n="url_label">Public page URL to audit</label>
+            <div class="audit-input-row">
+              <span class="audit-prompt" aria-hidden="true">&gt;</span>
+              <input class="audit-input" id="audit-url" name="url" type="url" inputmode="url" autocomplete="url" spellcheck="false" placeholder="https://your-site.com" aria-describedby="audit-privacy">
+              <button type="submit" class="btn btn-primary audit-run" id="audit-run" data-audit-i18n="run">Run free audit</button>
+            </div>
+            <div class="audit-samples">
+              <span data-audit-i18n="samples">Try one:</span>
+              <button type="button" class="audit-sample" data-audit-sample="https://imloveleejoy-code.github.io/flopdesk/">flopdesk</button>
+              <button type="button" class="audit-sample" data-audit-sample="https://example.com">example.com</button>
+            </div>
+          </form>
+
+          <div class="audit-status" id="audit-status" aria-live="polite" hidden></div>
+          <div class="audit-error" id="audit-error" hidden></div>
+          <div class="audit-result" id="audit-result" hidden></div>
+
+          <div class="audit-foot">
+            <p class="audit-privacy" id="audit-privacy" data-audit-i18n="privacy">Your URL is sent to the MCPLIX audit server on Render (US) to fetch the page. This page stores nothing and sets no cookies.</p>
+            <a class="btn btn-primary audit-cta" href="connect/">
+              <span data-audit-i18n="cta">Add this audit to your own AI — 30-second setup</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -956,11 +998,17 @@
       </div>
       <nav class="footer-nav" aria-label="Footer">
         <a href="#tools" data-i18n="nav.tools">Tools</a>
+        <a href="#audit" data-i18n="nav.audit">Free audit</a>
+        <a href="connect/" data-i18n="nav.connect">30-sec connect</a>
         <a href="#distribution" data-i18n="nav.distribution">Distribution</a>
         <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
         <a href="llms.txt">llms.txt</a>
+        <a href="llms-full.txt">llms-full.txt</a>
         <a href="sitemap.xml">sitemap.xml</a>
         <a href="robots.txt">robots.txt</a>
+        <a href="privacy/" data-i18n="footer.privacy">Privacy</a>
+        <a href="support/" data-i18n="footer.support">Support</a>
+        <a href="terms/" data-i18n="footer.terms">Terms</a>
       </nav>
       <div class="footer-legal">
         <p><span id="footer-year">© 2026</span> MCPLIX · <span data-i18n="footer.verified">Status verified from live records on Dec 22, 2026</span></p>
@@ -1037,5 +1085,6 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="assets/app.js" defer></script>
+  <script src="assets/audit.js" defer></script>
 </body>
 </html>

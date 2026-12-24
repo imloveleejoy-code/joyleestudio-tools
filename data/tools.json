@@ -4,25 +4,26 @@
     "brand": "MCPLIX",
     "base_url": "https://imloveleejoy-code.github.io/joyleestudio-tools/",
     "repo": "imloveleejoy-code/joyleestudio-tools",
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-24",
     "verification": {
-      "verified_at": "2026-12-22",
-      "verified_at_hst": "2026-12-22 15:15 HST",
+      "verified_at": "2026-12-24",
+      "verified_at_hst": "2026-12-24 13:41 HST",
       "mcp_registry": {
-        "total": 10,
-        "active": 10,
+        "total": 11,
+        "active": 11,
         "version": "1.0.0",
         "published_at": "2026-12-22T06:21:08Z",
         "kitchen_published_at": "2026-12-22T22:11:59.781974Z",
         "invoice_receipt_published_at": "2026-12-22T23:26:49.803208Z",
         "cs_review_published_at": "2026-12-22T23:26:49.975185Z",
         "roblox_ugc_published_at": "2026-12-22T23:37:36.69376Z",
-        "grain_woodworking_published_at": "2026-12-22T23:37:36.847631Z"
+        "grain_woodworking_published_at": "2026-12-22T23:37:36.847631Z",
+        "review_collector_published_at": "2026-12-24T23:14:41.491646Z"
       },
       "glama": {
-        "total": 10,
+        "total": 11,
         "healthy": 10,
-        "pending": 0,
+        "pending": 1,
         "ownership": "verified",
         "ownership_verified": 10,
         "uptime": "100.0%",
@@ -1790,6 +1791,171 @@
         }
       ],
       "updated_at": "2026-12-22"
+    },
+    {
+      "id": "review-collector-guard",
+      "order": 11,
+      "slug": "review-collector-guard",
+      "name": {
+        "en": "Review Collector Guard MCP",
+        "ko": "리뷰 수집 가드 MCP"
+      },
+      "short_name": "Review Collector Guard",
+      "tagline": {
+        "en": "Deterministic review-request compliance: 16-rule RC gate, legal sequence planner, EN/KO templates and happy-moment send-time score.",
+        "ko": "결정론적 리뷰 요청 컴플라이언스: RC-001~016 규칙 게이트, 합법 시퀀스 플래너, 영·한 문구 템플릿, 만족 피크 발송 시점 점수."
+      },
+      "description": {
+        "en": "Deterministic, rule-based compliance toolkit for review requests and review incentives, built for local businesses and AI agents: (1) check_incentive_compliance wraps the RC-001..RC-016 engine over a 4-mode x 5-channel matrix (own_site, google, yelp, amazon, shop_app) — sentiment-conditioned rewards, implied positive wording, missing disclosure badge, selective solicitation / review gating, rewards for editing or removing reviews, fake/guaranteed reviews, in-store pressure, undisclosed insiders, Korean economic disclosure, quiet hours, the 30-day 4-message frequency cap and missing opt-out — returning verdict (block / needs_fix / unverified / allow_with_disclosure / allow), a safe rewrite and required badge text in EN/KO; (2) plan_review_sequence turns an order or visit event into a legal multi-touch sequence (delay table, local 10:00-19:30 window, quiet hours 20:00-09:00, reminders T+24h / T+72h / T+7d, stop rules) with channel reward locks applied automatically; (3) get_legal_templates returns copy-paste EN/KO templates for cafe, local_service, ecommerce, salon and digital x own_site, google, yelp, amazon and shop_app with the mandatory disclosure badge and do-not-say examples (every template passes the RC engine); (4) score_send_timing scores the best send time with a 30-day 4-message frequency-cap hold. Every receipt carries receipt_hash, legal_disclaimer {en, ko} and honest_limits {en, ko}; message text and intake URLs are never echoed back. Pure Python stdlib, no LLM, no network, 3 free calls a day, no paid plans. Rule-based reference only — not legal advice.",
+        "ko": "소상공인과 AI 에이전트를 위한 결정론적 리뷰 요청·리뷰 보상 컴플라이언스 도구입니다. (1) check_incentive_compliance는 RC-001~RC-016 엔진을 4모드 × 5채널(own_site, google, yelp, amazon, shop_app) 매트릭스 위에서 실행합니다 — 별점·감정 조건 보상, 묵시적 긍정 문구, 대가 고지 배지 누락, 선택 발송·리뷰 게이팅, 수정·삭제 대가, 가짜·보장 후기, 현장 압박, 미고지 내부 관계자, 한국 경제적 이해관계 표시, 조용한 시간, 30일 4건 빈도 상한, 수신거부 누락 — 판정(block / needs_fix / unverified / allow_with_disclosure / allow), 안전한 대체 문구, 영·한 필수 배지 문구를 반환합니다. (2) plan_review_sequence는 주문·방문 이벤트를 합법 멀티터치 시퀀스(지연 표, 로컬 10:00~19:30 창, 조용한 시간 20:00~09:00, 리마인드 24시간·72시간·7일, 중단 규칙)로 바꾸고 채널별 보상 잠금을 자동 적용합니다. (3) get_legal_templates는 cafe·local_service·ecommerce·salon·digital × own_site·google·yelp·amazon·shop_app의 영·한 복붙 템플릿과 필수 고지 배지, 금지 문구 예시를 제공합니다(모든 템플릿이 RC 엔진 통과 검증). (4) score_send_timing은 30일 4건 빈도 상한 보류를 포함한 최적 발송 시점을 점수화합니다. 모든 영수증에 receipt_hash, legal_disclaimer {en, ko}, honest_limits {en, ko}가 포함되며 메시지 원문과 초대 URL은 되돌려주지 않습니다. 순수 Python 표준 라이브러리, LLM·네트워크 호출 없음, 하루 3회 무료, 유료 플랜 없음. 규칙 기반 참고 판정일 뿐 법률 자문이 아닙니다."
+      },
+      "status": "live",
+      "status_note": {
+        "en": "Live MCP endpoint · 3 free calls a day · free only (no paid plans)",
+        "ko": "MCP 엔드포인트 라이브 · 하루 3회 무료 · 무료 전용(유료 플랜 없음)"
+      },
+      "category": "commerce",
+      "channels": [
+        "direct"
+      ],
+      "mcpize_url": null,
+      "mcp_endpoint": "https://review-collector-guard-mcp.onrender.com/mcp",
+      "health_url": "https://review-collector-guard-mcp.onrender.com/health",
+      "verification": {
+        "schema": "1.1",
+        "annotations": true,
+        "output_schema": true,
+        "mcp_registry": {
+          "id": "io.github.imloveleejoy-code/review-collector-guard",
+          "version": "1.0.0",
+          "status": "active",
+          "is_latest": true,
+          "published_at": "2026-12-24T23:14:41.491646Z",
+          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Freview-collector-guard/versions/1.0.0"
+        },
+        "glama": {
+          "id": "io.github.imloveleejoy-code/review-collector-guard",
+          "status": "pending",
+          "ownership": "pending",
+          "listing": "not_imported",
+          "uptime": null,
+          "tdqs": null,
+          "url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/review-collector-guard",
+          "badge_url": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/review-collector-guard/badges/score.svg"
+        },
+        "pending": [
+          "glama"
+        ],
+        "note": {
+          "en": "Live MCP endpoint (public GitHub repo imloveleejoy-code/review-collector-guard-mcp). Official MCP Registry record active since 2026-12-24 23:14 UTC; Glama auto-import pending.",
+          "ko": "MCP 엔드포인트 라이브(공개 GitHub 저장소 imloveleejoy-code/review-collector-guard-mcp). 공식 MCP Registry 레코드는 2026-12-24 23:14 UTC부터 active, Glama 자동 수입 대기 중입니다."
+        }
+      },
+      "docs_url": null,
+      "icon": "assets/brand/icon-review-collector-256.webp",
+      "icon_96": "assets/brand/icon-review-collector-96.webp",
+      "accent": "#F472B6",
+      "apify_slot": null,
+      "apify": null,
+      "tools": [
+        {
+          "name": "check_incentive_compliance",
+          "desc": {
+            "en": "Compliance gate for a review-reward message: 16-rule RC-001..RC-016 engine over the 4-mode x 5-channel matrix — verdict, violations with legal basis, safe rewrite, required badge text in EN/KO.",
+            "ko": "리뷰 보상 메시지 컴플라이언스 게이트: 4모드 × 5채널 매트릭스 위의 RC-001~RC-016 16규칙 엔진 — 판정, 근거가 붙은 위반 목록, 안전한 대체 문구, 영·한 필수 배지 문구."
+          }
+        },
+        {
+          "name": "plan_review_sequence",
+          "desc": {
+            "en": "Order/visit event → legal multi-touch review sequence: delay table, local 10:00-19:30 window, quiet hours, reminders T+24h/72h/7d, stop rules, automatic channel reward locks (EN/KO).",
+            "ko": "주문·방문 이벤트 → 합법 멀티터치 리뷰 시퀀스: 지연 표, 로컬 10:00~19:30 창, 조용한 시간, 24시간·72시간·7일 리마인드, 중단 규칙, 채널별 보상 자동 잠금(영·한)."
+          }
+        },
+        {
+          "name": "get_legal_templates",
+          "desc": {
+            "en": "Industry (cafe / local_service / ecommerce / salon / digital) x channel (own_site / google / yelp / amazon / shop_app) x EN/KO copy-paste legal templates + required disclosure badge; yelp/amazon return do-not-send notices.",
+            "ko": "업종(cafe·local_service·ecommerce·salon·digital) × 채널(own_site·google·yelp·amazon·shop_app) × 영·한 복붙 합법 템플릿과 필수 고지 배지; yelp·amazon은 발송 금지 안내를 반환합니다."
+          }
+        },
+        {
+          "name": "score_send_timing",
+          "desc": {
+            "en": "Happy-moment send-time score: deterministic delay table, 10:00-19:30 window, quiet hours 20:00-09:00 (TCPA/UX) and 30-day 4-message frequency-cap hold, with a localized explain.",
+            "ko": "만족 피크 발송 시점 점수: 결정적 지연 표, 10:00~19:30 창, 조용한 시간 20:00~09:00(TCPA·UX), 30일 4건 빈도 상한 보류와 현지어 설명."
+          }
+        }
+      ],
+      "pricing": {
+        "free_per_day": 3,
+        "currency": "USD",
+        "single_usd": "0.00",
+        "single_unit": {
+          "en": "per call (free)",
+          "ko": "호출당 (무료)"
+        },
+        "bundle_usd": "0.00",
+        "bundle_items": 0,
+        "bundle_label": null,
+        "summary": {
+          "en": "3 free calls / day per client key (UTC) · no auth, no API key · free only (no paid plans, no checkout links)",
+          "ko": "클라이언트 키당 하루 3회 무료(UTC) · 인증·API 키 없음 · 무료 전용(유료 플랜·결제 링크 없음)"
+        },
+        "note": {
+          "en": "This server is free: no paid plans and no checkout links. The quota of 3 calls resets at UTC midnight.",
+          "ko": "이 서버는 무료입니다: 유료 플랜·결제 링크 없음. 하루 3회 쿼터는 UTC 자정에 초기화됩니다."
+        }
+      },
+      "test_metrics": [
+        {
+          "value": "165/165",
+          "label": {
+            "en": "server tests passed",
+            "ko": "서버 테스트 통과"
+          }
+        },
+        {
+          "value": "16",
+          "label": {
+            "en": "RC-* rule ids (RC-001..RC-016)",
+            "ko": "RC-* 규칙 ID (RC-001~RC-016)"
+          }
+        },
+        {
+          "value": "20",
+          "label": {
+            "en": "matrix cells (4 modes x 5 channels)",
+            "ko": "매트릭스 조합 (4모드 × 5채널)"
+          }
+        },
+        {
+          "value": "600",
+          "label": {
+            "en": "template x engine compliance checks",
+            "ko": "템플릿 × 엔진 컴플라이언스 검증"
+          }
+        }
+      ],
+      "limits": [
+        {
+          "en": "Rule-based reference flags only — not legal advice and not a platform ruling. Apply current FTC/state law and platform policies before sending.",
+          "ko": "규칙 기반 참고 판정일 뿐 법률 자문이나 플랫폼의 공식 판정이 아닙니다. 발송 전 최신 FTC·주 법령과 플랫폼 정책을 확인하세요."
+        },
+        {
+          "en": "Unknown facts (audience segment, all_buyers, insider relationship) stay 'unverified' instead of being assumed; the compliance engine checks the text and facts you supply, not what is actually sent.",
+          "ko": "확인되지 않은 사실(대상 고객, 전 구매자 여부, 내부 관계)은 추정하지 않고 unverified로 남깁니다. 엔진은 입력한 문구·사실을 검사할 뿐 실제 발송 내용을 보증하지 않습니다."
+        },
+        {
+          "en": "Free quota: 3 tool calls per client key per UTC day (X-Client-Key header, else first X-Forwarded-For IP, else socket IP); 4th call returns HTTP 429 (-32030). No auth, no paid plans.",
+          "ko": "무료 쿼터: 클라이언트 키당 하루 3회 호출(UTC, X-Client-Key 헤더 → X-Forwarded-For 첫 IP → 소켓 IP 순). 4회째는 HTTP 429(-32030). 인증·유료 플랜 없음."
+        },
+        {
+          "en": "First call after ~15 min idle can take up to ~50 s. Direct MCP endpoint only (no MCPize listing yet).",
+          "ko": "약 15분 유휴 후 첫 호출은 최대 ~50초 걸릴 수 있습니다. 직접 MCP 엔드포인트만 제공합니다(MCPize 등록 없음)."
+        }
+      ],
+      "updated_at": "2026-12-24"
     }
   ]
 }

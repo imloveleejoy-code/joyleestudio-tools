@@ -32,7 +32,8 @@
     "invoice-receipt-qa": "assets/icons/invoice-receipt-qa.png",
     "cs-review-qa": "assets/icons/cs-review-qa.png",
     "roblox-ugc-policy": "assets/icons/roblox-ugc-policy.png",
-    "grain-woodworking": "assets/icons/grain-woodworking.png"
+    "grain-woodworking": "assets/icons/grain-woodworking.png",
+    "review-collector-guard": "assets/icons/review-collector-guard.png"
   };
 
   function arcadeIcon(tool) {
@@ -68,29 +69,32 @@
       "hero.terminal_caption": "Real response from the live Web SEO & WCAG server · deterministic, no LLM",
       "hero.crew_eyebrow": "THE PIXEL CREW",
       "hero.crew_title": "Meet the crew",
-      "hero.crew_sub": "10 collectible pixel helpers — one for every job. 3 free calls a day, no signup or card.",
+      "hero.crew_sub": "11 collectible pixel helpers — one for every job. 3 free calls a day, no signup or card.",
       "hero.crew_note": "Tap any helper — or any card below — to peek inside and copy its setup.",
       "search.placeholder": "Search MCP tools...",
       "search.aria": "Search MCP tools",
       "search.clear": "Clear search",
       "search.hint_short": "to filter",
       "search.empty_title": "No pixel helper matched that search",
-      "search.empty_body": "Try a shorter word, or reset the filters and browse all 10 tools.",
+      "search.empty_body": "Try a shorter word, or reset the filters and browse all 11 tools.",
       "search.reset": "Reset filters",
       "card.free_tag": "FREE 3/DAY",
+      "card.free_only_sub": "{n} free/day · free only (no paid plans)",
+      "table.free_only": "Free only (no paid plans)",
+      "drawer.free_only": "Free only · no paid plans",
       "stats.registry.name": "Official MCP Registry",
-      "stats.registry.value": "10/10 Active",
+      "stats.registry.value": "11/11 Active",
       "stats.glama.name": "Glama",
-      "stats.glama.value": "10/10 Healthy · TDQS A",
+      "stats.glama.value": "10 Healthy · TDQS A · 1 pending",
       "stats.mcpize.name": "MCPize",
       "stats.mcpize.value": "5 Live · 3 Listed · 2 Review",
       "stats.apify.name": "Apify Store",
       "stats.apify.value": "4 Paid live",
       "stats.schema.name": "Schema",
       "stats.schema.value": "v1.1 · Annotations",
-      "stats.note": "10 live MCP endpoints · 3 free calls a day on every tool · 4 tools with live pay-per-check checkout on Apify Store ($0.02 per check · $0.08 per 5) · Completion Receipt QA $0.90 per image · Status verified Dec 22, 2026 HST",
+      "stats.note": "11 live MCP endpoints · 3 free calls a day on every tool · 4 tools with live pay-per-check checkout on Apify Store ($0.02 per check · $0.08 per 5) · Completion Receipt QA $0.90 per image · Status verified Dec 24, 2026 HST",
       "tools.eyebrow": "THE CATALOG",
-      "tools.title": "Ten tools. One consistent receipt format.",
+      "tools.title": "Eleven tools. One consistent receipt format.",
       "tools.sub": "Every server is stateless Streamable HTTP MCP, deterministic, and returns structured JSON you can parse without an LLM.",
       "filter.all": "All",
       "filter.mcpize": "MCPize",
@@ -103,16 +107,16 @@
       "cat.woodworking": "Woodworking",
       "distribution.eyebrow": "DISTRIBUTION",
       "distribution.title": "Where MCPLIX tools live.",
-      "distribution.sub": "Ten MCP tools, listed on the Official MCP Registry, Glama and MCPize. Four are also live on Apify Store with instant pay-per-check checkout.",
+      "distribution.sub": "Eleven MCP tools, listed on the Official MCP Registry, Glama and MCPize. Four are also live on Apify Store with instant pay-per-check checkout.",
       "registry.eyebrow": "REGISTRY & VERIFICATION",
       "registry.title": "Published in the Official MCP Registry. Verified on Glama.",
-      "registry.sub": "Every tool has a verified registry record, an ownership-verified Glama listing (Healthy · TDQS A) and the same v1.1 MCP schema — tool annotations and output schemas included.",
-      "registry.stamp": "Verified 2026-12-22 HST",
-      "registry.mcp.pill": "10/10 Active",
-      "registry.mcp.body": "Namespace io.github.imloveleejoy-code/* · version 1.0.0 · Streamable HTTP remotes · published 2026-12-22 06:21 UTC (five tools), 22:11 UTC (TastefullyJOY Kitchen), 23:26 UTC (Invoice & Receipt QA, CS & Review Safety QA) & 23:37 UTC (Roblox UGC Policy QA, Grain by Joy Woodworking).",
+      "registry.sub": "Every tool has a verified Official MCP Registry record and the same v1.1 MCP schema — tool annotations and output schemas included. Ten also have an ownership-verified Glama listing (Healthy · TDQS A); the newest connector is awaiting Glama auto-import.",
+      "registry.stamp": "Verified 2026-12-24 HST",
+      "registry.mcp.pill": "11/11 Active",
+      "registry.mcp.body": "Namespace io.github.imloveleejoy-code/* · version 1.0.0 · Streamable HTTP remotes · published 2026-12-22 06:21 UTC (five tools), 22:11 UTC (TastefullyJOY Kitchen), 23:26 UTC (Invoice & Receipt QA, CS & Review Safety QA), 23:37 UTC (Roblox UGC Policy QA, Grain by Joy Woodworking) & 2026-12-24 23:14 UTC (Review Collector Guard).",
       "registry.glama.ownership": "Ownership verified",
-      "registry.glama.pill": "10/10 Healthy",
-      "registry.glama.body": "Ownership verified on all ten connectors via GitHub. Every listing is Healthy with 100.0% uptime; Glama TDQS grade A on all ten (3.9–4.6 / 5.0). The five newest connectors finished their test and TDQS scoring on Dec 22 UTC — TastefullyJOY Kitchen 4.1 · Invoice & Receipt QA 4.6 · CS & Review Safety QA 4.6 · Roblox UGC Policy QA 4.5 · Grain by Joy Woodworking 4.6. No connectors are pending.",
+      "registry.glama.pill": "10 Healthy · 1 pending",
+      "registry.glama.body": "Ownership verified on all ten listed connectors via GitHub. Every listing is Healthy with 100.0% uptime; Glama TDQS grade A on all ten (3.9–4.6 / 5.0). The five newest connectors finished their test and TDQS scoring on Dec 22 UTC — TastefullyJOY Kitchen 4.1 · Invoice & Receipt QA 4.6 · CS & Review Safety QA 4.6 · Roblox UGC Policy QA 4.5 · Grain by Joy Woodworking 4.6. One connector published to the Official MCP Registry on Dec 24 UTC is awaiting Glama auto-import — Review Collector Guard.",
       "registry.row.active": "Active · v1.0.0",
       "registry.row.glama_badge": "Glama · Healthy",
       "registry.row.tdqs": "TDQS",
@@ -126,6 +130,7 @@
       "registry.tool.cs-review-qa": "CS & Review Safety QA MCP",
       "registry.tool.roblox-ugc-policy": "Roblox UGC Policy QA MCP",
       "registry.tool.grain-woodworking": "Grain by Joy Woodworking MCP",
+      "registry.tool.review-collector-guard": "Review Collector Guard MCP",
       "registry.row.pending_glama": "Auto-import pending",
       "registry.row.glama_test_pending": "Ownership verified · test pending",
       "channel.mcpize.badge": "Free Community Catalog",
@@ -273,29 +278,32 @@
       "hero.terminal_caption": "라이브 Web SEO·WCAG 서버의 실제 응답 · 결정론적, LLM 없음",
       "hero.crew_eyebrow": "픽셀 크루",
       "hero.crew_title": "픽셀 헬퍼 구경하기",
-      "hero.crew_sub": "일마다 하나씩, 수집하고 싶은 픽셀 헬퍼 10종. 하루 3회 무료, 가입·카드 없이 써요.",
+      "hero.crew_sub": "일마다 하나씩, 수집하고 싶은 픽셀 헬퍼 11종. 하루 3회 무료, 가입·카드 없이 써요.",
       "hero.crew_note": "헬퍼를 누르거나 아래 카드를 열면 연결 설정을 바로 복사할 수 있어요.",
       "search.placeholder": "MCP 도구 검색...",
       "search.aria": "MCP 도구 검색",
       "search.clear": "검색어 지우기",
       "search.hint_short": "검색",
       "search.empty_title": "일치하는 픽셀 헬퍼가 없어요",
-      "search.empty_body": "더 짧은 검색어를 쓰거나 필터를 초기화해 도구 10개를 모두 둘러보세요.",
+      "search.empty_body": "더 짧은 검색어를 쓰거나 필터를 초기화해 도구 11개를 모두 둘러보세요.",
       "search.reset": "필터 초기화",
       "card.free_tag": "무료 3/일",
+      "card.free_only_sub": "하루 {n}회 무료 · 무료 전용(유료 플랜 없음)",
+      "table.free_only": "무료 전용(유료 플랜 없음)",
+      "drawer.free_only": "무료 전용 · 유료 플랜 없음",
       "stats.registry.name": "공식 MCP Registry",
-      "stats.registry.value": "10/10 활성",
+      "stats.registry.value": "11/11 활성",
       "stats.glama.name": "Glama",
-      "stats.glama.value": "10/10 정상 · TDQS A",
+      "stats.glama.value": "10 정상 · TDQS A · 1 대기",
       "stats.mcpize.name": "MCPize",
       "stats.mcpize.value": "5 라이브 · 등록 3 · 심사 2",
       "stats.apify.name": "Apify Store",
       "stats.apify.value": "4 유료 라이브",
       "stats.schema.name": "스키마",
       "stats.schema.value": "v1.1 · 애노테이션",
-      "stats.note": "라이브 MCP 엔드포인트 10개 · 모든 도구 하루 3회 무료 · 4개 도구는 Apify Store에서 바로 결제 가능(1회 $0.02 · 5회 $0.08) · Completion Receipt QA 이미지당 $0.90 · 2026년 12월 22일 HST 라이브 기록 기준 검증",
+      "stats.note": "라이브 MCP 엔드포인트 11개 · 모든 도구 하루 3회 무료 · 4개 도구는 Apify Store에서 바로 결제 가능(1회 $0.02 · 5회 $0.08) · Completion Receipt QA 이미지당 $0.90 · 2026년 12월 24일 HST 라이브 기록 기준 검증",
       "tools.eyebrow": "카탈로그",
-      "tools.title": "도구 열 개, 하나의 일관된 영수증 형식.",
+      "tools.title": "도구 열한 개, 하나의 일관된 영수증 형식.",
       "tools.sub": "모든 서버는 상태 없는 Streamable HTTP MCP이며 결정론적입니다. LLM 없이 파싱할 수 있는 구조화된 JSON을 돌려줍니다.",
       "filter.all": "전체",
       "filter.mcpize": "MCPize",
@@ -308,16 +316,16 @@
       "cat.woodworking": "목공",
       "distribution.eyebrow": "배포 채널",
       "distribution.title": "MCPLIX 도구가 사는 곳.",
-      "distribution.sub": "공식 MCP Registry·Glama·MCPize에 등록된 MCP 도구 10개. 이 중 4개는 Apify Store에서 바로 건당 결제할 수 있습니다.",
+      "distribution.sub": "공식 MCP Registry·Glama·MCPize에 등록된 MCP 도구 11개. 이 중 4개는 Apify Store에서 바로 건당 결제할 수 있습니다.",
       "registry.eyebrow": "레지스트리 & 검증",
       "registry.title": "공식 MCP Registry에 게시, Glama 소유권 인증을 마쳤습니다.",
-      "registry.sub": "모든 도구가 검증된 레지스트리 레코드, 소유권 인증을 마친 Glama 리스팅(Healthy · TDQS A), 도구 애노테이션과 출력 스키마를 포함한 동일한 v1.1 MCP 스키마를 갖추었습니다.",
-      "registry.stamp": "2026-12-22 HST 검증",
-      "registry.mcp.pill": "10/10 활성",
-      "registry.mcp.body": "네임스페이스 io.github.imloveleejoy-code/* · 버전 1.0.0 · Streamable HTTP 원격 엔드포인트 · 게시 2026-12-22 06:21 UTC(5종) · 22:11 UTC(TastefullyJOY Kitchen) · 23:26 UTC(인보이스·영수증 QA, CS·리뷰 안전 QA) · 23:37 UTC(로블록스 UGC 정책 QA, Grain by Joy 목공).",
+      "registry.sub": "모든 도구가 검증된 공식 MCP Registry 레코드와 도구 애노테이션·출력 스키마를 포함한 동일한 v1.1 MCP 스키마를 갖추었습니다. 이 중 10개는 소유권 인증을 마친 Glama 리스팅(Healthy · TDQS A)이 있고, 가장 최신 커넥터는 Glama 자동 수입을 기다리고 있습니다.",
+      "registry.stamp": "2026-12-24 HST 검증",
+      "registry.mcp.pill": "11/11 활성",
+      "registry.mcp.body": "네임스페이스 io.github.imloveleejoy-code/* · 버전 1.0.0 · Streamable HTTP 원격 엔드포인트 · 게시 2026-12-22 06:21 UTC(5종) · 22:11 UTC(TastefullyJOY Kitchen) · 23:26 UTC(인보이스·영수증 QA, CS·리뷰 안전 QA) · 23:37 UTC(로블록스 UGC 정책 QA, Grain by Joy 목공) · 2026-12-24 23:14 UTC(리뷰 수집 가드).",
       "registry.glama.ownership": "소유권 인증",
-      "registry.glama.pill": "10/10 정상",
-      "registry.glama.body": "10개 커넥터 모두 GitHub 소유권 인증을 마쳤습니다. 전부 Healthy · 가동률 100.0%이며, Glama TDQS 등급은 열 개 모두 A(5.0점 만점에 3.9–4.6)입니다. 새 커넥터 5개는 12월 22일 UTC에 테스트와 TDQS 채점을 마쳤습니다 — TastefullyJOY 키친 4.1 · 인보이스·영수증 QA 4.6 · CS·리뷰 안전 QA 4.6 · 로블록스 UGC 정책 QA 4.5 · Grain by Joy 목공 4.6. 대기 중인 커넥터는 없습니다.",
+      "registry.glama.pill": "10 정상 · 1 대기",
+      "registry.glama.body": "등재된 10개 커넥터 모두 GitHub 소유권 인증을 마쳤습니다. 전부 Healthy · 가동률 100.0%이며, Glama TDQS 등급은 열 개 모두 A(5.0점 만점에 3.9–4.6)입니다. 새 커넥터 5개는 12월 22일 UTC에 테스트와 TDQS 채점을 마쳤습니다 — TastefullyJOY 키친 4.1 · 인보이스·영수증 QA 4.6 · CS·리뷰 안전 QA 4.6 · 로블록스 UGC 정책 QA 4.5 · Grain by Joy 목공 4.6. 12월 24일 UTC에 공식 MCP Registry에 게시된 새 커넥터 1개(리뷰 수집 가드)는 Glama 자동 수입을 기다리고 있습니다.",
       "registry.row.active": "활성 · v1.0.0",
       "registry.row.glama_badge": "Glama · 정상",
       "registry.row.tdqs": "TDQS",
@@ -331,6 +339,7 @@
       "registry.tool.cs-review-qa": "CS·리뷰 안전 QA MCP",
       "registry.tool.roblox-ugc-policy": "로블록스 UGC 정책 QA MCP",
       "registry.tool.grain-woodworking": "Grain by Joy 목공 MCP",
+      "registry.tool.review-collector-guard": "리뷰 수집 가드 MCP",
       "registry.row.pending_glama": "자동 수입 대기",
       "registry.row.glama_test_pending": "소유권 인증 · 테스트 대기",
       "channel.mcpize.badge": "무료 Community Catalog",
@@ -694,6 +703,9 @@
     var p = tool.pricing || {};
     var unit = loc(p.single_unit);
     var main = "$" + p.single_usd + " " + unit;
+    if (p.bundle_items === 0) {
+      return { main: main, sub: t("card.free_only_sub").replace("{n}", p.free_per_day) };
+    }
     var sub = state.lang === "ko"
       ? "하루 " + p.free_per_day + "회 무료 · $" + p.bundle_usd + " / " + loc(p.bundle_label)
       : p.free_per_day + " free/day · $" + p.bundle_usd + " / " + loc(p.bundle_label);
@@ -815,7 +827,7 @@
       var p = tool.pricing || {};
       var unitSingle = loc(p.single_unit);
       var single = "$" + p.single_usd + " " + unitSingle.replace(/\s*\(.*\)\s*$/, "");
-      var bundle = "$" + p.bundle_usd + " / " + loc(p.bundle_label);
+      var bundle = p.bundle_items === 0 ? t("table.free_only") : "$" + p.bundle_usd + " / " + loc(p.bundle_label);
       var planned = tool.status === "built" ? ' <span class="planned-tag">' + esc(t("table.planned")) + "</span>" : "";
       return (
         "<tr>" +
@@ -975,7 +987,9 @@
     var chips =
       '<span class="price-chip price-free"><b>' + esc(p.free_per_day) + "</b>" + esc(t("drawer.free")) + " " + esc(t("drawer.per_day")) + "</span>" +
       '<span class="price-chip">' + esc(t("drawer.single")) + " <b>$" + esc(p.single_usd) + "</b> " + esc(unit) + "</span>" +
-      '<span class="price-chip"><b>$' + esc(p.bundle_usd) + "</b> · " + esc(bundleLabel) + "</span>";
+      (p.bundle_items === 0
+        ? '<span class="price-chip price-free">' + esc(t("drawer.free_only")) + "</span>"
+        : '<span class="price-chip"><b>$' + esc(p.bundle_usd) + "</b> · " + esc(bundleLabel) + "</span>");
     if (p.free_utility) {
       chips += '<span class="price-chip price-free"><b>' + esc(p.free_utility) + "</b>" + esc(t("drawer.always_free")) + "</span>";
     }

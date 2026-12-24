@@ -913,6 +913,11 @@ html[data-lang="ko"] .crew-title {
   flex: 1;
   align-content: center;
 }
+/* 11 mascots in a 5-column grid: centre the lone 11th helper on its own row */
+.crew-grid > .crew-item:last-child:nth-child(5n + 1) {
+  grid-column: 1 / -1;
+  justify-self: center;
+}
 .crew-item {
   display: grid;
   place-items: center;

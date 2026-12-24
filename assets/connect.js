@@ -18,7 +18,8 @@
     { id: "youtube-hook-analyzer", name: "YouTube & Shorts Hook Analyzer", tool: "extract_transcript_hook", endpoint: "https://youtube-transcript-hook-mcp.onrender.com/mcp", cors: true },
     { id: "global-size-converter", name: "Global Size Converter", tool: "convert_single_size", endpoint: "https://global-size-converter-mcp.onrender.com/mcp", cors: false },
     { id: "tastefullyjoy-kitchen", name: "TastefullyJOY Kitchen", tool: "scale_recipe", endpoint: "https://tastefullyjoy-kitchen-mcp.onrender.com/mcp", cors: false },
-    { id: "grain-woodworking", name: "Grain by Joy Woodworking", tool: "calc_board_feet", endpoint: "https://grain-woodworking-mcp.onrender.com/mcp", cors: false }
+    { id: "grain-woodworking", name: "Grain by Joy Woodworking", tool: "calc_board_feet", endpoint: "https://grain-woodworking-mcp.onrender.com/mcp", cors: false },
+    { id: "review-collector-guard", name: "Review Collector Guard", tool: "check_incentive_compliance", endpoint: "https://review-collector-guard-mcp.onrender.com/mcp", cors: true }
   ];
 
   var state = { current: TOOLS[0], testing: false };

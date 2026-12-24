@@ -691,6 +691,11 @@ html[data-lang="ko"] .hero-title {
   color: var(--sig-strong);
   font-variant-numeric: tabular-nums;
 }
+.signal-registry {
+  --sig-rgb: 29, 155, 240;
+  --sig-ink: #1D9BF0;
+  --sig-strong: #BAE6FD;
+}
 .signal-mcpize {
   --sig-rgb: 125, 211, 252;
   --sig-ink: #7DD3FC;
@@ -1499,12 +1504,17 @@ html[data-lang="ko"] .crew-title {
   white-space: nowrap;
 }
 .verify-chip .badge-ic { color: #6EE7A0; }
-.verify-chip-registry,
 .verify-chip-glama {
   border-color: rgba(74, 222, 128, 0.55);
   background: rgba(74, 222, 128, 0.15);
   color: #D7FBE3;
 }
+.verify-chip-registry {
+  border-color: rgba(29, 155, 240, 0.62);
+  background: rgba(29, 155, 240, 0.16);
+  color: #CDEBFF;
+}
+.verify-chip-registry .badge-ic { color: #1D9BF0; }
 .verify-chip-schema {
   border-color: rgba(196, 181, 253, 0.58);
   background: rgba(167, 139, 250, 0.18);
@@ -1762,6 +1772,12 @@ html[data-lang="ko"] .crew-title {
   color: #B9F6D0;
 }
 .verify-pill-live .badge-ic { color: #6EE7A0; }
+.verify-pill-registry {
+  border-color: rgba(29, 155, 240, 0.68);
+  background: rgba(29, 155, 240, 0.18);
+  color: #BFE3FF;
+}
+.verify-pill-registry .badge-ic { color: #1D9BF0; }
 .verify-pill-scheduled {
   border-color: rgba(252, 211, 77, 0.64);
   background: rgba(252, 211, 77, 0.17);

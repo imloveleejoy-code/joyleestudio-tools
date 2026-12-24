@@ -701,7 +701,7 @@
     var glama = v.glama || {};
     var out = [];
     if (reg.status === "active") {
-      out.push('<span class="verify-chip verify-chip-registry">' + badgeIcon("seal", "xs") + esc(t("verify.registry")) + " · " + esc(t("verify.active")) + "</span>");
+      out.push('<span class="verify-chip verify-chip-registry">' + badgeIcon("seal-blue", "xs") + esc(t("verify.registry")) + " · " + esc(t("verify.active")) + "</span>");
     }
     if (glama.status === "healthy") {
       var glamaChip = esc(t("verify.glama")) + " · " + esc(t("verify.healthy"));
@@ -894,7 +894,7 @@
     var ch = tool.channels || [];
     var out = [];
     if (reg.status === "active") {
-      out.push('<span class="verify-pill verify-pill-live">' + badgeIcon("seal", "xs") + esc(t("verify.official_registry")) + " · " + esc(t("verify.active")) + "</span>");
+      out.push('<span class="verify-pill verify-pill-registry">' + badgeIcon("seal-blue", "xs") + esc(t("verify.official_registry")) + " · " + esc(t("verify.active")) + "</span>");
     }
     if (glama.status === "healthy" || glama.ownership === "verified") {
       var glamaParts = [esc(t("verify.glama"))];

@@ -60,13 +60,13 @@
         <p class="sub-crumbs"><a href="../">MCPLIX Tool Hub</a> <span aria-hidden="true">/</span> Connect in 30 seconds</p>
         <p class="sub-eyebrow"><span class="pulse-dot" aria-hidden="true"></span> ZERO INSTALL · NO API KEY · 3 FREE CALLS A DAY</p>
         <h1 class="sub-title">Connect MCPLIX to your AI in 30 seconds.</h1>
-        <p class="sub-lede">Every MCPLIX server is a public, stateless <strong>Streamable HTTP MCP</strong> endpoint. There is nothing to install, no API key and no sign-up: copy one URL, paste it into your AI client's connector settings, and ask your question. All ten servers give you <strong>3 free calls a day</strong>.</p>
+        <p class="sub-lede">Every MCPLIX server is a public, stateless <strong>Streamable HTTP MCP</strong> endpoint. There is nothing to install, no API key and no sign-up: copy one URL, paste it into your AI client's connector settings, and ask your question. All eleven servers give you <strong>3 free calls a day</strong>.</p>
         <ul class="sub-meta" role="list">
-          <li><b>10</b> live servers</li>
-          <li><b>36</b> tools ready now</li>
+          <li><b>11</b> live servers</li>
+          <li><b>40</b> tools ready now</li>
           <li>No auth header</li>
           <li>Deterministic JSON receipts</li>
-          <li>Official MCP Registry · 10/10 active</li>
+          <li>Official MCP Registry · 11/11 active</li>
         </ul>
       </div>
     </section>
@@ -104,7 +104,7 @@
           <p>
             <strong>Claude(무료 포함)</strong>: claude.ai → 설정 → Connectors → Add custom connector → 이름 아무거나, URL에 위 주소를 붙여넣기. 무료 플랜은 커스텀 커넥터 1개까지 허용됩니다.<br>
             <strong>Gemini 앱</strong>: 미국·18세 이상·개인 Google 계정·영어·Gemini 앱 활동 ON·웹에서만 → 설정 → 연결된 앱(Connected apps) → Custom app → MCP 서버 URL 붙여넣기.<br>
-            <strong>Gemini CLI</strong>: 터미널에 <code class="inline-code">gemini extensions install https://github.com/imloveleejoy-code/mcplix-gemini-extension</code> 한 줄 — 10개 서버가 한 번에 붙습니다.<br>
+            <strong>Gemini CLI</strong>: 터미널에 <code class="inline-code">gemini extensions install https://github.com/imloveleejoy-code/mcplix-gemini-extension</code> 한 줄 — 11개 서버가 한 번에 붙습니다.<br>
             <strong>Grok</strong>: grok.com → Settings → Connectors → New Connector → Custom → MCP URL 붙여넣기.<br>
             <strong>Cursor</strong>: Settings → MCP → Add new MCP server (Type: http) → URL 붙여넣기. <strong>Windsurf</strong>: <code class="inline-code">mcp_config.json</code>에 <code class="inline-code">serverUrl</code>로 추가.<br>
             <strong>ChatGPT</strong>: Plus/Pro/Business 등 일부 플랜에서만 커스텀 MCP 서버 추가가 가능하며(플랜별 상이), 무료 플랜은 아직 공식 지원 문서가 없습니다. 무료로 쓰려면 위 Claude·Gemini·Grok·Cursor·Gemini CLI를 권장합니다.
@@ -204,8 +204,8 @@
           <!-- Gemini CLI -->
           <article class="sub-card sub-card-accent client-card" id="gemini-cli">
             <div class="client-card-head">
-              <h3 class="client-name">Gemini CLI extension — all 10 servers in one command</h3>
-              <span class="pill pill-live">1 command · 10 servers</span>
+              <h3 class="client-name">Gemini CLI extension — all 11 servers in one command</h3>
+              <span class="pill pill-live">1 command · 11 servers</span>
             </div>
             <p class="sub-p">The public <a href="https://github.com/imloveleejoy-code/mcplix-gemini-extension" target="_blank" rel="noopener noreferrer">mcplix-gemini-extension</a> repository bundles every MCPLIX server as a Gemini CLI extension (Streamable HTTP, no API key).</p>
             <div class="codeblock">
@@ -330,8 +330,8 @@
           <div class="sub-card">
             <h2 class="sub-h3">Why the browser ping only works on some servers</h2>
             <ul class="sub-list">
-              <li>Cross-origin browser calls need the server to send <code class="inline-code">Access-Control-Allow-Origin</code>. Today <strong>3 of 10</strong> MCPLIX servers send it: Web SEO &amp; WCAG, Roblox GLB Spec QA and YouTube Hook Analyzer — those are the ones the free <a href="../#audit">1-click audit card</a> uses.</li>
-              <li>The other 7 servers do not send CORS headers yet. They work in every MCP client (CORS does not apply there) but a web page cannot read their response directly. Adding CORS to them is a server change queued for a later deploy.</li>
+              <li>Cross-origin browser calls need the server to send <code class="inline-code">Access-Control-Allow-Origin</code>. Today <strong>4 of 11</strong> MCPLIX servers send it: Web SEO &amp; WCAG, Roblox GLB Spec QA, YouTube Hook Analyzer and Review Collector Guard — the first three are the ones the free <a href="../#audit">1-click audit card</a> uses.</li>
+              <li>The other 7 servers do not send CORS headers yet (Review Collector Guard does). They work in every MCP client (CORS does not apply there) but a web page cannot read their response directly. Adding CORS to them is a server change queued for a later deploy.</li>
             </ul>
           </div>
         </div>

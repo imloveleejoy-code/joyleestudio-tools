@@ -1,6 +1,6 @@
 # MCPLIX — Full machine-readable specification (llms-full.txt)
 
-> Generated 2026-12-24 HST from data/tools.json and live endpoint captures. 10 stateless Streamable HTTP MCP servers, 36 tools, 3 free calls a day on every tool, no auth header, no API key, deterministic JSON receipts, $0 to try.
+> Generated 2026-12-24 HST from data/tools.json and live endpoint captures. 11 stateless Streamable HTTP MCP servers, 40 tools, 3 free calls a day on every tool, no auth header, no API key, deterministic JSON receipts, $0 to try.
 
 ## Hub & site links
 - Hub: https://imloveleejoy-code.github.io/joyleestudio-tools/
@@ -9,7 +9,7 @@
 - Catalog JSON: https://imloveleejoy-code.github.io/joyleestudio-tools/data/tools.json
 - llms.txt (index): https://imloveleejoy-code.github.io/joyleestudio-tools/llms.txt
 - Hub MCP Server Card (SEP-2127 style index): https://imloveleejoy-code.github.io/joyleestudio-tools/.well-known/mcp/server-card.json
-- Gemini CLI extension (all 10 servers in one install): https://github.com/imloveleejoy-code/mcplix-gemini-extension
+- Gemini CLI extension (all 11 servers in one install): https://github.com/imloveleejoy-code/mcplix-gemini-extension
 - Sitemap: https://imloveleejoy-code.github.io/joyleestudio-tools/sitemap.xml · robots.txt: https://imloveleejoy-code.github.io/joyleestudio-tools/robots.txt
 - Privacy: https://imloveleejoy-code.github.io/joyleestudio-tools/privacy/ · Support: https://imloveleejoy-code.github.io/joyleestudio-tools/support/ · Terms: https://imloveleejoy-code.github.io/joyleestudio-tools/terms/
 - Support / issues: https://github.com/imloveleejoy-code/joyleestudio-tools/issues
@@ -40,6 +40,7 @@
 | 8 | CS & Review Safety QA MCP | https://cs-review-qa-mcp.onrender.com/mcp | 5 | 3 | commerce | `io.github.imloveleejoy-code/cs-review-qa` active v1.0.0 | A 4.6/5.0 |
 | 9 | Roblox UGC Policy QA MCP | https://roblox-ugc-policy-mcp.onrender.com/mcp | 5 | 3 | qa-dev | `io.github.imloveleejoy-code/roblox-ugc-policy` active v1.0.0 | A 4.5/5.0 |
 | 10 | Grain by Joy Woodworking MCP | https://grain-woodworking-mcp.onrender.com/mcp | 5 | 3 | woodworking | `io.github.imloveleejoy-code/grain-woodworking` active v1.0.0 | A 4.6/5.0 |
+| 11 | Review Collector Guard MCP | https://review-collector-guard-mcp.onrender.com/mcp | 4 | 3 | commerce | `io.github.imloveleejoy-code/review-collector-guard` active v1.0.0 | auto-import pending |
 
 ## Servers in detail
 
@@ -964,20 +965,116 @@
     ]
   }
 
+
+### 11. Review Collector Guard MCP (`review-collector-guard`)
+- Question this server answers: How do I check a review-request or review-incentive message and plan a compliant sequence?
+- Landing page: https://imloveleejoy-code.github.io/joyleestudio-tools/tools/review-collector-guard/
+- MCP endpoint: https://review-collector-guard-mcp.onrender.com/mcp
+- Health: https://review-collector-guard-mcp.onrender.com/health
+- Try on hub (drawer deep link): https://imloveleejoy-code.github.io/joyleestudio-tools/#tool=review-collector-guard
+- Connect: https://imloveleejoy-code.github.io/joyleestudio-tools/connect/?tool=review-collector-guard
+- Registry: `io.github.imloveleejoy-code/review-collector-guard` v1.0.0 · active · published 2026-12-24T23:14:41.491646Z · https://registry.modelcontextprotocol.io/v0.1/servers/io.github.imloveleejoy-code%2Freview-collector-guard/versions/1.0.0
+- Glama: auto-import pending (published to the Official MCP Registry; no Glama test or TDQS yet) · https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/review-collector-guard
+- Tagline: Deterministic review-request compliance: 16-rule RC gate, legal sequence planner, EN/KO templates and happy-moment send-time score.
+- Description: Deterministic, rule-based compliance toolkit for review requests and review incentives, built for local businesses and AI agents: (1) check_incentive_compliance wraps the RC-001..RC-016 engine over a 4-mode x 5-channel matrix (own_site, google, yelp, amazon, shop_app) — sentiment-conditioned rewards, implied positive wording, missing disclosure badge, selective solicitation / review gating, rewards for editing or removing reviews, fake/guaranteed reviews, in-store pressure, undisclosed insiders, Korean economic disclosure, quiet hours, the 30-day 4-message frequency cap and missing opt-out — returning verdict (block / needs_fix / unverified / allow_with_disclosure / allow), a safe rewrite and required badge text in EN/KO; (2) plan_review_sequence turns an order or visit event into a legal multi-touch sequence (delay table, local 10:00-19:30 window, quiet hours 20:00-09:00, reminders T+24h / T+72h / T+7d, stop rules) with channel reward locks applied automatically; (3) get_legal_templates returns copy-paste EN/KO templates for cafe, local_service, ecommerce, salon and digital x own_site, google, yelp, amazon and shop_app with the mandatory disclosure badge and do-not-say examples (every template passes the RC engine); (4) score_send_timing scores the best send time with a 30-day 4-message frequency-cap hold. Every receipt carries receipt_hash, legal_disclaimer {en, ko} and honest_limits {en, ko}; message text and intake URLs are never echoed back. Pure Python stdlib, no LLM, no network, 3 free calls a day, no paid plans. Rule-based reference only — not legal advice.
+- Category: commerce · channels: direct · schema v1.1 (annotations + outputSchema)
+- Tools:
+  - `check_incentive_compliance` — Compliance gate for a review-reward message: 16-rule RC-001..RC-016 engine over the 4-mode x 5-channel matrix — verdict, violations with legal basis, safe rewrite, required badge text in EN/KO.
+  - `plan_review_sequence` — Order/visit event → legal multi-touch review sequence: delay table, local 10:00-19:30 window, quiet hours, reminders T+24h/72h/7d, stop rules, automatic channel reward locks (EN/KO).
+  - `get_legal_templates` — Industry (cafe / local_service / ecommerce / salon / digital) x channel (own_site / google / yelp / amazon / shop_app) x EN/KO copy-paste legal templates + required disclosure badge; yelp/amazon return do-not-send notices.
+  - `score_send_timing` — Happy-moment send-time score: deterministic delay table, 10:00-19:30 window, quiet hours 20:00-09:00 (TCPA/UX) and 30-day 4-message frequency-cap hold, with a localized explain.
+- Pricing: 3 free calls / day per client key (UTC) · no auth, no API key · free only (no paid plans, no checkout links) (This server is free: no paid plans and no checkout links. The quota of 3 calls resets at UTC midnight.)
+- Verified test metrics: 165/165 server tests passed; 16 RC-* rule ids (RC-001..RC-016); 20 matrix cells (4 modes x 5 channels); 600 template x engine compliance checks
+- Known limits:
+  - Rule-based reference flags only — not legal advice and not a platform ruling. Apply current FTC/state law and platform policies before sending.
+  - Unknown facts (audience segment, all_buyers, insider relationship) stay 'unverified' instead of being assumed; the compliance engine checks the text and facts you supply, not what is actually sent.
+  - Free quota: 3 tool calls per client key per UTC day (X-Client-Key header, else first X-Forwarded-For IP, else socket IP); 4th call returns HTTP 429 (-32030). No auth, no paid plans.
+  - First call after ~15 min idle can take up to ~50 s. Direct MCP endpoint only (no MCPize listing yet).
+- Example call (check_incentive_compliance):
+  POST https://review-collector-guard-mcp.onrender.com/mcp
+  {"jsonrpc": "2.0", "id": 1, "method": "tools/call", "params": {"name": "check_incentive_compliance", "arguments": {"platform": "own_site", "target": "own_store_review", "jurisdiction": "US", "incentive": {"mode": "neutral_store_discount", "percent": 10, "condition": "review"}, "message": {"channel": "email", "locale": "ko", "text": "5점 주시면 다음 구매 10% 할인해 드려요! · 수신거부"}, "disclosure": {"badge_required": true, "badge_included": false, "badge_text": ""}}}}
+- Example receipt (trimmed) for check_incentive_compliance:
+  {
+    "tool": "check_incentive_compliance",
+    "status": "ok",
+    "service_version": "1.0.0",
+    "rules_version": "1.0.0",
+    "verdict": "block",
+    "compliant": false,
+    "input_summary": {
+      "platform": "own_site",
+      "target": "own_store_review",
+      "jurisdiction": "US",
+      "locale": "ko",
+      "message_channel": "email",
+      "incentive_mode": "neutral_store_discount",
+      "incentive_percent": "10",
+      "incentive_condition": "review",
+      "matrix_decision": "allow",
+      "message_text_length": 32,
+      "message_text_sha256_prefix": "dc542aeae95b"
+    },
+    "violations": [
+      {
+        "id": "RC-001",
+        "code": "SENTIMENT_CONDITIONED_INCENTIVE",
+        "severity": "block",
+        "basis": "16 CFR 465.4 — Buying positive or negative consumer reviews",
+        "summary_en": "The message asks for a specific star rating together with a reward."
+      },
+      {
+        "id": "RC-002",
+        "code": "IMPLIED_POSITIVE_WORDING",
+        "severity": "block",
+        "basis": "16 CFR 465.4; FTC Consumer Reviews and Testimonials Rule Q&A (implied conditions)",
+        "summary_en": "Implied positive wording detected — ask for an honest review with no sentiment."
+      },
+      {
+        "id": "RC-003",
+        "code": "INCENTIVE_NOT_DISCLOSED",
+        "severity": "block",
+        "basis": "16 CFR 255.5 — Disclosure of material connections (Endorsement Guides)",
+        "summary_en": "A reward is offered but the disclosure badge is not included (badge_included is not true)."
+      }
+    ],
+    "required_badge_text": {
+      "en": "This reviewer received a 10% discount on their next order for sharing an honest review (any star rating).",
+      "ko": "이 후기 작성자는 솔직한 후기에 대해 다음 구매 10% 할인을 받았습니다 (별점과 무관)."
+    },
+    "request_footer_text": {
+      "en": "You'll receive a 10% discount on your next order for sharing an honest review — any star rating counts.",
+      "ko": "솔직한 후기를 남겨주시면 다음 구매에 쓸 10% 할인을 드려요 (별점과 무관)."
+    },
+    "badge_required": true,
+    "badge_included": false,
+    "badge_satisfied": false,
+    "safe_rewrite": {
+      "based_on": "RC-001",
+      "en": "Share an honest review — any star rating is welcome — and get 10% off your next order. The reward is the same for every rating.",
+      "ko": "솔직한 후기를 남겨주시면 다음 구매에 쓸 10% 할인을 드려요 (어떤 별점이든 같은 혜택)."
+    },
+    "summary": "block — 3건 적발 (RC-001, RC-002, RC-003)",
+    "receipt_hash": "d9567d62f32665bd3b819795079696acc553912ee2a250700cf7aa64eee97b7a",
+    "legal_disclaimer": {
+      "en": "Rule-based flags only — not legal advice. Apply local law and platform updates.",
+      "ko": "규칙 기반 판정일 뿐 법률 자문이 아닙니다. 현지 법령과 플랫폼의 최신 정책을 확인하세요."
+    }
+  }
+
 ## Client connection notes (verified from provider docs on 2026-12-24)
 - Claude (claude.ai, Free included): Settings → Connectors → Add custom connector → paste URL. Free accounts are limited to one custom connector.
 - Claude Code: `claude mcp add --transport http mcplix-<id> <url>`.
 - ChatGPT: custom MCP servers are plan-dependent (Business/Enterprise/Edu full MCP; Pro read/fetch; Free/Go/Plus not documented). A MCPLIX plugin for the ChatGPT plugin directory is in preparation.
 - Gemini app: Settings → Connected apps → Custom app → MCP URL. Requirements: US, 18+, personal Google account, English, Gemini Apps Activity ON, web only.
-- Gemini CLI: `gemini extensions install https://github.com/imloveleejoy-code/mcplix-gemini-extension` (10 servers, one command).
+- Gemini CLI: `gemini extensions install https://github.com/imloveleejoy-code/mcplix-gemini-extension` (11 servers, one command).
 - Grok: Settings → Connectors → New Connector → Custom → MCP URL.
 - Cursor: Settings → MCP → Add new MCP server (type http) or ~/.cursor/mcp.json `{"mcpServers":{"<name>":{"url":"<url>"}}}`.
 - Windsurf: ~/.codeium/windsurf/mcp_config.json `{"mcpServers":{"<name>":{"serverUrl":"<url>"}}}`.
-- CORS: 3 of 10 servers send `Access-Control-Allow-Origin: *` (web-seo-a11y, roblox-glb-spec-qa, youtube-hook-analyzer) and can be called directly from a browser page. The other 7 work in all MCP clients (CORS does not apply there).
+- CORS: 4 of 11 servers send `Access-Control-Allow-Origin: *` (roblox-glb-spec-qa, web-seo-a11y, youtube-hook-analyzer, review-collector-guard) and can be called directly from a browser page. The other 7 work in all MCP clients (CORS does not apply there).
 
 ## Honest status
-- Official MCP Registry: 10/10 active, v1.0.0, isLatest true.
-- Glama: 10/10 Healthy, ownership verified via GitHub, uptime 100.0%, TDQS grade A (3.9–4.6 / 5.0).
+- Official MCP Registry: 11/11 active, v1.0.0, isLatest true.
+- Glama: 10 of 11 Healthy, ownership verified via GitHub, uptime 100.0%, TDQS grade A (3.9–4.6 / 5.0); 1 auto-import pending (review-collector-guard).
 - MCPize: 5 live (3 listed, 2 in review by direct link); Free plan 5-server cap reached.
 - Apify Store: 4 tools live with pay-per-check checkout ($0.02 single · $0.08 per 5-check batch).
 - 0 external users yet; no user counts, reviews or revenue are claimed. Free tier: 3 calls a day on every tool.

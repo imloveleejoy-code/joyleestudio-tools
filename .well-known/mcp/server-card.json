@@ -2,7 +2,7 @@
   "schemaVersion": "2026-10-24",
   "name": "mcplix-tool-hub",
   "title": "MCPLIX Tool Hub",
-  "description": "Index card for the MCPLIX fleet: 10 stateless Streamable HTTP MCP servers (36 tools) for deterministic QA, SEO, creator, commerce, kitchen and woodworking receipts. No auth, 3 free calls a day on every tool.",
+  "description": "Index card for the MCPLIX fleet: 11 stateless Streamable HTTP MCP servers (40 tools) for deterministic QA, SEO, creator, commerce, kitchen, woodworking and review-compliance receipts. No auth, 3 free calls a day on every tool.",
   "version": "1.0.0",
   "homepage": "https://imloveleejoy-code.github.io/joyleestudio-tools/",
   "documentation": "https://imloveleejoy-code.github.io/joyleestudio-tools/llms-full.txt",
@@ -193,6 +193,23 @@
       ],
       "freeCallsPerDay": 3,
       "serverCard": "https://grain-woodworking-mcp.onrender.com/.well-known/mcp/server-card.json"
+    },
+    {
+      "id": "review-collector-guard",
+      "name": "Review Collector Guard MCP",
+      "endpoint": "https://review-collector-guard-mcp.onrender.com/mcp",
+      "health": "https://review-collector-guard-mcp.onrender.com/health",
+      "landingPage": "https://imloveleejoy-code.github.io/joyleestudio-tools/tools/review-collector-guard/",
+      "registryId": "io.github.imloveleejoy-code/review-collector-guard",
+      "glama": "https://glama.ai/mcp/connectors/io.github.imloveleejoy-code/review-collector-guard",
+      "tools": [
+        "check_incentive_compliance",
+        "plan_review_sequence",
+        "get_legal_templates",
+        "score_send_timing"
+      ],
+      "freeCallsPerDay": 3,
+      "serverCard": "https://review-collector-guard-mcp.onrender.com/.well-known/mcp/server-card.json"
     }
   ]
 }
